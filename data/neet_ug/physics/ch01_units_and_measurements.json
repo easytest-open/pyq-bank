@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "neet_phy_ch01_q01_2020",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Systems of Units",
+    "year": 2020,
+    "shiftLabel": "2020-Covid",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "The angle of $1'$ (minute of arc) in radian is nearly equal to:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$4.85 \\times 10^{-4}\\text{ rad}$"
+      },
+      {
+        "key": "B",
+        "text": "$4.80 \\times 10^{-6}\\text{ rad}$"
+      },
+      {
+        "key": "C",
+        "text": "$1.75 \\times 10^{-2}\\text{ rad}$"
+      },
+      {
+        "key": "D",
+        "text": "$2.91 \\times 10^{-4}\\text{ rad}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2020-Covid (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q02_2019",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Systems of Units",
+    "year": 2019,
+    "shiftLabel": "2019",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "The unit of thermal conductivity is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{W m}^{-1}\\text{ K}^{-1}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\text{J m K}^{-1}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\text{J m}^{-1}\\text{ K}^{-1}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\text{W m K}^{-1}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2019 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q03_2012",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Systems of Units",
+    "year": 2012,
+    "shiftLabel": "2012 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The damping force on an oscillator is directly proportional to the velocity. The units of the constant of proportionality are:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{kg m s}^{-1}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\text{kg/m s}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\text{kg s}^{-1}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\text{kg s}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2012 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q04_2011",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Systems of Units",
+    "year": 2011,
+    "shiftLabel": "2011 Mains",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The density of a material in CGS system of units is $4\\text{ g/cm}^3$. In a system of units in which unit of length is $10\\text{ cm}$ and unit of mass is $100\\text{ g}$, the value of density of material will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.4$"
+      },
+      {
+        "key": "B",
+        "text": "$40$"
+      },
+      {
+        "key": "C",
+        "text": "$400$"
+      },
+      {
+        "key": "D",
+        "text": "$0.04$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2011 Mains (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q05_1989",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Systems of Units",
+    "year": 1989,
+    "shiftLabel": "1989",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If $x = at + bt^2$, where $x$ is the distance travelled by the body in kilometres while $t$ is the time in seconds, then the units of $b$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{km/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\text{km s}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\text{km/s}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$\\text{km s}^2$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1989 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q06_2022",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 2022,
+    "shiftLabel": "2022",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "Plane angle and solid angle have:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Both units and dimension"
+      },
+      {
+        "key": "B",
+        "text": "Units but no dimensions"
+      },
+      {
+        "key": "C",
+        "text": "Dimensions but no units"
+      },
+      {
+        "key": "D",
+        "text": "No units and no dimensions"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2022 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q07_2022",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 2022,
+    "shiftLabel": "2022",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "The dimension $[\\text{MLT}^{-2}\\text{A}^{-2}]$ belong to the:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "electric permittivity"
+      },
+      {
+        "key": "B",
+        "text": "magnetic flux"
+      },
+      {
+        "key": "C",
+        "text": "self inductance"
+      },
+      {
+        "key": "D",
+        "text": "magnetic permeability"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2022 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q08_2021",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 2021,
+    "shiftLabel": "2021",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "If $E$ and $G$ respectively denote energy and gravitational constant, then $\\frac{E}{G}$ has the dimensions of:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$[\\text{M}][\\text{L}^{-1}][\\text{T}^{-1}]$"
+      },
+      {
+        "key": "B",
+        "text": "$[\\text{M}][\\text{L}^0][\\text{T}^0]$"
+      },
+      {
+        "key": "C",
+        "text": "$[\\text{M}^2][\\text{L}^{-2}][\\text{T}^{-1}]$"
+      },
+      {
+        "key": "D",
+        "text": "$[\\text{M}^2][\\text{L}^{-1}][\\text{T}^0]$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2021 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q09_2020",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 2020,
+    "shiftLabel": "2020",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "Dimensions of stress are:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$[\\text{ML}^2\\text{T}^{-2}]$"
+      },
+      {
+        "key": "B",
+        "text": "$[\\text{ML}^0\\text{T}^{-2}]$"
+      },
+      {
+        "key": "C",
+        "text": "$[\\text{ML}^{-1}\\text{T}^{-2}]$"
+      },
+      {
+        "key": "D",
+        "text": "$[\\text{MLT}^{-2}]$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2020 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q10_2012",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 2012,
+    "shiftLabel": "2012 Mains",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The dimensions of $(\\mu_0 \\varepsilon_0)^{-1/2}$ are:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$[\\text{L}^{1/2}\\text{T}^{-1/2}]$"
+      },
+      {
+        "key": "B",
+        "text": "$[\\text{L}^{-1}\\text{T}]$"
+      },
+      {
+        "key": "C",
+        "text": "$[\\text{LT}^{-1}]$"
+      },
+      {
+        "key": "D",
+        "text": "$[\\text{L}^{1/2}\\text{T}^{1/2}]$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2012 Mains (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q11_2010",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 2010,
+    "shiftLabel": "2010 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The dimension of $\\frac{1}{2}\\varepsilon_0 E^2$, where $\\varepsilon_0$ is permittivity of free space and $E$ is electric field, is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{MLT}^{-1}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\text{ML}^2\\text{T}^{-2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\text{ML}^{-1}\\text{T}^{-2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\text{ML}^2\\text{T}^{-1}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2010 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q12_2009",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 2009,
+    "shiftLabel": "2009",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If the dimensions of a physical quantity are given by $\\text{M}^a\\text{L}^b\\text{T}^c$, then the physical quantity will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Velocity if $a = 1, b = 0, c = -1$"
+      },
+      {
+        "key": "B",
+        "text": "Acceleration if $a = 1, b = 1, c = -2$"
+      },
+      {
+        "key": "C",
+        "text": "Force if $a = 0, b = -1, c = -2$"
+      },
+      {
+        "key": "D",
+        "text": "Pressure if $a = 1, b = -1, c = -2$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2009 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q13_2008",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 2008,
+    "shiftLabel": "2008",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Which two of the following five physical parameters have the same dimensions?\nA. Energy density\nB. Refractive index\nC. Dielectric constant\nD. Young's modulus\nE. Magnetic field",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "(A) and (E)"
+      },
+      {
+        "key": "B",
+        "text": "(B) and (D)"
+      },
+      {
+        "key": "C",
+        "text": "(C) and (E)"
+      },
+      {
+        "key": "D",
+        "text": "(A) and (D)"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2008 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q14_2007",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 2007,
+    "shiftLabel": "2007",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Dimensions of resistance in an electrical circuit, in terms of dimension of mass $\\text{M}$, of length $\\text{L}$, of time $\\text{T}$ and of current $\\text{I}$, would be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{ML}^2\\text{T}^{-2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\text{ML}^2\\text{T}^{-1}\\text{I}^{-1}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\text{ML}^2\\text{T}^{-3}\\text{I}^{-2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\text{ML}^2\\text{T}^{-3}\\text{I}^{-1}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2007 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q15_2004",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 2004,
+    "shiftLabel": "2004",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The dimensions of universal gravitational constant are:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\text{ML}^2\\text{T}^{-1}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\text{M}^{-2}\\text{L}^3\\text{T}^{-2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\text{M}^{-2}\\text{L}^2\\text{T}^{-1}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\text{M}^{-1}\\text{L}^3\\text{T}^{-2}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2004 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q16_2001",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 2001,
+    "shiftLabel": "2001",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The dimension of Planck constant equals to that of:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Energy"
+      },
+      {
+        "key": "B",
+        "text": "Momentum"
+      },
+      {
+        "key": "C",
+        "text": "Angular momentum"
+      },
+      {
+        "key": "D",
+        "text": "Power"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2001 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q17_2000",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 2000,
+    "shiftLabel": "2000",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Which pair have not equal dimensions?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Energy and torque"
+      },
+      {
+        "key": "B",
+        "text": "Force and impulse"
+      },
+      {
+        "key": "C",
+        "text": "Angular momentum and Planck's constant"
+      },
+      {
+        "key": "D",
+        "text": "Elastic modulus and pressure"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2000 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q18_1996",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 1996,
+    "shiftLabel": "1996",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The dimensions of impulse are equal to that of:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Pressure"
+      },
+      {
+        "key": "B",
+        "text": "Linear momentum"
+      },
+      {
+        "key": "C",
+        "text": "Force"
+      },
+      {
+        "key": "D",
+        "text": "Angular momentum"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1996 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q19_1996",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 1996,
+    "shiftLabel": "1996",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Which of the following dimensions will be the same as that of time?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{L}{R}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{C}{L}$"
+      },
+      {
+        "key": "C",
+        "text": "$LC$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{R}{L}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1996 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q20_1995",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 1995,
+    "shiftLabel": "1995",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Which of the following is a dimensional constant?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Relative density"
+      },
+      {
+        "key": "B",
+        "text": "Gravitational constant"
+      },
+      {
+        "key": "C",
+        "text": "Refractive index"
+      },
+      {
+        "key": "D",
+        "text": "Poisson ratio"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1995 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q21_1995",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 1995,
+    "shiftLabel": "1995",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The dimensions of $RC$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Square of time"
+      },
+      {
+        "key": "B",
+        "text": "Square of inverse time"
+      },
+      {
+        "key": "C",
+        "text": "Time"
+      },
+      {
+        "key": "D",
+        "text": "Inverse time"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1995 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q22_1994",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 1994,
+    "shiftLabel": "1994, 90",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Which of the following has the dimensions of pressure?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$[\\text{MLT}^{-2}]$"
+      },
+      {
+        "key": "B",
+        "text": "$[\\text{ML}^{-1}\\text{T}^{-2}]$"
+      },
+      {
+        "key": "C",
+        "text": "$[\\text{ML}^{-2}\\text{T}^{-2}]$"
+      },
+      {
+        "key": "D",
+        "text": "$[\\text{M}^{-1}\\text{L}^{-1}]$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1994, 90 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q23_1991",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 1991,
+    "shiftLabel": "1991",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The dimensional formula of permeability of free space $\\mu_0$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$[\\text{MLT}^{-2}\\text{A}^{-2}]$"
+      },
+      {
+        "key": "B",
+        "text": "$[\\text{M}^0\\text{L}^{-1}\\text{T}]$"
+      },
+      {
+        "key": "C",
+        "text": "$[\\text{M}^0\\text{LT}^{-1}\\text{A}^2]$"
+      },
+      {
+        "key": "D",
+        "text": "None of these"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1991 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q24_1990",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 1990,
+    "shiftLabel": "1990",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "According to Newton, the viscous force acting between liquid layers of area $A$ and velocity gradient $\\Delta v/\\Delta Z$ is given by $F = -\\eta A \\frac{\\Delta v}{\\Delta Z}$, where $\\eta$ is constant called coefficient of viscosity. The dimensional formula of $\\eta$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$[\\text{ML}^{-2}\\text{T}^{-2}]$"
+      },
+      {
+        "key": "B",
+        "text": "$[\\text{M}^0\\text{L}^0\\text{T}^0]$"
+      },
+      {
+        "key": "C",
+        "text": "$[\\text{ML}^2\\text{T}^2]$"
+      },
+      {
+        "key": "D",
+        "text": "$[\\text{ML}^{-1}\\text{T}^{-1}]$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1990 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q25_1989",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 1989,
+    "shiftLabel": "1989",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Which of the following quantities, which one has dimensions different from the remaining three?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Energy per unit volume"
+      },
+      {
+        "key": "B",
+        "text": "Force per unit area"
+      },
+      {
+        "key": "C",
+        "text": "Product of voltage and charge per unit volume"
+      },
+      {
+        "key": "D",
+        "text": "Angular momentum"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1989 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q26_1989",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 1989,
+    "shiftLabel": "1989",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Dimensional formula of self inductance is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$[\\text{MLT}^{-2}\\text{A}^{-2}]$"
+      },
+      {
+        "key": "B",
+        "text": "$[\\text{ML}^2\\text{T}^{-1}\\text{A}^{-2}]$"
+      },
+      {
+        "key": "C",
+        "text": "$[\\text{ML}^2\\text{T}^{-2}\\text{A}^{-2}]$"
+      },
+      {
+        "key": "D",
+        "text": "$[\\text{ML}^2\\text{T}^2\\text{A}^{-1}]$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1989 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q27_1989",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 1989,
+    "shiftLabel": "1989",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The dimensional formula of torque is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$[\\text{ML}^2\\text{T}^{-2}]$"
+      },
+      {
+        "key": "B",
+        "text": "$[\\text{MLT}^{-2}]$"
+      },
+      {
+        "key": "C",
+        "text": "$[\\text{ML}^{-1}\\text{T}^{-2}]$"
+      },
+      {
+        "key": "D",
+        "text": "$[\\text{ML}^{-2}\\text{T}^{-2}]$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1989 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q28_1988",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 1988,
+    "shiftLabel": "1988",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If $C$ and $R$ denote capacitance and resistance, the dimensional formula of $CR$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$[\\text{M}^0\\text{L}^0\\text{T}^1]$"
+      },
+      {
+        "key": "B",
+        "text": "$[\\text{M}^0\\text{L}^0\\text{T}^0]$"
+      },
+      {
+        "key": "C",
+        "text": "$[\\text{M}^0\\text{L}^0\\text{T}^{-1}]$"
+      },
+      {
+        "key": "D",
+        "text": "Not expressible in terms of MLT"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1988 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q29_1988",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Dimensions of Physical Quantities",
+    "year": 1988,
+    "shiftLabel": "1988",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The dimensional formula of angular momentum is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$[\\text{ML}^2\\text{T}^{-2}]$"
+      },
+      {
+        "key": "B",
+        "text": "$[\\text{ML}^{-2}\\text{T}^{-1}]$"
+      },
+      {
+        "key": "C",
+        "text": "$[\\text{MLT}^{-1}]$"
+      },
+      {
+        "key": "D",
+        "text": "$[\\text{ML}^2\\text{T}^{-1}]$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1988 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q30_2021",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Application of Dimensions",
+    "year": 2021,
+    "shiftLabel": "2021",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "If force $[\\text{F}]$, acceleration $[\\text{A}]$ and time $[\\text{T}]$ are chosen as the fundamental physical quantities. Find the dimensions of energy.",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$[\\text{F}][\\text{A}][\\text{T}^2]$"
+      },
+      {
+        "key": "B",
+        "text": "$[\\text{F}][\\text{A}][\\text{T}^{-1}]$"
+      },
+      {
+        "key": "C",
+        "text": "$[\\text{F}][\\text{A}^{-1}][\\text{T}]$"
+      },
+      {
+        "key": "D",
+        "text": "$[\\text{F}][\\text{A}][\\text{T}]$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2021 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q31_2017",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Application of Dimensions",
+    "year": 2017,
+    "shiftLabel": "2017-Delhi",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A physical quantity of the dimensions of length that can be formed out of $c$, $G$ and $\\frac{e^2}{4\\pi\\varepsilon_0}$ is [$c$ is velocity of light, $G$ is universal constant of gravitation and $e$ is charge]:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$c^2 \\left[ G \\frac{e^2}{4\\pi\\varepsilon_0} \\right]^{1/2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{c^2} \\left[ \\frac{e^2}{G 4\\pi\\varepsilon_0} \\right]^{1/2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{c^2} G \\frac{e^2}{4\\pi\\varepsilon_0}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{c^2} \\left[ G \\frac{e^2}{4\\pi\\varepsilon_0} \\right]^{1/2}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2017-Delhi (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q32_2016",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Application of Dimensions",
+    "year": 2016,
+    "shiftLabel": "2016 - II",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "Planck's constant ($h$), speed of light in vacuum ($c$) and Newton's gravitational constant ($G$) are three fundamental constants. Which of the following combinations of these has the dimension of length?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{\\frac{hc}{G}}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\sqrt{\\frac{Gc}{h^{3/2}}}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{\\sqrt{hG}}{c^{3/2}}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{\\frac{hG}{c^{5/2}}}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2016 - II (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q33_2015",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Application of Dimensions",
+    "year": 2015,
+    "shiftLabel": "2015",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "If energy ($E$), velocity ($V$) and time ($T$) are chosen as the fundamental quantities, the dimensional formula of surface tension will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$[\\text{EV}^{-1}\\text{T}^{-2}]$"
+      },
+      {
+        "key": "B",
+        "text": "$[\\text{EV}^{-2}\\text{T}^{-2}]$"
+      },
+      {
+        "key": "C",
+        "text": "$[\\text{E}^{-2}\\text{V}^{-1}\\text{T}^{-3}]$"
+      },
+      {
+        "key": "D",
+        "text": "$[\\text{EV}^{-2}\\text{T}^{-1}]$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q34_2015",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Application of Dimensions",
+    "year": 2015,
+    "shiftLabel": "2015 - Re",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "If dimension of critical velocity of liquid flowing through a tube are expressed as $v_c \\propto [\\eta^x \\rho^y r^z]$ where $\\eta$, $\\rho$ and $r$ are the coefficient of viscosity of liquid, density of liquid and radius of the tube respectively, then the values of $x$, $y$ and $z$ are given by:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1, 1, 1$"
+      },
+      {
+        "key": "B",
+        "text": "$1, -1, -1$"
+      },
+      {
+        "key": "C",
+        "text": "$-1, -1, 1$"
+      },
+      {
+        "key": "D",
+        "text": "$-1, -1, -1$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 - Re (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q35_2014",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Application of Dimensions",
+    "year": 2014,
+    "shiftLabel": "2014",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If Force ($F$), Velocity ($V$) and Time ($T$) are taken as fundamental units, then the dimensions of mass are:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$[\\text{F V T}^{-1}]$"
+      },
+      {
+        "key": "B",
+        "text": "$[\\text{F V T}^{-2}]$"
+      },
+      {
+        "key": "C",
+        "text": "$[\\text{F V}^{-1} \\text{T}^{-1}]$"
+      },
+      {
+        "key": "D",
+        "text": "$[\\text{F V}^{-1} \\text{T}]$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2014 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q37_2006",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Application of Dimensions",
+    "year": 2006,
+    "shiftLabel": "2006",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The velocity $v$ of a particle at time $t$ is given by $v = at + \\frac{b}{t + c}$, where $a$, $b$ and $c$ are constants. The dimensions of $a$, $b$ and $c$ are respectively:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$[\\text{LT}^{-2}]$, $[\\text{L}]$ and $[\\text{T}]$"
+      },
+      {
+        "key": "B",
+        "text": "$[\\text{L}]$, $[\\text{T}]$ and $[\\text{LT}^2]$"
+      },
+      {
+        "key": "C",
+        "text": "$[\\text{L}^2\\text{T}^2]$, $[\\text{LT}]$ and $[\\text{L}]$"
+      },
+      {
+        "key": "D",
+        "text": "$[\\text{L}]$, $[\\text{LT}]$ and $[\\text{T}^2]$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2006 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q38_2005",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Application of Dimensions",
+    "year": 2005,
+    "shiftLabel": "2005",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The ratio of the dimensions of Planck's constant and that of the moment of inertia is the dimension of:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Frequency"
+      },
+      {
+        "key": "B",
+        "text": "Velocity"
+      },
+      {
+        "key": "C",
+        "text": "Angular momentum"
+      },
+      {
+        "key": "D",
+        "text": "Time"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2005 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q39_1996",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Application of Dimensions",
+    "year": 1996,
+    "shiftLabel": "1996",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "An equation is given here $\\left(P + \\frac{a}{V^2}\\right) = b\\frac{\\theta}{V}$ where $P$ = Pressure, $V$ = Volume and $\\theta$ = Absolute temperature. If $a$ and $b$ are constants, the dimensions of $a$ will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$[\\text{ML}^{-5}\\text{T}^{-1}]$"
+      },
+      {
+        "key": "B",
+        "text": "$[\\text{ML}^5\\text{T}^1]$"
+      },
+      {
+        "key": "C",
+        "text": "$[\\text{ML}^5\\text{T}^{-2}]$"
+      },
+      {
+        "key": "D",
+        "text": "$[\\text{M}^{-1}\\text{L}^5\\text{T}^2]$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1996 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q40_1993",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Application of Dimensions",
+    "year": 1993,
+    "shiftLabel": "1993",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Turpentine oil is flowing through a tube of length $l$ and radius $r$. The pressure difference between the two ends of the tube is $P$. The viscosity of oil is given by $\\eta = \\frac{P(r^2 - x^2)}{4vl}$ where $v$ is the velocity of oil at a distance $x$ from the axis of the tube. The dimensions of $\\eta$ are:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$[\\text{M}^0\\text{L}^0\\text{T}^0]$"
+      },
+      {
+        "key": "B",
+        "text": "$[\\text{MLT}^{-1}]$"
+      },
+      {
+        "key": "C",
+        "text": "$[\\text{ML}^2\\text{T}^{-2}]$"
+      },
+      {
+        "key": "D",
+        "text": "$[\\text{ML}^{-1}\\text{T}^{-1}]$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1993 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q41_1993",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Application of Dimensions",
+    "year": 1993,
+    "shiftLabel": "1993",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The time dependence of a physical quantity $p$ is given by $p = p_0 \\exp(-\\alpha t^2)$, where $\\alpha$ is constant and $t$ is the time. The constant $\\alpha$:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Is dimensionless"
+      },
+      {
+        "key": "B",
+        "text": "Has dimensions $[\\text{T}^{-2}]$"
+      },
+      {
+        "key": "C",
+        "text": "Has dimensions $[\\text{T}^2]$"
+      },
+      {
+        "key": "D",
+        "text": "Has dimensions of $p$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1993 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q42_1992",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Application of Dimensions",
+    "year": 1992,
+    "shiftLabel": "1992",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "$P$ represents radiation pressure, $c$ represents speed of light and $S$ represents radiation energy striking per unit area per sec. The non-zero integers $x, y, z$ such that $P^x S^y c^z$ is dimensionless are:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$x = 1, y = 1, z = 1$"
+      },
+      {
+        "key": "B",
+        "text": "$x = -1, y = 1, z = 1$"
+      },
+      {
+        "key": "C",
+        "text": "$x = 1, y = -1, z = 1$"
+      },
+      {
+        "key": "D",
+        "text": "$x = 1, y = -1, z = -1$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1992 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q43_1990",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Application of Dimensions",
+    "year": 1990,
+    "shiftLabel": "1990",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The frequency of vibration $f$ of a mass $m$ suspended from a spring of spring constant $k$ is given by a relation $f = a m^x k^y$, where $a$ is a dimensionless constant. The values of $x$ and $y$ are:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$x = \\frac{1}{2}, y = \\frac{1}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$x = -\\frac{1}{2}, y = -\\frac{1}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$x = \\frac{1}{2}, y = -\\frac{1}{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$x = -\\frac{1}{2}, y = \\frac{1}{2}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1990 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q44_2020",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Errors",
+    "year": 2020,
+    "shiftLabel": "2020-Covid",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "The intervals measured by a clock given the following readings: $1.25\\text{ s}$, $1.24\\text{ s}$, $1.27\\text{ s}$, $1.21\\text{ s}$ and $1.28\\text{ s}$. What is the percentage relative error in the observations?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$4\\%$"
+      },
+      {
+        "key": "B",
+        "text": "$16\\%$"
+      },
+      {
+        "key": "C",
+        "text": "$1.6\\%$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\%$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2020-Covid (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q45_2019",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Errors",
+    "year": 2019,
+    "shiftLabel": "2019",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "In an experiment, the percentage of error occurred in the measurement of physical quantities $A$, $B$, $C$ and $D$ are $1\\%$, $2\\%$, $3\\%$ and $4\\%$ respectively. Then the maximum percentage of error in the measurement of $X$, where $X = \\frac{A^2 B^{1/2}}{C^{1/3} D^3}$ will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\left(\\frac{3}{13}\\right)\\%$"
+      },
+      {
+        "key": "B",
+        "text": "$16\\%$"
+      },
+      {
+        "key": "C",
+        "text": "$-10\\%$"
+      },
+      {
+        "key": "D",
+        "text": "$10\\%$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2019 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q46_2013",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Errors",
+    "year": 2013,
+    "shiftLabel": "2013",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "In an experiment four quantities $a$, $b$, $c$ and $d$ are measured with percentage error $1\\%$, $2\\%$, $3\\%$ and $4\\%$ respectively. Quantity $P$ is calculated as follows $P = \\frac{a^3 b^2}{cd}$. $\\%$ error in $P$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$4\\%$"
+      },
+      {
+        "key": "B",
+        "text": "$14\\%$"
+      },
+      {
+        "key": "C",
+        "text": "$10\\%$"
+      },
+      {
+        "key": "D",
+        "text": "$7\\%$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2013 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q47_2010",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Errors",
+    "year": 2010,
+    "shiftLabel": "2010 Mains",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A student measures the distance traversed in free fall of a body, initially at rest in a given time. He used this data to estimate $g$, the acceleration due to gravity. If the maximum percentage errors in measurement of the distance and the time are $e_1$ and $e_2$ respectively, the percentage error in the estimation of $g$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$e_2 - e_1$"
+      },
+      {
+        "key": "B",
+        "text": "$e_1 + 2e_2$"
+      },
+      {
+        "key": "C",
+        "text": "$e_1 + e_2$"
+      },
+      {
+        "key": "D",
+        "text": "$e_1 - 2e_2$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2010 Mains (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q48_2008",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Errors",
+    "year": 2008,
+    "shiftLabel": "2008",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "If the error in the measurement of radius of a sphere is $2\\%$, then the error in the determination of volume of the sphere will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$2\\%$"
+      },
+      {
+        "key": "B",
+        "text": "$4\\%$"
+      },
+      {
+        "key": "C",
+        "text": "$6\\%$"
+      },
+      {
+        "key": "D",
+        "text": "$8\\%$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2008 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q49_1999",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Errors",
+    "year": 1999,
+    "shiftLabel": "1999",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "The error in measurement of radius of a sphere is $0.1\\%$ then error in its volume is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.3\\%$"
+      },
+      {
+        "key": "B",
+        "text": "$0.4\\%$"
+      },
+      {
+        "key": "C",
+        "text": "$0.5\\%$"
+      },
+      {
+        "key": "D",
+        "text": "$0.6\\%$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1999 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q50_1996",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Errors",
+    "year": 1996,
+    "shiftLabel": "1996",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "The density of a cube is measured by measuring its mass and length of its sides. If the maximum error in the measurement of mass and lengths are $3\\%$ and $2\\%$ respectively, the maximum error in the measurement of density would be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$12\\%$"
+      },
+      {
+        "key": "B",
+        "text": "$14\\%$"
+      },
+      {
+        "key": "C",
+        "text": "$7\\%$"
+      },
+      {
+        "key": "D",
+        "text": "$9\\%$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1996 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q51_1995",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Errors",
+    "year": 1995,
+    "shiftLabel": "1995",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "Percentage errors in the measurement of mass and speed are $2\\%$ and $3\\%$ respectively. The error in the estimate of kinetic energy obtained by measuring mass and speed will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$8\\%$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\%$"
+      },
+      {
+        "key": "C",
+        "text": "$12\\%$"
+      },
+      {
+        "key": "D",
+        "text": "$10\\%$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1995 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q52_1991",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Errors",
+    "year": 1991,
+    "shiftLabel": "1991",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A certain body weighs $22.42\\text{ g}$ and has a measured volume of $4.7\\text{ cc}$. The possible error in the measurement of mass and volume are $0.01\\text{ g}$ and $0.1\\text{ cc}$. Then maximum error in the density will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$22\\%$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\%$"
+      },
+      {
+        "key": "C",
+        "text": "$0.2\\%$"
+      },
+      {
+        "key": "D",
+        "text": "$0.02\\%$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1991 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q53_2022",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Significant Figures",
+    "year": 2022,
+    "shiftLabel": "2022",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "The area of a rectangular field (in $\\text{m}^2$) of length $55.3\\text{ m}$ and breadth $25\\text{ m}$ after rounding off the value for correct significant digits is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$14 \\times 10^2$"
+      },
+      {
+        "key": "B",
+        "text": "$138 \\times 10^1$"
+      },
+      {
+        "key": "C",
+        "text": "$1382$"
+      },
+      {
+        "key": "D",
+        "text": "$1382.5$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2022 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q54_2020",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Significant Figures",
+    "year": 2020,
+    "shiftLabel": "2020",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "EASY",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "Taking into account of the significant figures, what is the value of $9.99\\text{ m} - 0.0099\\text{ m}$?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$9.98\\text{ m}$"
+      },
+      {
+        "key": "B",
+        "text": "$9.980\\text{ m}$"
+      },
+      {
+        "key": "C",
+        "text": "$9.9\\text{ m}$"
+      },
+      {
+        "key": "D",
+        "text": "$9.9801\\text{ m}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2020 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q55_2021",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Measuring Instruments",
+    "year": 2021,
+    "shiftLabel": "2021",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "A screw gauge gives the following readings when used to measure the diameter of a wire:\nMain scale reading: $0\\text{ mm}$\nCircular scale reading: $52\\text{ divisions}$\nGiven that $1\\text{ mm}$ on main scale corresponds to $100\\text{ divisions}$ on the circular scale. The diameter of the wire from the above data is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.026\\text{ cm}$"
+      },
+      {
+        "key": "B",
+        "text": "$0.26\\text{ cm}$"
+      },
+      {
+        "key": "C",
+        "text": "$0.052\\text{ cm}$"
+      },
+      {
+        "key": "D",
+        "text": "$0.52\\text{ cm}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2021 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q56_2020",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Measuring Instruments",
+    "year": 2020,
+    "shiftLabel": "2020",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "A screw gauge has least count of $0.01\\text{ mm}$ and there are $50\\text{ divisions}$ in its circular scale. The pitch of the screw gauge is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.25\\text{ mm}$"
+      },
+      {
+        "key": "B",
+        "text": "$0.5\\text{ mm}$"
+      },
+      {
+        "key": "C",
+        "text": "$1.0\\text{ mm}$"
+      },
+      {
+        "key": "D",
+        "text": "$0.01\\text{ mm}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2020 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch01_q57_2018",
+    "chapterId": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Measuring Instruments",
+    "year": 2018,
+    "shiftLabel": "2018",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "A student measured the diameter of a small steel ball using a screw gauge of least count $0.001\\text{ cm}$. The main scale reading is $5\\text{ mm}$ and zero of circular scale division coincides with $25\\text{ divisions}$ above the reference level. If screw gauge has a zero error of $-0.004\\text{ cm}$, the correct diameter of the ball is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.053\\text{ cm}$"
+      },
+      {
+        "key": "B",
+        "text": "$0.525\\text{ cm}$"
+      },
+      {
+        "key": "C",
+        "text": "$0.521\\text{ cm}$"
+      },
+      {
+        "key": "D",
+        "text": "$0.529\\text{ cm}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2018 (user-supplied JSON)",
+    "isPublished": true
+  }
+]

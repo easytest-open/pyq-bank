@@ -1,0 +1,2326 @@
+[
+  {
+    "id": "neet_phy_ch03_q01_2016",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vectors",
+    "year": 2016,
+    "shiftLabel": "2016 - I",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If the magnitude of sum of two vectors is equal to the magnitude of difference of the two vectors, the angle between these vectors is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$90^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$45^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$180^\\circ$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2016 - I (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q02_2016",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vectors",
+    "year": 2016,
+    "shiftLabel": "2016 - I",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle moves so that its position vector is given by $\\vec{r} = \\cos\\omega t\\hat{x} + \\sin\\omega t\\hat{y}$ where $\\omega$ is a constant. Which of the following is true?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Velocity and acceleration both are perpendicular to $\\vec{r}$"
+      },
+      {
+        "key": "B",
+        "text": "Velocity and acceleration both are parallel to $\\vec{r}$"
+      },
+      {
+        "key": "C",
+        "text": "Velocity is perpendicular to $\\vec{r}$ and acceleration is directed towards the origin"
+      },
+      {
+        "key": "D",
+        "text": "Velocity is perpendicular to $\\vec{r}$ and acceleration is directed away from the origin"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2016 - I (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q03_2015",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vectors",
+    "year": 2015,
+    "shiftLabel": "2015 Re",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If vectors $\\vec{A} = \\cos\\omega t\\hat{i} + \\sin\\omega t\\hat{j}$ and $\\vec{B} = \\cos\\frac{\\omega t}{2}\\hat{i} + \\sin\\frac{\\omega t}{2}\\hat{j}$ are functions of time, then the value of $t$ at which they are orthogonal to each other are:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$t = 0$"
+      },
+      {
+        "key": "B",
+        "text": "$t = \\frac{\\pi}{4\\omega}$"
+      },
+      {
+        "key": "C",
+        "text": "$t = \\frac{\\pi}{2\\omega}$"
+      },
+      {
+        "key": "D",
+        "text": "$t = \\frac{\\pi}{\\omega}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 Re (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q04_2010",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vectors",
+    "year": 2010,
+    "shiftLabel": "2010 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Six vectors, $\\vec{a}$ to $\\vec{f}$ have the magnitudes and directions indicated in the figure. Which of the following statements are true?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\vec{b} + \\vec{e} = \\vec{f}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\vec{b} + \\vec{c} = \\vec{f}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\vec{d} + \\vec{c} = \\vec{f}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\vec{d} + \\vec{e} = \\vec{f}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2010 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q05_2006",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vectors",
+    "year": 2006,
+    "shiftLabel": "2006",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The vectors $\\vec{A}$ and $\\vec{B}$ are such that $|\\vec{A} + \\vec{B}| = |\\vec{A} - \\vec{B}|$. The angle between the two vectors is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$45^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$90^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$60^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$75^\\circ$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2006 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q06_2005",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vectors",
+    "year": 2005,
+    "shiftLabel": "2005",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If a vector $2\\hat{i} + 3\\hat{j} + 8\\hat{k}$ is perpendicular to the vector $4\\hat{j} - 4\\hat{i} + \\alpha\\hat{k}$, then the value of $\\alpha$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1/2$"
+      },
+      {
+        "key": "B",
+        "text": "$-1/2$"
+      },
+      {
+        "key": "C",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "text": "$-1$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2005 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q07_2005",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vectors",
+    "year": 2005,
+    "shiftLabel": "2005",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If the angle between $\\vec{A}$ and $\\vec{B}$ is $\\theta$, the value of the product $(\\vec{B} \\times \\vec{A}) \\cdot \\vec{A}$ is equal to:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$BA^2 \\sin\\theta$"
+      },
+      {
+        "key": "B",
+        "text": "$BA^2 \\cos\\theta$"
+      },
+      {
+        "key": "C",
+        "text": "$BA^2 \\sin\\theta \\cos\\theta$"
+      },
+      {
+        "key": "D",
+        "text": "Zero"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2005 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q08_2004",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vectors",
+    "year": 2004,
+    "shiftLabel": "2004",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If $|\\vec{A} \\times \\vec{B}| = \\sqrt{3}\\,\\vec{A} \\cdot \\vec{B}$, then the value of $|\\vec{A} + \\vec{B}|$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\left(A^2 + B^2 + \\frac{AB}{\\sqrt{3}}\\right)^{1/2}$"
+      },
+      {
+        "key": "B",
+        "text": "$A + B$"
+      },
+      {
+        "key": "C",
+        "text": "$\\left(A^2 + B^2 + \\sqrt{3}AB\\right)^{1/2}$"
+      },
+      {
+        "key": "D",
+        "text": "$(A^2 + B^2 + AB)^{1/2}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2004 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q09_2003",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vectors",
+    "year": 2003,
+    "shiftLabel": "2003",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The vector sum of two forces is perpendicular to their vector differences. In that case, the forces:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Are equal to each other"
+      },
+      {
+        "key": "B",
+        "text": "Are equal to each other in magnitude"
+      },
+      {
+        "key": "C",
+        "text": "Are not equal to each other in magnitude"
+      },
+      {
+        "key": "D",
+        "text": "Cannot be predicted"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2003 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q10_2001",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vectors",
+    "year": 2001,
+    "shiftLabel": "2001",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If $|\\vec{A} + \\vec{B}| = |\\vec{A}| + |\\vec{B}|$, then angle between $A$ and $B$ will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$90^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$120^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$0^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$60^\\circ$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2001 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q11_1997",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vectors",
+    "year": 1997,
+    "shiftLabel": "1997",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Identify the vector quantity among the following:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Distance"
+      },
+      {
+        "key": "B",
+        "text": "Angular momentum"
+      },
+      {
+        "key": "C",
+        "text": "Heat"
+      },
+      {
+        "key": "D",
+        "text": "Energy"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1997 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q12_1995",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vectors",
+    "year": 1995,
+    "shiftLabel": "1995",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The position vector of a particle is $\\vec{r} = (a\\cos\\omega t)\\hat{i} + (a\\sin\\omega t)\\hat{j}$. The velocity of the particle is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Directed towards the origin"
+      },
+      {
+        "key": "B",
+        "text": "Directed away from the origin"
+      },
+      {
+        "key": "C",
+        "text": "Parallel to the position vector"
+      },
+      {
+        "key": "D",
+        "text": "Perpendicular to the position vector"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1995 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q13_1994",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vectors",
+    "year": 1994,
+    "shiftLabel": "1994",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The angle between the two vectors $\\vec{A} = 3\\hat{i} + 4\\hat{j} + 5\\hat{k}$ and $\\vec{B} = 3\\hat{i} + 4\\hat{j} - 5\\hat{k}$ will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$90^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$180^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "Zero"
+      },
+      {
+        "key": "D",
+        "text": "$45^\\circ$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1994 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q14_1992",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vectors",
+    "year": 1992,
+    "shiftLabel": "1992",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The resultant of $\\vec{A} \\times 0$ will be equal to:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Zero"
+      },
+      {
+        "key": "B",
+        "text": "$A$"
+      },
+      {
+        "key": "C",
+        "text": "Zero vector"
+      },
+      {
+        "key": "D",
+        "text": "Unit vector"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1992 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q15_1988",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vectors",
+    "year": 1988,
+    "shiftLabel": "1988",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The magnitude of vectors $\\vec{A}$, $\\vec{B}$ and $\\vec{C}$ are $3$, $4$ and $5$ units respectively. If $\\vec{A} + \\vec{B} = \\vec{C}$, the angle between $\\vec{A}$ and $\\vec{B}$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\pi/2$"
+      },
+      {
+        "key": "B",
+        "text": "$\\cos^{-1}(0.6)$"
+      },
+      {
+        "key": "C",
+        "text": "$\\tan^{-1}(7/5)$"
+      },
+      {
+        "key": "D",
+        "text": "$\\pi/4$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1988 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q16_2017",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion in a Plane with Constant Acceleration",
+    "year": 2017,
+    "shiftLabel": "2017-Delhi",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The '$x$' and '$y$' coordinates of the particle at any time are $x = 5t - 2t^2$ and $y = 10t$, respectively, where '$x$' and '$y$' are in metres and '$t$' in seconds. The acceleration of the particle at $t = 2\\text{ s}$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$5\\text{ m/s}^2$"
+      },
+      {
+        "key": "B",
+        "text": "$-4\\text{ m/s}^2$"
+      },
+      {
+        "key": "C",
+        "text": "$-8\\text{ m/s}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$0$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2017-Delhi (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q17_2015",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion in a Plane with Constant Acceleration",
+    "year": 2015,
+    "shiftLabel": "2015",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The position vector of a particle $\\vec{R}$ as a function of time is given by:\n$\\vec{R} = 4\\sin(2\\pi t)\\hat{i} + 4\\cos(2\\pi t)\\hat{j}$\nWhere $R$ is in metres, $t$ is in seconds and $\\hat{i}$ and $\\hat{j}$ denote unit vectors along $x$ and $y$-direction, respectively. Which one of the following statements is wrong for the motion of particle?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Path of the particle is a circle of radius $4\\text{ metre}$"
+      },
+      {
+        "key": "B",
+        "text": "Acceleration vectors is along $-\\vec{R}$"
+      },
+      {
+        "key": "C",
+        "text": "Magnitude of acceleration vector is $\\frac{v^2}{R}$ where $v$ is the velocity of particle"
+      },
+      {
+        "key": "D",
+        "text": "Magnitude of the velocity of particle is $8\\text{ metre/second}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q18_2014",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion in a Plane with Constant Acceleration",
+    "year": 2014,
+    "shiftLabel": "2014",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle is moving such that its position coordinates $(x, y)$ are:\n$(2\\text{ m}, 3\\text{ m})$ at time $t = 0$,\n$(6\\text{ m}, 7\\text{ m})$ at time $t = 2\\text{ s}$ and\n$(13\\text{ m}, 14\\text{ m})$ at time $t = 5\\text{ s}$.\nAverage velocity vector ($\\vec{v}_{\\text{av}}$) from $t = 0$ to $t = 5\\text{ s}$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{5}(13\\hat{i} + 14\\hat{j})$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{7}{3}(\\hat{i} + \\hat{j})$"
+      },
+      {
+        "key": "C",
+        "text": "$2(\\hat{i} + \\hat{j})$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{11}{5}(\\hat{i} + \\hat{j})$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2014 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q19_2012",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion in a Plane with Constant Acceleration",
+    "year": 2012,
+    "shiftLabel": "2012 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle has initial velocity $(2\\hat{i} + 3\\hat{j})$ and acceleration $(0.3\\hat{i} + 0.2\\hat{j})$. The magnitude of velocity after $10\\text{ sec}$ will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$9\\sqrt{2}\\text{ units}$"
+      },
+      {
+        "key": "B",
+        "text": "$5\\sqrt{2}\\text{ units}$"
+      },
+      {
+        "key": "C",
+        "text": "$5\\text{ units}$"
+      },
+      {
+        "key": "D",
+        "text": "$9\\text{ units}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2012 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q20_2011",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion in a Plane with Constant Acceleration",
+    "year": 2011,
+    "shiftLabel": "2011 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body is moving with velocity $30\\text{ m/s}$ towards east. After $10\\text{ seconds}$ its velocity becomes $40\\text{ m/s}$ towards north. The average acceleration of the body is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1\\text{ m/s}^2$"
+      },
+      {
+        "key": "B",
+        "text": "$7\\text{ m/s}^2$"
+      },
+      {
+        "key": "C",
+        "text": "$7\\text{ m/s}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$5\\text{ m/s}^2$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2011 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q21_2011",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion in a Plane with Constant Acceleration",
+    "year": 2011,
+    "shiftLabel": "2011 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle of mass $m$ is released from rest and follows a parabolic path as shown. Assuming that the displacement of the mass from the origin is small, which graph correctly depicts the position of the particle as a function of time?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Graph (a): cosine-like x(t) starting from positive maximum",
+        "imageUrl": "/pyq-diagrams/neet_phy_ch03/q21_a.png"
+      },
+      {
+        "key": "B",
+        "text": "Graph (b): piecewise linear triangular x(t) starting negative",
+        "imageUrl": "/pyq-diagrams/neet_phy_ch03/q21_b.png"
+      },
+      {
+        "key": "C",
+        "text": "Graph (c): piecewise linear x(t) starting positive",
+        "imageUrl": "/pyq-diagrams/neet_phy_ch03/q21_c.png"
+      },
+      {
+        "key": "D",
+        "text": "Graph (d): sine-like x(t) starting from zero",
+        "imageUrl": "/pyq-diagrams/neet_phy_ch03/q21_d.png"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2011 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q22_2010",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion in a Plane with Constant Acceleration",
+    "year": 2010,
+    "shiftLabel": "2010 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle has initial velocity $3\\hat{i} + 4\\hat{j}$ and has acceleration $0.4\\hat{i} + 0.3\\hat{j}$. Its speed after $10\\text{ s}$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$10\\text{ units}$"
+      },
+      {
+        "key": "B",
+        "text": "$7\\text{ units}$"
+      },
+      {
+        "key": "C",
+        "text": "$7\\sqrt{2}\\text{ units}$"
+      },
+      {
+        "key": "D",
+        "text": "$8.5\\text{ units}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2010 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q23_2007",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion in a Plane with Constant Acceleration",
+    "year": 2007,
+    "shiftLabel": "2007",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle starting from the origin $(0, 0)$ moves in a straight line in the $(x, y)$ plane. Its coordinates at a later time are $(\\sqrt{3}, 3)$. The path of the particle makes with the $x$-axis an angle of:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$45^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$60^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$0^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$30^\\circ$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2007 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q24_2005",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion in a Plane with Constant Acceleration",
+    "year": 2005,
+    "shiftLabel": "2005",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two boys are standing at the ends $A$ and $B$ of a ground, where $AB = a$. The boy at $B$ starts running in a direction perpendicular to $AB$ with velocity $v_1$. The boy at $A$ starts running simultaneously with velocity $v$ and catches the other boy in a time $t$, where $t$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{a}{\\sqrt{v^2 + v_1^2}}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{a}{\\sqrt{v^2 - v_1^2}}$"
+      },
+      {
+        "key": "C",
+        "text": "$a/(v - v_1)$"
+      },
+      {
+        "key": "D",
+        "text": "$a/(v + v_1)$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2005 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q25_1998",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion in a Plane with Constant Acceleration",
+    "year": 1998,
+    "shiftLabel": "1998",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A rigid rod is placed against the wall as shown in figure. When its velocity of lower end is $10\\text{ m s}^{-1}$ and its base makes an angle $\\alpha = 60^\\circ$ with horizontal, then the vertical velocity of its end $B$ will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$10\\sqrt{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$10/\\sqrt{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$5\\sqrt{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$5/\\sqrt{3}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1998 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q26_2022",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 2022,
+    "shiftLabel": "2022",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A ball is projected with a velocity, $10\\text{ m s}^{-1}$, at an angle of $60^\\circ$ with the vertical direction. Its speed at the highest point of its trajectory will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$10\\text{ m s}^{-1}$"
+      },
+      {
+        "key": "B",
+        "text": "Zero"
+      },
+      {
+        "key": "C",
+        "text": "$5\\sqrt{3}\\text{ m s}^{-1}$"
+      },
+      {
+        "key": "D",
+        "text": "$5\\text{ m s}^{-1}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2022 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q27_2021",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 2021,
+    "shiftLabel": "2021",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A particle moving in a circle of radius $R$ with a uniform speed takes a time $T$ to complete one revolution. If this particle were projected with the same speed at an angle '$\\theta$' to the horizontal, the maximum height attained by it equals $4R$. The angle of projection, $\\theta$, is then given by:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\theta = \\cos^{-1}\\left(\\frac{\\pi^2 R}{gT^2}\\right)^{1/2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\theta = \\sin^{-1}\\left(\\frac{\\pi^2 R}{gT^2}\\right)^{1/2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\theta = \\sin^{-1}\\left(\\frac{2gT^2}{\\pi^2 R}\\right)^{1/2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\theta = \\cos^{-1}\\left(\\frac{gT^2}{\\pi^2 R}\\right)^{1/2}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2021 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q28_2021",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 2021,
+    "shiftLabel": "2021",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A car starts from rest and accelerates at $5\\text{ m/s}^2$. At $t = 4\\text{ s}$, a ball is dropped out of a window by a person sitting in the car. What is the velocity and acceleration of the ball at $t = 6\\text{ s}$?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$20\\text{ m/s}$, $0$"
+      },
+      {
+        "key": "B",
+        "text": "$20\\sqrt{2}\\text{ m/s}$, $0$"
+      },
+      {
+        "key": "C",
+        "text": "$20\\sqrt{2}\\text{ m/s}$, $10\\text{ m/s}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$20\\text{ m/s}$, $5\\text{ m/s}^2$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2021 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q29_2014",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 2014,
+    "shiftLabel": "2014",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A projectile is fired from the surface of the earth with a velocity of $5\\text{ m s}^{-1}$ and angle $\\theta$ with the horizontal. Another projectile fired from another planet with a velocity of $3\\text{ m s}^{-1}$ at the same angle follows a trajectory which is identical with the trajectory of the projectile fired from the earth. The value of the acceleration due to gravity on the planet is (in $\\text{m s}^{-2}$) is: (given $g = 9.8\\text{ m s}^{-2}$)",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$3.5$"
+      },
+      {
+        "key": "B",
+        "text": "$5.9$"
+      },
+      {
+        "key": "C",
+        "text": "$16.3$"
+      },
+      {
+        "key": "D",
+        "text": "$110.8$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2014 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q30_2013",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 2013,
+    "shiftLabel": "2013",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The velocity of a projectile at the initial point $A$ $(2\\hat{i} + 3\\hat{j})\\text{ m/s}$. Its velocity (in $\\text{m/s}$) at point $B$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$2\\hat{i} + 3\\hat{j}$"
+      },
+      {
+        "key": "B",
+        "text": "$-2\\hat{i} - 3\\hat{j}$"
+      },
+      {
+        "key": "C",
+        "text": "$-2\\hat{i} + 3\\hat{j}$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\hat{i} - 3\\hat{j}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2013 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q31_2012",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 2012,
+    "shiftLabel": "2012 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The horizontal range and the maximum height of a projectile are equal. The angle of projection of the projectile is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\theta = \\tan^{-1}\\left(\\frac{1}{4}\\right)$"
+      },
+      {
+        "key": "B",
+        "text": "$\\theta = \\tan^{-1}(4)$"
+      },
+      {
+        "key": "C",
+        "text": "$\\theta = \\tan^{-1}(2)$"
+      },
+      {
+        "key": "D",
+        "text": "$\\theta = 45^\\circ$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2012 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q32_2011",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 2011,
+    "shiftLabel": "2011 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A missile is fired for maximum range with an initial velocity of $20\\text{ m/s}$. If $g = 10\\text{ m/s}^2$, the range of the missile is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$40\\text{ m}$"
+      },
+      {
+        "key": "B",
+        "text": "$50\\text{ m}$"
+      },
+      {
+        "key": "C",
+        "text": "$60\\text{ m}$"
+      },
+      {
+        "key": "D",
+        "text": "$20\\text{ m}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2011 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q33_2011",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 2011,
+    "shiftLabel": "2011 Mains",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A projectile is fired at an angle of $45^\\circ$ with the horizontal. Elevation angle of the projectile at its highest point as seen from the point of projection, is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$60^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$\\tan^{-1}\\frac{1}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\tan^{-1}\\left(\\frac{\\sqrt{3}}{2}\\right)$"
+      },
+      {
+        "key": "D",
+        "text": "$45^\\circ$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2011 Mains (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q34_2010",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 2010,
+    "shiftLabel": "2010 Mains",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The speed of a projectile at its maximum height is half of its initial speed. The angle of projection is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$60^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$15^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$30^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$45^\\circ$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2010 Mains (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q35_2008",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 2008,
+    "shiftLabel": "2008",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle of mass $m$ is projected with velocity $v$ making an angle of $45^\\circ$ with the horizontal. When the particle lands on the level ground the magnitude of the change in its momentum will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{2}\\,mv$"
+      },
+      {
+        "key": "B",
+        "text": "Zero"
+      },
+      {
+        "key": "C",
+        "text": "$2mv$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{mv}{\\sqrt{2}}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2008 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q36_2006",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 2006,
+    "shiftLabel": "2006",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "For angles of projection of a projectile at angles $(45^\\circ - \\theta)$ and $(45^\\circ + \\theta)$, the horizontal ranges described by the projectile are in the ratio of:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1 : 1$"
+      },
+      {
+        "key": "B",
+        "text": "$2 : 3$"
+      },
+      {
+        "key": "C",
+        "text": "$1 : 2$"
+      },
+      {
+        "key": "D",
+        "text": "$3 : 2$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2006 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q37_2002",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 2002,
+    "shiftLabel": "2002",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle (A) is dropped from a height and another particle (B) is projected in horizontal direction with speed of $5\\text{ m/s}$ from the same height, then correct statement is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Particle (A) will reach at ground first with respect to particle (B)"
+      },
+      {
+        "key": "B",
+        "text": "Particle (B) will reach at ground first with respect to particle (A)"
+      },
+      {
+        "key": "C",
+        "text": "Both particles will reach at ground simultaneously"
+      },
+      {
+        "key": "D",
+        "text": "Both particles will reach at ground with same speed"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2002 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q38_2001",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 2001,
+    "shiftLabel": "2001",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle is projected making angle $45^\\circ$ with horizontal having kinetic energy $K$. The kinetic energy at highest point will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{K}{\\sqrt{2}}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{K}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$2K$"
+      },
+      {
+        "key": "D",
+        "text": "$K$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2001 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q39_2000",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 2000,
+    "shiftLabel": "2000",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two projectiles of same mass and with same velocity are thrown at an angle $60^\\circ$ and $30^\\circ$ with the horizontal, then which quantity will remain same:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Time of flight"
+      },
+      {
+        "key": "B",
+        "text": "Horizontal range of projectile"
+      },
+      {
+        "key": "C",
+        "text": "Max height acquired"
+      },
+      {
+        "key": "D",
+        "text": "All of them"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2000 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q40_1999",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 1999,
+    "shiftLabel": "1999",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two particles separated at a horizontal distance $x$ as shown in fig. are projected at the same line as shown in fig. with different initial speeds. The time after which the horizontal distance between them become zero:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{x}{u}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{u}{2x}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{2u}{x}$"
+      },
+      {
+        "key": "D",
+        "text": "None of these"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1999 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q41_1999",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 1999,
+    "shiftLabel": "1999",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two particles are projected with same initial velocity, one makes angle $\\theta$ with horizontal while other makes angle $\\theta$ with vertical. If their common range is $R$ then product of their time of flight is directly proportional to:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$R$"
+      },
+      {
+        "key": "B",
+        "text": "$R^2$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{R}$"
+      },
+      {
+        "key": "D",
+        "text": "$R^0$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1999 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q42_1992",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 1992,
+    "shiftLabel": "1992, 90",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If a body $A$ of mass $M$ is thrown with velocity $v$ at an angle of $30^\\circ$ to the horizontal and another body $B$ of the same mass is thrown with the same speed at an angle of $60^\\circ$ to the horizontal, the ratio of horizontal range of $A$ to $B$ will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1 : 3$"
+      },
+      {
+        "key": "B",
+        "text": "$1 : 1$"
+      },
+      {
+        "key": "C",
+        "text": "$1 : \\sqrt{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{3} : 1$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1992, 90 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q43_1990",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Projectile Motion",
+    "year": 1990,
+    "shiftLabel": "1990",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The maximum range of a gun of horizontal terrain is $16\\text{ km}$. If $g = 10\\text{ m s}^{-2}$, then muzzle velocity of a shell must be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$160\\text{ m s}^{-1}$"
+      },
+      {
+        "key": "B",
+        "text": "$200\\sqrt{2}\\text{ m s}^{-1}$"
+      },
+      {
+        "key": "C",
+        "text": "$400\\text{ m s}^{-1}$"
+      },
+      {
+        "key": "D",
+        "text": "$800\\text{ m s}^{-1}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1990 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q44_2019",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Relative Velocity in 2-D",
+    "year": 2019,
+    "shiftLabel": "2019",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "The speed of a swimmer in still water is $20\\text{ m/s}$. The speed of river water is $10\\text{ m/s}$ and is flowing due east. If he is standing on the south bank and wishes to cross the river along the shortest path, the angle at which he should make his strokes w.r.t. north is given by:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$30^\\circ$ west"
+      },
+      {
+        "key": "B",
+        "text": "$0^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$60^\\circ$ west"
+      },
+      {
+        "key": "D",
+        "text": "$45^\\circ$ west"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2019 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q45_2015",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Relative Velocity in 2-D",
+    "year": 2015,
+    "shiftLabel": "2015",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A ship $A$ is moving Westwards with a speed of $10\\text{ km/h}$ and a ship $B$ $100\\text{ km}$ South of $A$, is moving Northwards with a speed of $10\\text{ km/h}$. The time after which the distance between them becomes shortest, is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$5\\text{ h}$"
+      },
+      {
+        "key": "B",
+        "text": "$5\\sqrt{2}\\text{ h}$"
+      },
+      {
+        "key": "C",
+        "text": "$10\\sqrt{2}\\text{ h}$"
+      },
+      {
+        "key": "D",
+        "text": "$0\\text{ h}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q46_2000",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Relative Velocity in 2-D",
+    "year": 2000,
+    "shiftLabel": "2000",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The width of river is $1\\text{ km}$. The velocity of boat is $5\\text{ km/hr}$. The boat covered the width of river with shortest possible path in $15\\text{ min}$. Then the velocity of river stream is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$3\\text{ km/hr}$"
+      },
+      {
+        "key": "B",
+        "text": "$4\\text{ km/hr}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt{29}\\text{ km/hr}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{41}\\text{ km/hr}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2000 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q47_1998",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Relative Velocity in 2-D",
+    "year": 1998,
+    "shiftLabel": "1998",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The speed of a boat is $5\\text{ km/hr}$ in still water. It crosses a river of width $1\\text{ km}$ along the shortest possible path in $15\\text{ minutes}$. The velocity of river water is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$3\\text{ km/hr}$"
+      },
+      {
+        "key": "B",
+        "text": "$4\\text{ km/hr}$"
+      },
+      {
+        "key": "C",
+        "text": "$5\\text{ km/hr}$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\text{ km/hr}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1998 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q48_1994",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Relative Velocity in 2-D",
+    "year": 1994,
+    "shiftLabel": "1994, 93",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A boat is sent across a river with a velocity of $8\\text{ km h}^{-1}$. If the resultant velocity of boat is $10\\text{ km h}^{-1}$, then velocity of river is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$12.8\\text{ km h}^{-1}$"
+      },
+      {
+        "key": "B",
+        "text": "$6\\text{ km h}^{-1}$"
+      },
+      {
+        "key": "C",
+        "text": "$8\\text{ km h}^{-1}$"
+      },
+      {
+        "key": "D",
+        "text": "$10\\text{ km h}^{-1}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1994, 93 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q49_1989",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Relative Velocity in 2-D",
+    "year": 1989,
+    "shiftLabel": "1989",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A bus is moving on a straight road towards north with a uniform speed of $50\\text{ km/hour}$ then it turns left through $90^\\circ$. If the speed remains unchanged after turning, the increase in the velocity of bus in the turning process is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$70.7\\text{ km/hr}$ along south-west direction"
+      },
+      {
+        "key": "B",
+        "text": "Zero"
+      },
+      {
+        "key": "C",
+        "text": "$50\\text{ km/hr}$ along west"
+      },
+      {
+        "key": "D",
+        "text": "$70.7\\text{ km/hr}$ along north-west direction"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1989 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q50_2019",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Uniform Circular Motion",
+    "year": 2019,
+    "shiftLabel": "2019",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "Two particles $A$ and $B$ are moving in uniform circular motion in concentric circles of radii $r_A$ and $r_B$ with speed $v_A$ and $v_B$ respectively. Their time period of rotation is the same. The ratio of angular speed of $A$ to that of $B$ will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$r_A : r_B$"
+      },
+      {
+        "key": "B",
+        "text": "$v_A : v_B$"
+      },
+      {
+        "key": "C",
+        "text": "$r_B : r_A$"
+      },
+      {
+        "key": "D",
+        "text": "$1 : 1$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2019 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q51_2019",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Uniform Circular Motion",
+    "year": 2019,
+    "shiftLabel": "2019",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "When an object is shot from the bottom of a long smooth inclined plane kept at an angle $60^\\circ$ with horizontal, it can travel a distance $x_1$ along the plane. But when the inclination is decreased to $30^\\circ$ and the same object is shot with the same velocity, it can travel $x_2$ distance. Then $x_1 : x_2$ will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1 : \\sqrt{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\sqrt{2} : 1$"
+      },
+      {
+        "key": "C",
+        "text": "$1 : \\sqrt{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$1 : 2\\sqrt{3}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2019 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q52_2011",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Uniform Circular Motion",
+    "year": 2011,
+    "shiftLabel": "2011 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle moves in a circle of radius $5\\text{ cm}$ with constant speed and time period $0.2\\pi\\text{ s}$. The acceleration of the particle is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$15\\text{ m/s}^2$"
+      },
+      {
+        "key": "B",
+        "text": "$25\\text{ m/s}^2$"
+      },
+      {
+        "key": "C",
+        "text": "$36\\text{ m/s}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$5\\text{ m/s}^2$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2011 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q53_2010",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Uniform Circular Motion",
+    "year": 2010,
+    "shiftLabel": "2010 Mains",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle moves in $x$-$y$ plane according to rule $x = a\\sin\\omega t$ and $y = a\\cos\\omega t$. The particle follows:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "An elliptical path"
+      },
+      {
+        "key": "B",
+        "text": "A circular path"
+      },
+      {
+        "key": "C",
+        "text": "A parabolic path"
+      },
+      {
+        "key": "D",
+        "text": "A straight line path inclined equally to $x$ and $y$-axes"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2010 Mains (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q54_2003",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Uniform Circular Motion",
+    "year": 2003,
+    "shiftLabel": "2003",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle moves along a circle of radius $\\left(\\frac{20}{\\pi}\\right)\\text{ m}$ with constant tangential acceleration. If the velocity of the particle is $80\\text{ m/s}$ at the end of the second revolution after motion has begun, the tangential acceleration is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$40\\text{ m s}^{-2}$"
+      },
+      {
+        "key": "B",
+        "text": "$640\\pi\\text{ m s}^{-2}$"
+      },
+      {
+        "key": "C",
+        "text": "$160\\pi\\text{ m s}^{-2}$"
+      },
+      {
+        "key": "D",
+        "text": "$40\\pi\\text{ m s}^{-2}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2003 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q55_2001",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Uniform Circular Motion",
+    "year": 2001,
+    "shiftLabel": "2001",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two particles having mass '$M$' and '$m$' are moving in a circular path having radius $R$ and $r$ respectively. If their time period is same then the ratio of angular velocity will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{r}{R}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{R}{r}$"
+      },
+      {
+        "key": "C",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{\\frac{R}{r}}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2001 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q56_1996",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Uniform Circular Motion",
+    "year": 1996,
+    "shiftLabel": "1996",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body is whirled in a horizontal circle of radius $20\\text{ cm}$. It has an angular velocity of $10\\text{ rad/s}$. What is its linear velocity at any point on its circular path?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$20\\text{ m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\sqrt{2}\\text{ m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$10\\text{ m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\text{ m/s}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1996 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q57_1995",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Uniform Circular Motion",
+    "year": 1995,
+    "shiftLabel": "1995",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The angular speed of a flywheel making $120\\text{ revolution/minute}$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$4\\pi\\text{ rad/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$4\\pi^2\\text{ rad/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\pi\\text{ rad/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\pi\\text{ rad/s}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1995 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch03_q58_1990",
+    "chapterId": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Uniform Circular Motion",
+    "year": 1990,
+    "shiftLabel": "1990",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "An electric fan has blades of length $30\\text{ cm}$ measured from the axis of rotation. If the fan is rotating at $120\\text{ rpm}$, the acceleration of a point on the tip of the blade is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1600\\text{ m s}^{-2}$"
+      },
+      {
+        "key": "B",
+        "text": "$47.4\\text{ m s}^{-2}$"
+      },
+      {
+        "key": "C",
+        "text": "$23.7\\text{ m s}^{-2}$"
+      },
+      {
+        "key": "D",
+        "text": "$50.55\\text{ m s}^{-2}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1990 (user-supplied JSON)",
+    "isPublished": true
+  }
+]

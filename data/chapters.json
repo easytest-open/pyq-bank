@@ -1,0 +1,1219 @@
+[
+  {
+    "id": "jee_chem_bonding",
+    "examId": "jee_main",
+    "subject": "Chemistry",
+    "classLevel": 11,
+    "name": "Chemical Bonding",
+    "orderIdx": 1,
+    "topics": [
+      "VSEPR",
+      "Hybridization",
+      "MOT",
+      "Dipole Moment"
+    ]
+  },
+  {
+    "id": "jee_math_limits",
+    "examId": "jee_main",
+    "subject": "Mathematics",
+    "classLevel": 12,
+    "name": "Limits & Continuity",
+    "orderIdx": 1,
+    "topics": [
+      "Standard Limits",
+      "L Hospital Rule",
+      "Continuity",
+      "Differentiability"
+    ]
+  },
+  {
+    "id": "jee_phy_units",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Units and Measurements",
+    "orderIdx": 1,
+    "topics": [
+      "SI Units",
+      "Dimensions & Analysis",
+      "Significant Figures",
+      "Errors & Vernier/Screw Gauge"
+    ]
+  },
+  {
+    "id": "jee_phy_motion_1d",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Motion in a Straight Line",
+    "orderIdx": 2,
+    "topics": [
+      "Position & Displacement",
+      "Velocity & Acceleration",
+      "Kinematic Equations",
+      "Graphs & Free Fall"
+    ]
+  },
+  {
+    "id": "jee_phy_motion_plane",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Motion in a Plane",
+    "orderIdx": 3,
+    "topics": [
+      "Vectors",
+      "Projectile Motion",
+      "Uniform Circular Motion",
+      "Relative Velocity in 2D"
+    ]
+  },
+  {
+    "id": "jee_phy_laws_motion",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Laws of Motion",
+    "orderIdx": 4,
+    "topics": [
+      "Newton Laws & Momentum",
+      "Impulse & Conservation",
+      "Friction",
+      "Circular Dynamics & Banking"
+    ]
+  },
+  {
+    "id": "jee_phy_wep",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Work, Energy and Power",
+    "orderIdx": 5,
+    "topics": [
+      "Work-Energy Theorem",
+      "Conservative Forces & Potential Energy",
+      "Vertical Circular Motion",
+      "Power & Collisions"
+    ]
+  },
+  {
+    "id": "jee_phy_rotational",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "System of Particles and Rotational Motion",
+    "orderIdx": 6,
+    "topics": [
+      "Centre of Mass",
+      "Torque & Angular Momentum",
+      "Moment of Inertia",
+      "Rolling Motion"
+    ]
+  },
+  {
+    "id": "jee_phy_gravitation",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Gravitation",
+    "orderIdx": 7,
+    "topics": [
+      "Universal Law & g Variation",
+      "Kepler Laws",
+      "Gravitational Potential & Energy",
+      "Escape & Orbital Velocity"
+    ]
+  },
+  {
+    "id": "jee_phy_solids",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Mechanical Properties of Solids",
+    "orderIdx": 8,
+    "topics": [
+      "Stress & Strain",
+      "Hooke Law & Elastic Moduli",
+      "Stress-Strain Curve",
+      "Elastic Potential Energy"
+    ]
+  },
+  {
+    "id": "jee_phy_fluids",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Mechanical Properties of Fluids",
+    "orderIdx": 9,
+    "topics": [
+      "Pressure & Pascal Law",
+      "Buoyancy & Archimedes",
+      "Viscosity & Stokes Law",
+      "Bernoulli & Surface Tension"
+    ]
+  },
+  {
+    "id": "jee_phy_thermal",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Thermal Properties of Matter",
+    "orderIdx": 10,
+    "topics": [
+      "Thermal Expansion",
+      "Calorimetry & Phase Change",
+      "Conduction & Newton Cooling",
+      "Blackbody Radiation"
+    ]
+  },
+  {
+    "id": "jee_phy_thermo",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Thermodynamics",
+    "orderIdx": 11,
+    "topics": [
+      "First Law & PV Work",
+      "Isothermal & Adiabatic Processes",
+      "Heat Engines & Carnot Cycle",
+      "Second Law"
+    ]
+  },
+  {
+    "id": "jee_phy_ktg",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Kinetic Theory",
+    "orderIdx": 12,
+    "topics": [
+      "Ideal Gas Law",
+      "RMS & Average Speeds",
+      "Degrees of Freedom",
+      "Specific Heats & Mean Free Path"
+    ]
+  },
+  {
+    "id": "jee_phy_oscillations",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Oscillations",
+    "orderIdx": 13,
+    "topics": [
+      "SHM Kinematics",
+      "Energy in SHM",
+      "Spring-Block Systems",
+      "Simple Pendulum"
+    ]
+  },
+  {
+    "id": "jee_phy_waves",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Waves",
+    "orderIdx": 14,
+    "topics": [
+      "Transverse & Longitudinal Waves",
+      "Speed of Sound",
+      "Superposition & Standing Waves",
+      "Beats & Organ Pipes"
+    ]
+  },
+  {
+    "id": "jee_phy_electrostatics",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Electric Charges and Fields",
+    "orderIdx": 15,
+    "topics": [
+      "Coulomb Law",
+      "Electric Field & Dipole",
+      "Electric Flux",
+      "Gauss Law Applications"
+    ]
+  },
+  {
+    "id": "jee_phy_potential_cap",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Electrostatic Potential and Capacitance",
+    "orderIdx": 16,
+    "topics": [
+      "Electric Potential",
+      "Equipotential Surfaces",
+      "Parallel Plate Capacitor",
+      "Dielectrics & Energy"
+    ]
+  },
+  {
+    "id": "jee_phy_current",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Current Electricity",
+    "orderIdx": 17,
+    "topics": [
+      "Drift Velocity & Ohm Law",
+      "Resistor Networks",
+      "Kirchhoff Rules",
+      "Wheatstone & Meter Bridge"
+    ]
+  },
+  {
+    "id": "jee_phy_moving_charges",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Moving Charges and Magnetism",
+    "orderIdx": 18,
+    "topics": [
+      "Biot-Savart Law",
+      "Ampere Circuital Law",
+      "Lorentz Force",
+      "Galvanometer Conversion"
+    ]
+  },
+  {
+    "id": "jee_phy_magnetism",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Magnetism and Matter",
+    "orderIdx": 19,
+    "topics": [
+      "Bar Magnet & Field Lines",
+      "Magnetic Dipole Torque",
+      "Dia, Para & Ferromagnetism",
+      "Susceptibility & Permeability"
+    ]
+  },
+  {
+    "id": "jee_phy_emi",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Electromagnetic Induction",
+    "orderIdx": 20,
+    "topics": [
+      "Faraday & Lenz Laws",
+      "Motional EMF",
+      "Self & Mutual Inductance",
+      "Energy in Inductor"
+    ]
+  },
+  {
+    "id": "jee_phy_ac",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Alternating Current",
+    "orderIdx": 21,
+    "topics": [
+      "RMS & Peak Values",
+      "Series LCR Circuit",
+      "Resonance & Power Factor",
+      "Transformers"
+    ]
+  },
+  {
+    "id": "jee_phy_em_waves",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Electromagnetic Waves",
+    "orderIdx": 22,
+    "topics": [
+      "Displacement Current",
+      "Properties of EM Waves",
+      "Energy Density & Intensity",
+      "EM Spectrum"
+    ]
+  },
+  {
+    "id": "jee_phy_ray_optics",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Ray Optics and Optical Instruments",
+    "orderIdx": 23,
+    "topics": [
+      "Spherical Mirrors",
+      "Refraction & TIR",
+      "Lenses & Prism",
+      "Microscope & Telescope"
+    ]
+  },
+  {
+    "id": "jee_phy_wave_optics",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Wave Optics",
+    "orderIdx": 24,
+    "topics": [
+      "Huygens Principle",
+      "YDSE Interference",
+      "Single Slit Diffraction",
+      "Polarization & Malus Law"
+    ]
+  },
+  {
+    "id": "jee_phy_dual_nature",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Dual Nature of Radiation and Matter",
+    "orderIdx": 25,
+    "topics": [
+      "Photoelectric Effect",
+      "Einstein Equation",
+      "Work Function & Stopping Potential",
+      "de Broglie Wavelength"
+    ]
+  },
+  {
+    "id": "jee_phy_atoms",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Atoms",
+    "orderIdx": 26,
+    "topics": [
+      "Rutherford Scattering",
+      "Bohr Model",
+      "Hydrogen Spectrum",
+      "Energy Levels"
+    ]
+  },
+  {
+    "id": "jee_phy_nuclei",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Nuclei",
+    "orderIdx": 27,
+    "topics": [
+      "Nuclear Size & Density",
+      "Mass Defect & Binding Energy",
+      "Nuclear Fission & Fusion",
+      "Mass-Energy Relation"
+    ]
+  },
+  {
+    "id": "jee_phy_semiconductors",
+    "examId": "jee_main",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Semiconductor Electronics",
+    "orderIdx": 28,
+    "topics": [
+      "p-n Junction Diode",
+      "Rectifiers",
+      "Zener & LED/Photodiode",
+      "Logic Gates"
+    ]
+  },
+  {
+    "id": "kcet_phy_units",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Units and Measurements",
+    "orderIdx": 1,
+    "topics": [
+      "SI Units",
+      "Dimensions & Analysis",
+      "Significant Figures",
+      "Errors & Vernier/Screw Gauge"
+    ]
+  },
+  {
+    "id": "kcet_phy_motion_1d",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Motion in a Straight Line",
+    "orderIdx": 2,
+    "topics": [
+      "Position & Displacement",
+      "Velocity & Acceleration",
+      "Kinematic Equations",
+      "Graphs & Free Fall"
+    ]
+  },
+  {
+    "id": "kcet_phy_motion_plane",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Motion in a Plane",
+    "orderIdx": 3,
+    "topics": [
+      "Vectors",
+      "Projectile Motion",
+      "Uniform Circular Motion",
+      "Relative Velocity in 2D"
+    ]
+  },
+  {
+    "id": "kcet_phy_laws_motion",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Laws of Motion",
+    "orderIdx": 4,
+    "topics": [
+      "Newton Laws & Momentum",
+      "Impulse & Conservation",
+      "Friction",
+      "Circular Dynamics & Banking"
+    ]
+  },
+  {
+    "id": "kcet_phy_wep",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Work, Energy and Power",
+    "orderIdx": 5,
+    "topics": [
+      "Work-Energy Theorem",
+      "Conservative Forces & Potential Energy",
+      "Vertical Circular Motion",
+      "Power & Collisions"
+    ]
+  },
+  {
+    "id": "kcet_phy_rotational",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "System of Particles and Rotational Motion",
+    "orderIdx": 6,
+    "topics": [
+      "Centre of Mass",
+      "Torque & Angular Momentum",
+      "Moment of Inertia",
+      "Rolling Motion"
+    ]
+  },
+  {
+    "id": "kcet_phy_gravitation",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Gravitation",
+    "orderIdx": 7,
+    "topics": [
+      "Universal Law & g Variation",
+      "Kepler Laws",
+      "Gravitational Potential & Energy",
+      "Escape & Orbital Velocity"
+    ]
+  },
+  {
+    "id": "kcet_phy_solids",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Mechanical Properties of Solids",
+    "orderIdx": 8,
+    "topics": [
+      "Stress & Strain",
+      "Hooke Law & Elastic Moduli",
+      "Stress-Strain Curve",
+      "Elastic Potential Energy"
+    ]
+  },
+  {
+    "id": "kcet_phy_fluids",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Mechanical Properties of Fluids",
+    "orderIdx": 9,
+    "topics": [
+      "Pressure & Pascal Law",
+      "Buoyancy & Archimedes",
+      "Viscosity & Stokes Law",
+      "Bernoulli & Surface Tension"
+    ]
+  },
+  {
+    "id": "kcet_phy_thermal",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Thermal Properties of Matter",
+    "orderIdx": 10,
+    "topics": [
+      "Thermal Expansion",
+      "Calorimetry & Phase Change",
+      "Conduction & Newton Cooling",
+      "Blackbody Radiation"
+    ]
+  },
+  {
+    "id": "kcet_phy_thermo",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Thermodynamics",
+    "orderIdx": 11,
+    "topics": [
+      "First Law & PV Work",
+      "Isothermal & Adiabatic Processes",
+      "Heat Engines & Carnot Cycle",
+      "Second Law"
+    ]
+  },
+  {
+    "id": "kcet_phy_ktg",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Kinetic Theory",
+    "orderIdx": 12,
+    "topics": [
+      "Ideal Gas Law",
+      "RMS & Average Speeds",
+      "Degrees of Freedom",
+      "Specific Heats & Mean Free Path"
+    ]
+  },
+  {
+    "id": "kcet_phy_oscillations",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Oscillations",
+    "orderIdx": 13,
+    "topics": [
+      "SHM Kinematics",
+      "Energy in SHM",
+      "Spring-Block Systems",
+      "Simple Pendulum"
+    ]
+  },
+  {
+    "id": "kcet_phy_waves",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Waves",
+    "orderIdx": 14,
+    "topics": [
+      "Transverse & Longitudinal Waves",
+      "Speed of Sound",
+      "Superposition & Standing Waves",
+      "Beats & Organ Pipes"
+    ]
+  },
+  {
+    "id": "kcet_phy_electrostatics",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Electric Charges and Fields",
+    "orderIdx": 15,
+    "topics": [
+      "Coulomb Law",
+      "Electric Field & Dipole",
+      "Electric Flux",
+      "Gauss Law Applications"
+    ]
+  },
+  {
+    "id": "kcet_phy_potential_cap",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Electrostatic Potential and Capacitance",
+    "orderIdx": 16,
+    "topics": [
+      "Electric Potential",
+      "Equipotential Surfaces",
+      "Parallel Plate Capacitor",
+      "Dielectrics & Energy"
+    ]
+  },
+  {
+    "id": "kcet_phy_current",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Current Electricity",
+    "orderIdx": 17,
+    "topics": [
+      "Drift Velocity & Ohm Law",
+      "Resistor Networks",
+      "Kirchhoff Rules",
+      "Wheatstone & Meter Bridge"
+    ]
+  },
+  {
+    "id": "kcet_phy_moving_charges",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Moving Charges and Magnetism",
+    "orderIdx": 18,
+    "topics": [
+      "Biot-Savart Law",
+      "Ampere Circuital Law",
+      "Lorentz Force",
+      "Galvanometer Conversion"
+    ]
+  },
+  {
+    "id": "kcet_phy_magnetism",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Magnetism and Matter",
+    "orderIdx": 19,
+    "topics": [
+      "Bar Magnet & Field Lines",
+      "Magnetic Dipole Torque",
+      "Dia, Para & Ferromagnetism",
+      "Susceptibility & Permeability"
+    ]
+  },
+  {
+    "id": "kcet_phy_emi",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Electromagnetic Induction",
+    "orderIdx": 20,
+    "topics": [
+      "Faraday & Lenz Laws",
+      "Motional EMF",
+      "Self & Mutual Inductance",
+      "Energy in Inductor"
+    ]
+  },
+  {
+    "id": "kcet_phy_ac",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Alternating Current",
+    "orderIdx": 21,
+    "topics": [
+      "RMS & Peak Values",
+      "Series LCR Circuit",
+      "Resonance & Power Factor",
+      "Transformers"
+    ]
+  },
+  {
+    "id": "kcet_phy_em_waves",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Electromagnetic Waves",
+    "orderIdx": 22,
+    "topics": [
+      "Displacement Current",
+      "Properties of EM Waves",
+      "Energy Density & Intensity",
+      "EM Spectrum"
+    ]
+  },
+  {
+    "id": "kcet_phy_ray_optics",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Ray Optics and Optical Instruments",
+    "orderIdx": 23,
+    "topics": [
+      "Spherical Mirrors",
+      "Refraction & TIR",
+      "Lenses & Prism",
+      "Microscope & Telescope"
+    ]
+  },
+  {
+    "id": "kcet_phy_wave_optics",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Wave Optics",
+    "orderIdx": 24,
+    "topics": [
+      "Huygens Principle",
+      "YDSE Interference",
+      "Single Slit Diffraction",
+      "Polarization & Malus Law"
+    ]
+  },
+  {
+    "id": "kcet_phy_dual_nature",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Dual Nature of Radiation and Matter",
+    "orderIdx": 25,
+    "topics": [
+      "Photoelectric Effect",
+      "Einstein Equation",
+      "Work Function & Stopping Potential",
+      "de Broglie Wavelength"
+    ]
+  },
+  {
+    "id": "kcet_phy_atoms",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Atoms",
+    "orderIdx": 26,
+    "topics": [
+      "Rutherford Scattering",
+      "Bohr Model",
+      "Hydrogen Spectrum",
+      "Energy Levels"
+    ]
+  },
+  {
+    "id": "kcet_phy_nuclei",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Nuclei",
+    "orderIdx": 27,
+    "topics": [
+      "Nuclear Size & Density",
+      "Mass Defect & Binding Energy",
+      "Nuclear Fission & Fusion",
+      "Mass-Energy Relation"
+    ]
+  },
+  {
+    "id": "kcet_phy_semiconductors",
+    "examId": "kcet",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Semiconductor Electronics",
+    "orderIdx": 28,
+    "topics": [
+      "p-n Junction Diode",
+      "Rectifiers",
+      "Zener & LED/Photodiode",
+      "Logic Gates"
+    ]
+  },
+  {
+    "id": "neet_bio_cell",
+    "examId": "neet_ug",
+    "subject": "Biology",
+    "classLevel": 11,
+    "name": "Cell: The Unit of Life",
+    "orderIdx": 1,
+    "topics": [
+      "Prokaryotic Cell",
+      "Eukaryotic Organelles",
+      "Endomembrane System"
+    ]
+  },
+  {
+    "id": "neet_phy_units",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Units and Measurements",
+    "orderIdx": 1,
+    "topics": [
+      "SI Units",
+      "Dimensions & Analysis",
+      "Significant Figures",
+      "Errors & Vernier/Screw Gauge"
+    ]
+  },
+  {
+    "id": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Motion in a Straight Line",
+    "orderIdx": 2,
+    "topics": [
+      "Position & Displacement",
+      "Velocity & Acceleration",
+      "Kinematic Equations",
+      "Graphs & Free Fall"
+    ]
+  },
+  {
+    "id": "neet_phy_motion_plane",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Motion in a Plane",
+    "orderIdx": 3,
+    "topics": [
+      "Vectors",
+      "Projectile Motion",
+      "Uniform Circular Motion",
+      "Relative Velocity in 2D"
+    ]
+  },
+  {
+    "id": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Laws of Motion",
+    "orderIdx": 4,
+    "topics": [
+      "Newton Laws & Momentum",
+      "Impulse & Conservation",
+      "Friction",
+      "Circular Dynamics & Banking"
+    ]
+  },
+  {
+    "id": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Work, Energy and Power",
+    "orderIdx": 5,
+    "topics": [
+      "Work-Energy Theorem",
+      "Conservative Forces & Potential Energy",
+      "Vertical Circular Motion",
+      "Power & Collisions"
+    ]
+  },
+  {
+    "id": "neet_phy_rotational",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "System of Particles and Rotational Motion",
+    "orderIdx": 6,
+    "topics": [
+      "Centre of Mass",
+      "Torque & Angular Momentum",
+      "Moment of Inertia",
+      "Rolling Motion"
+    ]
+  },
+  {
+    "id": "neet_phy_gravitation",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Gravitation",
+    "orderIdx": 7,
+    "topics": [
+      "Universal Law & g Variation",
+      "Kepler Laws",
+      "Gravitational Potential & Energy",
+      "Escape & Orbital Velocity"
+    ]
+  },
+  {
+    "id": "neet_phy_solids",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Mechanical Properties of Solids",
+    "orderIdx": 8,
+    "topics": [
+      "Stress & Strain",
+      "Hooke Law & Elastic Moduli",
+      "Stress-Strain Curve",
+      "Elastic Potential Energy"
+    ]
+  },
+  {
+    "id": "neet_phy_fluids",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Mechanical Properties of Fluids",
+    "orderIdx": 9,
+    "topics": [
+      "Pressure & Pascal Law",
+      "Buoyancy & Archimedes",
+      "Viscosity & Stokes Law",
+      "Bernoulli & Surface Tension"
+    ]
+  },
+  {
+    "id": "neet_phy_thermal",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Thermal Properties of Matter",
+    "orderIdx": 10,
+    "topics": [
+      "Thermal Expansion",
+      "Calorimetry & Phase Change",
+      "Conduction & Newton Cooling",
+      "Blackbody Radiation"
+    ]
+  },
+  {
+    "id": "neet_phy_thermo",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Thermodynamics",
+    "orderIdx": 11,
+    "topics": [
+      "First Law & PV Work",
+      "Isothermal & Adiabatic Processes",
+      "Heat Engines & Carnot Cycle",
+      "Second Law"
+    ]
+  },
+  {
+    "id": "neet_phy_ktg",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Kinetic Theory",
+    "orderIdx": 12,
+    "topics": [
+      "Ideal Gas Law",
+      "RMS & Average Speeds",
+      "Degrees of Freedom",
+      "Specific Heats & Mean Free Path"
+    ]
+  },
+  {
+    "id": "neet_phy_oscillations",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Oscillations",
+    "orderIdx": 13,
+    "topics": [
+      "SHM Kinematics",
+      "Energy in SHM",
+      "Spring-Block Systems",
+      "Simple Pendulum"
+    ]
+  },
+  {
+    "id": "neet_phy_waves",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 11,
+    "name": "Waves",
+    "orderIdx": 14,
+    "topics": [
+      "Transverse & Longitudinal Waves",
+      "Speed of Sound",
+      "Superposition & Standing Waves",
+      "Beats & Organ Pipes"
+    ]
+  },
+  {
+    "id": "neet_phy_electrostatics",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Electric Charges and Fields",
+    "orderIdx": 15,
+    "topics": [
+      "Coulomb Law",
+      "Electric Field & Dipole",
+      "Electric Flux",
+      "Gauss Law Applications"
+    ]
+  },
+  {
+    "id": "neet_phy_potential_cap",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Electrostatic Potential and Capacitance",
+    "orderIdx": 16,
+    "topics": [
+      "Electric Potential",
+      "Equipotential Surfaces",
+      "Parallel Plate Capacitor",
+      "Dielectrics & Energy"
+    ]
+  },
+  {
+    "id": "neet_phy_current",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Current Electricity",
+    "orderIdx": 17,
+    "topics": [
+      "Drift Velocity & Ohm Law",
+      "Resistor Networks",
+      "Kirchhoff Rules",
+      "Wheatstone & Meter Bridge"
+    ]
+  },
+  {
+    "id": "neet_phy_moving_charges",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Moving Charges and Magnetism",
+    "orderIdx": 18,
+    "topics": [
+      "Biot-Savart Law",
+      "Ampere Circuital Law",
+      "Lorentz Force",
+      "Galvanometer Conversion"
+    ]
+  },
+  {
+    "id": "neet_phy_magnetism",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Magnetism and Matter",
+    "orderIdx": 19,
+    "topics": [
+      "Bar Magnet & Field Lines",
+      "Magnetic Dipole Torque",
+      "Dia, Para & Ferromagnetism",
+      "Susceptibility & Permeability"
+    ]
+  },
+  {
+    "id": "neet_phy_emi",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Electromagnetic Induction",
+    "orderIdx": 20,
+    "topics": [
+      "Faraday & Lenz Laws",
+      "Motional EMF",
+      "Self & Mutual Inductance",
+      "Energy in Inductor"
+    ]
+  },
+  {
+    "id": "neet_phy_ac",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Alternating Current",
+    "orderIdx": 21,
+    "topics": [
+      "RMS & Peak Values",
+      "Series LCR Circuit",
+      "Resonance & Power Factor",
+      "Transformers"
+    ]
+  },
+  {
+    "id": "neet_phy_em_waves",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Electromagnetic Waves",
+    "orderIdx": 22,
+    "topics": [
+      "Displacement Current",
+      "Properties of EM Waves",
+      "Energy Density & Intensity",
+      "EM Spectrum"
+    ]
+  },
+  {
+    "id": "neet_phy_ray_optics",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Ray Optics and Optical Instruments",
+    "orderIdx": 23,
+    "topics": [
+      "Spherical Mirrors",
+      "Refraction & TIR",
+      "Lenses & Prism",
+      "Microscope & Telescope"
+    ]
+  },
+  {
+    "id": "neet_phy_wave_optics",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Wave Optics",
+    "orderIdx": 24,
+    "topics": [
+      "Huygens Principle",
+      "YDSE Interference",
+      "Single Slit Diffraction",
+      "Polarization & Malus Law"
+    ]
+  },
+  {
+    "id": "neet_phy_dual_nature",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Dual Nature of Radiation and Matter",
+    "orderIdx": 25,
+    "topics": [
+      "Photoelectric Effect",
+      "Einstein Equation",
+      "Work Function & Stopping Potential",
+      "de Broglie Wavelength"
+    ]
+  },
+  {
+    "id": "neet_phy_atoms",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Atoms",
+    "orderIdx": 26,
+    "topics": [
+      "Rutherford Scattering",
+      "Bohr Model",
+      "Hydrogen Spectrum",
+      "Energy Levels"
+    ]
+  },
+  {
+    "id": "neet_phy_nuclei",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Nuclei",
+    "orderIdx": 27,
+    "topics": [
+      "Nuclear Size & Density",
+      "Mass Defect & Binding Energy",
+      "Nuclear Fission & Fusion",
+      "Mass-Energy Relation"
+    ]
+  },
+  {
+    "id": "neet_phy_semiconductors",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "classLevel": 12,
+    "name": "Semiconductor Electronics",
+    "orderIdx": 28,
+    "topics": [
+      "p-n Junction Diode",
+      "Rectifiers",
+      "Zener & LED/Photodiode",
+      "Logic Gates"
+    ]
+  }
+]

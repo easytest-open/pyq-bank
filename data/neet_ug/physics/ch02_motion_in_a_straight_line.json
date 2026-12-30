@@ -1,0 +1,2090 @@
+[
+  {
+    "id": "neet_phy_ch02_q01_2017",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Distance, Displacement, Speed and Velocity",
+    "year": 2017,
+    "shiftLabel": "2017-Delhi",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "Preeti reached the metro station and found that the escalator was not working. She walked up the stationary escalator in time $t_1$. On other days, if she remains stationary on the moving escalator, then the escalator takes her up in time $t_2$. The time taken by her to walk up on the moving escalator will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{t_1 t_2}{t_2 - t_1}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{t_1 t_2}{t_2 + t_1}$"
+      },
+      {
+        "key": "C",
+        "text": "$t_2 - t_1$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{t_1 + t_2}{2}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2017-Delhi (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q02_2016",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Distance, Displacement, Speed and Velocity",
+    "year": 2016,
+    "shiftLabel": "2016 - II",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "Two cars $P$ and $Q$ start from a point at the same time in a straight line and their positions are represented by $X_P(t) = at + bt^2$ and $X_Q(t) = ft - t^2$. At what time do the cars have the same velocity?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{a + f}{2(1 + b)}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{f - a}{2(1 + b)}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{a - f}{1 + b}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{a + f}{2(b - 1)}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2016 - II (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q03_2016",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Distance, Displacement, Speed and Velocity",
+    "year": 2016,
+    "shiftLabel": "2016 - I",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "If the velocity of a particle is $v = At + Bt^2$, where $A$ and $B$ are constants, then the distance travelled by it between $1\\text{ s}$ and $2\\text{ s}$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{3}{2}A + 4B$"
+      },
+      {
+        "key": "B",
+        "text": "$3A + 7B$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{3}{2}A + \\frac{7}{3}B$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{A}{2} + \\frac{B}{3}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2016 - I (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q04_2011",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Distance, Displacement, Speed and Velocity",
+    "year": 2011,
+    "shiftLabel": "2011 Mains",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle covers half of its total distance with speed $v_1$ and the rest half distance with speed $v_2$. Its average speed during the complete journey is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{v_1 v_2}{v_1 + v_2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2v_1 v_2}{v_1 + v_2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{v_1^2 v_2^2}{v_1^2 + v_2^2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{v_1 v_2}{2}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2011 Mains (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q05_2007",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Distance, Displacement, Speed and Velocity",
+    "year": 2007,
+    "shiftLabel": "2007",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A car moves from $X$ to $Y$ with a uniform speed $v_u$ and returns to $X$ with a uniform speed $v_d$. The average speed for this round trip is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{v_u v_d}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{v_d v_u}{v_d + v_u}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{v_u + v_d}{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{2v_d v_u}{v_d + v_u}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2007 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q06_2006",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Distance, Displacement, Speed and Velocity",
+    "year": 2006,
+    "shiftLabel": "2006",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A car runs at a constant speed on a circular track of radius $100\\text{ m}$, taking $62.8\\text{ s}$ for every circular lap. The average velocity and average speed for each circular lap respectively is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0$, $0$"
+      },
+      {
+        "key": "B",
+        "text": "$0$, $10\\text{ m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$10\\text{ m/s}$, $20\\text{ m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$20\\text{ m/s}$, $0$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2006 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q07_2006",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Distance, Displacement, Speed and Velocity",
+    "year": 2006,
+    "shiftLabel": "2006",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle moves along a straight line $OX$. At a time $t$ (in seconds) the distance $x$ (in meters) of the particle from $O$ is given by $x = 40 + 12t - t^3$. How long would the particle travel before coming to rest?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$14\\text{ m}$"
+      },
+      {
+        "key": "B",
+        "text": "$16\\text{ m}$"
+      },
+      {
+        "key": "C",
+        "text": "$56\\text{ m}$"
+      },
+      {
+        "key": "D",
+        "text": "$40\\text{ m}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2006 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q08_2005",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Distance, Displacement, Speed and Velocity",
+    "year": 2005,
+    "shiftLabel": "2005",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The displacement $x$ of a particle varies with time $t$ as $x = a e^{-\\alpha t} + b e^{\\beta t}$, where $a$, $b$, $\\alpha$ and $\\beta$ are positive constants. The velocity of the particle will:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Be independent of $\\beta$"
+      },
+      {
+        "key": "B",
+        "text": "Drop to zero when $\\alpha = \\beta$"
+      },
+      {
+        "key": "C",
+        "text": "Go on decreasing with time"
+      },
+      {
+        "key": "D",
+        "text": "Go on increasing with time"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2005 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q09_1999",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Distance, Displacement, Speed and Velocity",
+    "year": 1999,
+    "shiftLabel": "1999",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "For a particle displacement time relation is $t = \\sqrt{x} + 3$. Its displacement when its velocity is zero:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$2\\text{ m}$"
+      },
+      {
+        "key": "B",
+        "text": "$4\\text{ m}$"
+      },
+      {
+        "key": "C",
+        "text": "$0$"
+      },
+      {
+        "key": "D",
+        "text": "None of these"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1999 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q10_1997",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Distance, Displacement, Speed and Velocity",
+    "year": 1997,
+    "shiftLabel": "1997",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A bus travelling the first one-third distance at a speed of $10\\text{ km/h}$, the next one-third at $20\\text{ km/h}$ and at last one-third at $60\\text{ km/h}$. The average speed of the bus is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$9\\text{ km/h}$"
+      },
+      {
+        "key": "B",
+        "text": "$16\\text{ km/h}$"
+      },
+      {
+        "key": "C",
+        "text": "$18\\text{ km/h}$"
+      },
+      {
+        "key": "D",
+        "text": "$48\\text{ km/h}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1997 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q11_1991",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Distance, Displacement, Speed and Velocity",
+    "year": 1991,
+    "shiftLabel": "1991",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A car moves a distance of $200\\text{ m}$. It covers the first half of the distance at speed $40\\text{ km/h}$ and the second half of distance at speed $v$. The average speed is $48\\text{ km/h}$. The value of $v$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$56\\text{ km/h}$"
+      },
+      {
+        "key": "B",
+        "text": "$60\\text{ km/h}$"
+      },
+      {
+        "key": "C",
+        "text": "$50\\text{ km/h}$"
+      },
+      {
+        "key": "D",
+        "text": "$48\\text{ km/h}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1991 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q12_1990",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Distance, Displacement, Speed and Velocity",
+    "year": 1990,
+    "shiftLabel": "1990",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A car covers the first half of the distance between two places at $40\\text{ km/h}$ and another half at $60\\text{ km/h}$. The average speed of the car is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$40\\text{ km/h}$"
+      },
+      {
+        "key": "B",
+        "text": "$48\\text{ km/h}$"
+      },
+      {
+        "key": "C",
+        "text": "$50\\text{ km/h}$"
+      },
+      {
+        "key": "D",
+        "text": "$60\\text{ km/h}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1990 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q13_2015",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 2015,
+    "shiftLabel": "2015",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A particle of unit mass undergoes one dimensional motion such that its velocity varies according to $v(x) = \\beta x^{-2n}$ where $\\beta$ and $n$ are constants and $x$ is the position of the particle. The acceleration of the particle as a function of $x$, is given by:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$-2n\\beta^2 x^{-4n-1}$"
+      },
+      {
+        "key": "B",
+        "text": "$-2\\beta^2 x^{-2n+1}$"
+      },
+      {
+        "key": "C",
+        "text": "$-2n\\beta^2 e^{-4n+1}$"
+      },
+      {
+        "key": "D",
+        "text": "$-2n\\beta^2 x^{-2n-1}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q14_2012",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 2012,
+    "shiftLabel": "2012 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The motion of a particle along a straight line is described by equation: $x = 8 + 12t - t^3$ where $x$ is in metre and $t$ in second. The retardation of the particle when its velocity becomes zero, is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$24\\text{ m s}^{-2}$"
+      },
+      {
+        "key": "B",
+        "text": "Zero"
+      },
+      {
+        "key": "C",
+        "text": "$6\\text{ m s}^{-2}$"
+      },
+      {
+        "key": "D",
+        "text": "$12\\text{ m s}^{-2}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2012 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q15_2010",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 2010,
+    "shiftLabel": "2010 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle moves a distance $x$ in time $t$ according to equation $x = (t + 5)^{-1}$. The acceleration of particle is proportional to:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$(\\text{Velocity})^{2/3}$"
+      },
+      {
+        "key": "B",
+        "text": "$(\\text{Velocity})^{3/2}$"
+      },
+      {
+        "key": "C",
+        "text": "$(\\text{Distance})^2$"
+      },
+      {
+        "key": "D",
+        "text": "$(\\text{Distance})^{-2}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2010 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q16_2009",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 2009,
+    "shiftLabel": "2009",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle starts its motion from rest under the action of a constant force. If the distance covered in first $10\\text{ seconds}$ is $S_1$ and that covered in the first $20\\text{ seconds}$ is $S_2$, then:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$S_2 = 3S_1$"
+      },
+      {
+        "key": "B",
+        "text": "$S_2 = 4S_1$"
+      },
+      {
+        "key": "C",
+        "text": "$S_2 = S_1$"
+      },
+      {
+        "key": "D",
+        "text": "$S_2 = 2S_1$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2009 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q17_2008",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 2008,
+    "shiftLabel": "2008",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The distance travelled by a particle starting from rest and moving with an acceleration $\\frac{4}{3}\\text{ m s}^{-2}$, in the third second is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{10}{3}\\text{ m}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{19}{3}\\text{ m}$"
+      },
+      {
+        "key": "C",
+        "text": "$6\\text{ m}$"
+      },
+      {
+        "key": "D",
+        "text": "$4\\text{ m}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2008 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q18_2008",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 2008,
+    "shiftLabel": "2008",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle moves in a straight line with a constant acceleration. It changes its velocity from $10\\text{ m s}^{-1}$ to $20\\text{ m s}^{-1}$ while passing through a distance $135\\text{ m}$ in $t$ second. The value of $t$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$12$"
+      },
+      {
+        "key": "B",
+        "text": "$9$"
+      },
+      {
+        "key": "C",
+        "text": "$10$"
+      },
+      {
+        "key": "D",
+        "text": "$1.8$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2008 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q19_2007",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 2007,
+    "shiftLabel": "2007",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle moving along $x$-axis has acceleration $f$, at time $t$, given by, $f = f_0 \\left(1 - \\frac{t}{T}\\right)$ where $f_0$ and $T$ are constants. The particle at $t = 0$ has zero velocity. In the time interval between $t = 0$ and the instant when $f = 0$, the particle's velocity ($v_x$) is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{2} f_0 T^2$"
+      },
+      {
+        "key": "B",
+        "text": "$f_0 T^2$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{2} f_0 T$"
+      },
+      {
+        "key": "D",
+        "text": "$f_0 T$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2007 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q20_2007",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 2007,
+    "shiftLabel": "2007",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The position $x$ of a particle with respect to time $t$ along $x$-axis is given by $x = 9t^2 - t^3$ where $x$ is in metres and $t$ in second. What will be the position of this particle when it achieves maximum speed along the $+\\text{ve } x$ direction?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$54\\text{ m}$"
+      },
+      {
+        "key": "B",
+        "text": "$81\\text{ m}$"
+      },
+      {
+        "key": "C",
+        "text": "$24\\text{ m}$"
+      },
+      {
+        "key": "D",
+        "text": "$32\\text{ m}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2007 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q21_2000",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 2000,
+    "shiftLabel": "2000",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Motion of a particle is given by equation $S = (3t^3 + 7t^2 + 14t + 8)\\text{ m}$. The value of acceleration of the particle at $t = 1\\text{ sec}$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$10\\text{ m/s}^2$"
+      },
+      {
+        "key": "B",
+        "text": "$32\\text{ m/s}^2$"
+      },
+      {
+        "key": "C",
+        "text": "$23\\text{ m/s}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$16\\text{ m/s}^2$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2000 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q22_1999",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 1999,
+    "shiftLabel": "1999",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle starts from rest with constant acceleration. The ratio of average velocity to the time average velocity is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{3}{4}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{4}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{3}{2}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1999 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q23_1997",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 1997,
+    "shiftLabel": "1997",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If a car at rest accelerates uniformly to a speed of $144\\text{ km/h}$ in $20\\text{ sec}$, it covers a distance of:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1440\\text{ cm}$"
+      },
+      {
+        "key": "B",
+        "text": "$2980\\text{ cm}$"
+      },
+      {
+        "key": "C",
+        "text": "$20\\text{ m}$"
+      },
+      {
+        "key": "D",
+        "text": "$400\\text{ m}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1997 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q24_1997",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 1997,
+    "shiftLabel": "1997",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The position $x$ of a particle varies with time, $(t)$ as $x = at^2 - bt^3$. The acceleration will be zero at time $t$ is equal to:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{a}{3b}$"
+      },
+      {
+        "key": "B",
+        "text": "Zero"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{2a}{3b}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{a}{b}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1997 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q25_1995",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 1995,
+    "shiftLabel": "1995",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The acceleration of a particle is increasing linearly with time $t$ as $bt$. The particle starts from origin with an initial velocity $v_0$. The distance travelled by the particle in time $t$ will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$v_0 t + \\frac{1}{3}bt^2$"
+      },
+      {
+        "key": "B",
+        "text": "$v_0 t + \\frac{1}{2}bt^2$"
+      },
+      {
+        "key": "C",
+        "text": "$v_0 t + \\frac{1}{6}bt^3$"
+      },
+      {
+        "key": "D",
+        "text": "$v_0 t + \\frac{1}{3}bt^3$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1995 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q26_1994",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 1994,
+    "shiftLabel": "1994",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The velocity of train increases uniformly from $20\\text{ km/h}$ to $60\\text{ km/h}$ in $4\\text{ hours}$. The distance travelled by the train during this period, is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$160\\text{ km}$"
+      },
+      {
+        "key": "B",
+        "text": "$180\\text{ km}$"
+      },
+      {
+        "key": "C",
+        "text": "$100\\text{ km}$"
+      },
+      {
+        "key": "D",
+        "text": "$120\\text{ km}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1994 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q27_1994",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 1994,
+    "shiftLabel": "1994",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A car accelerates from rest at a constant rate $\\alpha$ for some time after which it decelerates at a constant rate $\\beta$ and comes to rest. If total time elapsed is $t$, then maximum velocity acquired by car will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{(\\alpha^2 - \\beta^2)t}{\\alpha\\beta}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{(\\alpha^2 + \\beta^2)t}{\\alpha\\beta}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{(\\alpha + \\beta)t}{\\alpha\\beta}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\alpha\\beta t}{\\alpha + \\beta}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1994 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q28_1994",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 1994,
+    "shiftLabel": "1994",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle moves along a straight line such that its displacement at any time $t$ is given by $s = (t^3 - 6t^2 + 3t + 4)\\text{ metres}$. The velocity when the acceleration is zero is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$3\\text{ m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$42\\text{ m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$-9\\text{ m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$-15\\text{ m/s}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1994 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q29_1993",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 1993,
+    "shiftLabel": "1993",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body starts from rest, what is the ratio of the distance travelled by the body during the $4^{\\text{th}}$ and $3^{\\text{rd}}$ second?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{7}{5}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{5}{7}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{7}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{3}{7}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1993 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q30_1988",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Acceleration",
+    "year": 1988,
+    "shiftLabel": "1988",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A car is moving along a straight road with a uniform acceleration. It passes through two points $P$ and $Q$ separated by a distance with velocity $30\\text{ km/h}$ and $40\\text{ km/h}$ respectively. The velocity of the car midway between $P$ and $Q$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$33.3\\text{ km/h}$"
+      },
+      {
+        "key": "B",
+        "text": "$20\\sqrt{2}\\text{ km/h}$"
+      },
+      {
+        "key": "C",
+        "text": "$25\\sqrt{2}\\text{ km/h}$"
+      },
+      {
+        "key": "D",
+        "text": "$35\\text{ km/h}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1988 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q31_2022",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Graphs",
+    "year": 2022,
+    "shiftLabel": "2022",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "The displacement time graphs of two moving particle make angles of $30^\\circ$ and $45^\\circ$ with the $x$-axis as shown in the figure. The ratio of their respective velocity is:",
+    "imageUrl": "",
+    "diagramSvg": "<svg viewBox=\"0 0 240 160\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"36\" y1=\"132\" x2=\"216\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"36\" y1=\"132\" x2=\"36\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"36\" y1=\"132\" x2=\"188\" y2=\"44\" stroke=\"#7B61FF\" stroke-width=\"3\"/><line x1=\"36\" y1=\"132\" x2=\"144\" y2=\"24\" stroke=\"#3FB273\" stroke-width=\"3\"/><path d=\"M 76 132 Q 79 118 70 112\" stroke=\"#7B61FF\" stroke-width=\"1.8\" fill=\"none\"/><path d=\"M 96 132 Q 100 100 78 90\" stroke=\"#3FB273\" stroke-width=\"1.8\" fill=\"none\"/><text x=\"206\" y=\"150\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">Time (t)</text><text x=\"16\" y=\"24\" font-size=\"11\" fill=\"currentColor\">x</text><text x=\"86\" y=\"122\" font-size=\"11\" font-weight=\"bold\" fill=\"#7B61FF\">30°</text><text x=\"106\" y=\"100\" font-size=\"11\" font-weight=\"bold\" fill=\"#3FB273\">45°</text><text x=\"190\" y=\"38\" font-size=\"11\" font-weight=\"bold\" fill=\"#7B61FF\">I</text><text x=\"148\" y=\"22\" font-size=\"11\" font-weight=\"bold\" fill=\"#3FB273\">II</text></svg>",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1 : \\sqrt{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\sqrt{3} : 1$"
+      },
+      {
+        "key": "C",
+        "text": "$1 : 1$"
+      },
+      {
+        "key": "D",
+        "text": "$1 : 2$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2022 (original SVG graph)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q32_2008",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Graphs",
+    "year": 2008,
+    "shiftLabel": "2008",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A particle shows distance-time curve as given in this figure. The maximum instantaneous velocity of the particle is around the point:",
+    "imageUrl": "",
+    "diagramSvg": "<svg viewBox=\"0 0 240 160\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"32\" y1=\"134\" x2=\"220\" y2=\"134\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"32\" y1=\"134\" x2=\"32\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 36 130 C 66 128, 76 90, 96 98 C 118 106, 134 58, 152 44 C 172 30, 194 34, 212 36\" stroke=\"#7B61FF\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"58\" cy=\"122\" r=\"4\" fill=\"#0E0F17\"/><circle cx=\"96\" cy=\"98\" r=\"4\" fill=\"#0E0F17\"/><circle cx=\"136\" cy=\"68\" r=\"4\" fill=\"#3FB273\"/><circle cx=\"192\" cy=\"34\" r=\"4\" fill=\"#0E0F17\"/><text x=\"58\" y=\"112\" font-size=\"11\" font-weight=\"bold\" fill=\"currentColor\" text-anchor=\"middle\">A</text><text x=\"96\" y=\"88\" font-size=\"11\" font-weight=\"bold\" fill=\"currentColor\" text-anchor=\"middle\">B</text><text x=\"122\" y=\"64\" font-size=\"11\" font-weight=\"bold\" fill=\"#3FB273\" text-anchor=\"middle\">C</text><text x=\"192\" y=\"25\" font-size=\"11\" font-weight=\"bold\" fill=\"currentColor\" text-anchor=\"middle\">D</text><text x=\"208\" y=\"150\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">Time (t)</text><text x=\"12\" y=\"26\" font-size=\"11\" fill=\"currentColor\">s</text></svg>",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$D$"
+      },
+      {
+        "key": "B",
+        "text": "$A$"
+      },
+      {
+        "key": "C",
+        "text": "$B$"
+      },
+      {
+        "key": "D",
+        "text": "$C$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2008 (original SVG graph)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q33_1994",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Graphs",
+    "year": 1994,
+    "shiftLabel": "1994",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "The displacement–time graph of a moving particle is shown below. The instantaneous velocity of the particle is negative at the point:",
+    "imageUrl": "",
+    "diagramSvg": "<svg viewBox=\"0 0 240 160\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"30\" y1=\"134\" x2=\"224\" y2=\"134\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"30\" y1=\"134\" x2=\"30\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"2\"/><path d=\"M 30 134 C 55 110, 75 72, 102 44 C 122 24, 146 28, 162 66 C 174 94, 192 94, 214 58\" stroke=\"#7B61FF\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"68\" cy=\"86\" r=\"4\" fill=\"#0E0F17\"/><circle cx=\"128\" cy=\"30\" r=\"4\" fill=\"#0E0F17\"/><circle cx=\"160\" cy=\"64\" r=\"4\" fill=\"#EF4444\"/><circle cx=\"194\" cy=\"84\" r=\"4\" fill=\"#0E0F17\"/><text x=\"56\" y=\"82\" font-size=\"11\" font-weight=\"bold\" fill=\"currentColor\">C</text><text x=\"128\" y=\"21\" font-size=\"11\" font-weight=\"bold\" fill=\"currentColor\" text-anchor=\"middle\">D</text><text x=\"171\" y=\"62\" font-size=\"11\" font-weight=\"bold\" fill=\"#EF4444\">E</text><text x=\"196\" y=\"102\" font-size=\"11\" font-weight=\"bold\" fill=\"currentColor\">F</text><text x=\"208\" y=\"150\" font-size=\"11\" fill=\"currentColor\" text-anchor=\"middle\">Time (t)</text><text x=\"12\" y=\"26\" font-size=\"11\" fill=\"currentColor\">x</text></svg>",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$E$"
+      },
+      {
+        "key": "B",
+        "text": "$F$"
+      },
+      {
+        "key": "C",
+        "text": "$C$"
+      },
+      {
+        "key": "D",
+        "text": "$D$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1994 (original SVG graph)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q34_1992",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Graphs",
+    "year": 1992,
+    "shiftLabel": "1992",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "Which of the following curve does not represent motion in one dimension?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Graph (a): triangular v-t curve",
+        "imageUrl": "/pyq-diagrams/neet_phy_ch02/q34_a.png",
+        "diagramSvg": "<svg viewBox=\"0 0 180 100\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"26\" y1=\"82\" x2=\"162\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"26\" y1=\"82\" x2=\"26\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"1.8\"/><polyline points=\"26,82 94,20 156,82\" stroke=\"#7B61FF\" stroke-width=\"2.6\" fill=\"none\"/><text x=\"158\" y=\"96\" font-size=\"10\" fill=\"currentColor\">t</text><text x=\"12\" y=\"18\" font-size=\"10\" fill=\"currentColor\">v</text></svg>"
+      },
+      {
+        "key": "B",
+        "text": "Graph (b): closed circular v-t curve",
+        "imageUrl": "/pyq-diagrams/neet_phy_ch02/q34_b.png",
+        "diagramSvg": "<svg viewBox=\"0 0 180 100\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"26\" y1=\"82\" x2=\"162\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"26\" y1=\"82\" x2=\"26\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"1.8\"/><circle cx=\"94\" cy=\"48\" r=\"26\" stroke=\"#EF4444\" stroke-width=\"2.6\" fill=\"none\"/><text x=\"158\" y=\"96\" font-size=\"10\" fill=\"currentColor\">t</text><text x=\"12\" y=\"18\" font-size=\"10\" fill=\"currentColor\">v</text></svg>"
+      },
+      {
+        "key": "C",
+        "text": "Graph (c): monotonically increasing concave-up v-t curve",
+        "imageUrl": "/pyq-diagrams/neet_phy_ch02/q34_c.png",
+        "diagramSvg": "<svg viewBox=\"0 0 180 100\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"26\" y1=\"82\" x2=\"162\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"26\" y1=\"82\" x2=\"26\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M 28 80 Q 100 76 156 18\" stroke=\"#7B61FF\" stroke-width=\"2.6\" fill=\"none\"/><text x=\"158\" y=\"96\" font-size=\"10\" fill=\"currentColor\">t</text><text x=\"12\" y=\"18\" font-size=\"10\" fill=\"currentColor\">v</text></svg>"
+      },
+      {
+        "key": "D",
+        "text": "Graph (d): sinusoidal v-t curve",
+        "imageUrl": "/pyq-diagrams/neet_phy_ch02/q34_d.png",
+        "diagramSvg": "<svg viewBox=\"0 0 180 100\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"26\" y1=\"50\" x2=\"162\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"26\" y1=\"88\" x2=\"26\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"1.8\"/><path d=\"M 26 50 C 48 10, 72 10, 94 50 C 116 90, 140 90, 160 50\" stroke=\"#7B61FF\" stroke-width=\"2.6\" fill=\"none\"/><text x=\"158\" y=\"64\" font-size=\"10\" fill=\"currentColor\">t</text><text x=\"12\" y=\"18\" font-size=\"10\" fill=\"currentColor\">v</text></svg>"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1992 (original SVG graph)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q35_2022",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion under Gravity",
+    "year": 2022,
+    "shiftLabel": "2022",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "The ratio of the distance traveled by a freely falling body in the $1^{\\text{st}}$, $2^{\\text{nd}}$, $3^{\\text{rd}}$ and $4^{\\text{th}}$ second:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1 : 1 : 1 : 1$"
+      },
+      {
+        "key": "B",
+        "text": "$1 : 2 : 3 : 4$"
+      },
+      {
+        "key": "C",
+        "text": "$1 : 4 : 9 : 16$"
+      },
+      {
+        "key": "D",
+        "text": "$1 : 3 : 5 : 7$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2022 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q36_2020",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion under Gravity",
+    "year": 2020,
+    "shiftLabel": "2020",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "A ball is thrown vertically downward with a velocity of $20\\text{ m/s}$ from the top of a tower. It hits the ground after some time with a velocity of $80\\text{ m/s}$. The height of the tower is: ($g = 10\\text{ m/s}^2$)",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$340\\text{ m}$"
+      },
+      {
+        "key": "B",
+        "text": "$320\\text{ m}$"
+      },
+      {
+        "key": "C",
+        "text": "$300\\text{ m}$"
+      },
+      {
+        "key": "D",
+        "text": "$360\\text{ m}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2020 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q37_2020",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion under Gravity",
+    "year": 2020,
+    "shiftLabel": "2020-Covid",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": true,
+    "isRecommended": true,
+    "prompt": "A person sitting in the ground floor of a building notices through the window, of height $1.5\\text{ m}$, a ball dropped from the roof of the building crosses the window in $0.1\\text{ s}$. What is the velocity of the ball when it is at the topmost point of the window? ($g = 10\\text{ m/s}^2$)",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$14.5\\text{ m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$4.5\\text{ m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$20\\text{ m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$15.5\\text{ m/s}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2020-Covid (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q38_2013",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion under Gravity",
+    "year": 2013,
+    "shiftLabel": "2013",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A stone falls freely under gravity. It covers distances $h_1$, $h_2$ and $h_3$ in the first $5\\text{ seconds}$, the next $5\\text{ seconds}$ and the next $5\\text{ seconds}$ respectively. The relation between $h_1$, $h_2$ and $h_3$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$h_1 = h_2 = h_3$"
+      },
+      {
+        "key": "B",
+        "text": "$h_1 = 2h_2 = 3h_3$"
+      },
+      {
+        "key": "C",
+        "text": "$h_1 = \\frac{h_2}{3} = \\frac{h_3}{5}$"
+      },
+      {
+        "key": "D",
+        "text": "$h_2 = 3h_1$ and $h_3 = 3h_2$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2013 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q39_2011",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion under Gravity",
+    "year": 2011,
+    "shiftLabel": "2011 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A boy standing at the top of a tower of $20\\text{ m}$ height drops a stone. Assuming $g = 10\\text{ m/s}^2$, the velocity with which it hits the ground is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$10.0\\text{ m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$20.0\\text{ m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$40.0\\text{ m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$5.0\\text{ m/s}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2011 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q40_2010",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion under Gravity",
+    "year": 2010,
+    "shiftLabel": "2010 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A ball is dropped from a high rise platform at $t = 0$ starting from rest. After $6\\text{ seconds}$ another ball is thrown downwards from the same platform with a speed $v$. The two balls meet at $t = 18\\text{ s}$. What is the value of $v$?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$75\\text{ m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$55\\text{ m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$40\\text{ m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$60\\text{ m/s}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2010 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q41_2006",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion under Gravity",
+    "year": 2006,
+    "shiftLabel": "2006",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two bodies, $A$ (of mass $1\\text{ kg}$) and $B$ (of mass $3\\text{ kg}$) are dropped from heights of $16\\text{ m}$ and $25\\text{ m}$, respectively. The ratio of the time taken by them to reach the ground is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$5/4$"
+      },
+      {
+        "key": "B",
+        "text": "$8/5$"
+      },
+      {
+        "key": "C",
+        "text": "$5/8$"
+      },
+      {
+        "key": "D",
+        "text": "$4/5$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2006 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q42_2005",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion under Gravity",
+    "year": 2005,
+    "shiftLabel": "2005",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A ball is thrown vertically upward. It has a speed of $10\\text{ m/s}$ when it has reached one half of its maximum height. How high does the ball rise? (Taking $g = 10\\text{ m/s}^2$)",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$6\\text{ m}$"
+      },
+      {
+        "key": "B",
+        "text": "$10\\text{ m}$"
+      },
+      {
+        "key": "C",
+        "text": "$14\\text{ m}$"
+      },
+      {
+        "key": "D",
+        "text": "$18\\text{ m}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2005 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q43_2003",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion under Gravity",
+    "year": 2003,
+    "shiftLabel": "2003",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If a ball is thrown vertically upwards with speed $u$, the distance covered during the last $t$ seconds of its ascent is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$ut$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{2}gt^2$"
+      },
+      {
+        "key": "C",
+        "text": "$ut - \\frac{1}{2}gt^2$"
+      },
+      {
+        "key": "D",
+        "text": "$(u + gt)t$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2003 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q44_2003",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion under Gravity",
+    "year": 2003,
+    "shiftLabel": "2003",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A man throws ball with the same speed vertically upwards one after the other at an interval of $2\\text{ seconds}$. What should be the speed of the throw so that more than two balls are in the sky at any time? (Given $g = 9.8\\text{ m/s}^2$)",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "More than $19.6\\text{ m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "At least $9.8\\text{ m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "Any speed less than $19.6\\text{ m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "Only with speed $19.6\\text{ m/s}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2003 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q45_2001",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion under Gravity",
+    "year": 2001,
+    "shiftLabel": "2001",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle is thrown vertically upward. Its velocity at half of the height is $10\\text{ m/s}$, then the maximum height attained by it: ($g = 10\\text{ m/s}^2$)",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$8\\text{ m}$"
+      },
+      {
+        "key": "B",
+        "text": "$20\\text{ m}$"
+      },
+      {
+        "key": "C",
+        "text": "$10\\text{ m}$"
+      },
+      {
+        "key": "D",
+        "text": "$16\\text{ m}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2001 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q46_1999",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion under Gravity",
+    "year": 1999,
+    "shiftLabel": "1999",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body starts falling from height $h$ and travels distance $h/2$ during last second of motion then time of flight is (in second):",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{2} - 1$"
+      },
+      {
+        "key": "B",
+        "text": "$2 + \\sqrt{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt{2} + \\sqrt{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{3} + 2$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1999 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q47_1996",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion under Gravity",
+    "year": 1996,
+    "shiftLabel": "1996",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body dropped from a height $h$ with initial velocity zero, strikes the ground with a velocity $3\\text{ m/s}$. Another body of same mass dropped from the same height $h$ with an initial velocity of $4\\text{ m/s}$. The final velocity of second mass, with which it strikes the ground is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$5\\text{ m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$12\\text{ m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$3\\text{ m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$4\\text{ m/s}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1996 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q48_1995",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion under Gravity",
+    "year": 1995,
+    "shiftLabel": "1995",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The water drop falls at regular intervals from a tap $5\\text{ m}$ above the ground. The third drop is leaving the tap at instant the first drop touches the ground. How far above the ground is the second drop at that instant?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$3.75\\text{ m}$"
+      },
+      {
+        "key": "B",
+        "text": "$4.00\\text{ m}$"
+      },
+      {
+        "key": "C",
+        "text": "$1.25\\text{ m}$"
+      },
+      {
+        "key": "D",
+        "text": "$2.50\\text{ m}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1995 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q49_1992",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion under Gravity",
+    "year": 1992,
+    "shiftLabel": "1992",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body dropped from top of a tower fall through $40\\text{ m}$ during the last two seconds of its fall. The height of tower is ($g = 10\\text{ m/s}^2$):",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$60\\text{ m}$"
+      },
+      {
+        "key": "B",
+        "text": "$45\\text{ m}$"
+      },
+      {
+        "key": "C",
+        "text": "$80\\text{ m}$"
+      },
+      {
+        "key": "D",
+        "text": "$50\\text{ m}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1992 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q50_1989",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion under Gravity",
+    "year": 1989,
+    "shiftLabel": "1989",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "What will be the ratio of the distance moved by a freely falling body from rest in $4^{\\text{th}}$ and $5^{\\text{th}}$ seconds of journey?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$4 : 5$"
+      },
+      {
+        "key": "B",
+        "text": "$7 : 9$"
+      },
+      {
+        "key": "C",
+        "text": "$16 : 25$"
+      },
+      {
+        "key": "D",
+        "text": "$1 : 1$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1989 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q51_2009",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Relative Motion in 1-D",
+    "year": 2009,
+    "shiftLabel": "2009",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A bus is moving with a speed of $10\\text{ m s}^{-1}$ on a straight road. A scooterist wishes to overtake the bus in $100\\text{ s}$. If the bus is at a distance of $1\\text{ km}$ from the scooterist, with what speed should the scooterist chase the bus?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$40\\text{ m s}^{-1}$"
+      },
+      {
+        "key": "B",
+        "text": "$25\\text{ m s}^{-1}$"
+      },
+      {
+        "key": "C",
+        "text": "$10\\text{ m s}^{-1}$"
+      },
+      {
+        "key": "D",
+        "text": "$20\\text{ m s}^{-1}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2009 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch02_q52_1988",
+    "chapterId": "neet_phy_motion_1d",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Relative Motion in 1-D",
+    "year": 1988,
+    "shiftLabel": "1988",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "TOUGH",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A train of $150\\text{ metre}$ length is going towards north direction at a speed of $10\\text{ m/s}$. A parrot flies at the speed of $5\\text{ m/s}$ towards south direction parallel to the railways track. The time taken by the parrot to cross the train is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$12\\text{ sec}$"
+      },
+      {
+        "key": "B",
+        "text": "$8\\text{ sec}$"
+      },
+      {
+        "key": "C",
+        "text": "$15\\text{ sec}$"
+      },
+      {
+        "key": "D",
+        "text": "$10\\text{ sec}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1988 (user-supplied JSON)",
+    "isPublished": true
+  }
+]

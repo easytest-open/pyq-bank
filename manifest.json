@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "repo": "easytest-open/pyq-bank",
+  "chaptersIndexPath": "data/chapters.json",
+  "chaptersIndexSha256": "f027081d2740efc1",
+  "chaptersIndexCount": 87,
+  "flashcardsPath": "flashcards/starter_decks.json",
+  "flashcardsSha256": "434840e48f5c892f",
+  "flashcardsDeckCount": 12,
+  "flashcardsCardCount": 48,
+  "totalQuestions": 320,
+  "chapters": [
+    {
+      "chapterId": "neet_phy_units",
+      "examId": "neet_ug",
+      "subject": "Physics",
+      "classLevel": 11,
+      "name": "Units and Measurements",
+      "path": "data/neet_ug/physics/ch01_units_and_measurements.json",
+      "sha256": "d73c2691643106b0",
+      "questionCount": 56,
+      "yearMin": 1988,
+      "yearMax": 2022,
+      "svgCount": 0,
+      "difficultyCounts": {
+        "EASY": 23,
+        "MODERATE": 26,
+        "TOUGH": 7
+      },
+      "sizeBytes": 60494
+    },
+    {
+      "chapterId": "neet_phy_motion_1d",
+      "examId": "neet_ug",
+      "subject": "Physics",
+      "classLevel": 11,
+      "name": "Motion in a Straight Line",
+      "path": "data/neet_ug/physics/ch02_motion_in_a_straight_line.json",
+      "sha256": "d338d698385b7f4c",
+      "questionCount": 52,
+      "yearMin": 1988,
+      "yearMax": 2022,
+      "svgCount": 4,
+      "difficultyCounts": {
+        "EASY": 0,
+        "MODERATE": 39,
+        "TOUGH": 13
+      },
+      "sizeBytes": 63532
+    },
+    {
+      "chapterId": "neet_phy_motion_plane",
+      "examId": "neet_ug",
+      "subject": "Physics",
+      "classLevel": 11,
+      "name": "Motion in a Plane",
+      "path": "data/neet_ug/physics/ch03_motion_in_a_plane.json",
+      "sha256": "d684921f542bc4dd",
+      "questionCount": 58,
+      "yearMin": 1988,
+      "yearMax": 2022,
+      "svgCount": 0,
+      "difficultyCounts": {
+        "EASY": 0,
+        "MODERATE": 58,
+        "TOUGH": 0
+      },
+      "sizeBytes": 65652
+    },
+    {
+      "chapterId": "neet_phy_laws_motion",
+      "examId": "neet_ug",
+      "subject": "Physics",
+      "classLevel": 11,
+      "name": "Laws of Motion",
+      "path": "data/neet_ug/physics/ch04_laws_of_motion.json",
+      "sha256": "0b7adfb6bd525837",
+      "questionCount": 75,
+      "yearMin": 1988,
+      "yearMax": 2022,
+      "svgCount": 0,
+      "difficultyCounts": {
+        "EASY": 0,
+        "MODERATE": 75,
+        "TOUGH": 0
+      },
+      "sizeBytes": 86588
+    },
+    {
+      "chapterId": "neet_phy_wep",
+      "examId": "neet_ug",
+      "subject": "Physics",
+      "classLevel": 11,
+      "name": "Work, Energy and Power",
+      "path": "data/neet_ug/physics/ch05_work_energy_and_power.json",
+      "sha256": "3a4c62f74436a2aa",
+      "questionCount": 79,
+      "yearMin": 1988,
+      "yearMax": 2022,
+      "svgCount": 0,
+      "difficultyCounts": {
+        "EASY": 0,
+        "MODERATE": 79,
+        "TOUGH": 0
+      },
+      "sizeBytes": 88713
+    }
+  ]
+}

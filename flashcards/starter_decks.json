@@ -1,0 +1,522 @@
+{
+  "decks": [
+    {
+      "id": "fc_chem_periodic",
+      "subject": "Chemistry",
+      "classLevel": 11,
+      "chapterName": "Periodic Table",
+      "orderIdx": 1
+    },
+    {
+      "id": "fc_chem_bonding",
+      "subject": "Chemistry",
+      "classLevel": 11,
+      "chapterName": "Chemical Bonding",
+      "orderIdx": 2
+    },
+    {
+      "id": "fc_math_trig",
+      "subject": "Mathematics",
+      "classLevel": 11,
+      "chapterName": "Trigonometry",
+      "orderIdx": 1
+    },
+    {
+      "id": "fc_math_matrices",
+      "subject": "Mathematics",
+      "classLevel": 12,
+      "chapterName": "Matrices",
+      "orderIdx": 2
+    },
+    {
+      "id": "fc_phy_motion_1d",
+      "subject": "Physics",
+      "classLevel": 11,
+      "chapterName": "Motion in 1D",
+      "orderIdx": 1
+    },
+    {
+      "id": "fc_phy_electrostatics",
+      "subject": "Physics",
+      "classLevel": 12,
+      "chapterName": "Electrostatics",
+      "orderIdx": 2
+    },
+    {
+      "id": "fc_phy_laws_motion",
+      "subject": "Physics",
+      "classLevel": 11,
+      "chapterName": "Laws of Motion",
+      "orderIdx": 3
+    },
+    {
+      "id": "fc_phy_wep",
+      "subject": "Physics",
+      "classLevel": 11,
+      "chapterName": "Work, Energy & Power",
+      "orderIdx": 4
+    },
+    {
+      "id": "fc_phy_gravitation",
+      "subject": "Physics",
+      "classLevel": 11,
+      "chapterName": "Gravitation",
+      "orderIdx": 5
+    },
+    {
+      "id": "fc_phy_current",
+      "subject": "Physics",
+      "classLevel": 12,
+      "chapterName": "Current Electricity",
+      "orderIdx": 6
+    },
+    {
+      "id": "fc_phy_ray_optics",
+      "subject": "Physics",
+      "classLevel": 12,
+      "chapterName": "Ray Optics",
+      "orderIdx": 7
+    },
+    {
+      "id": "fc_phy_semiconductors",
+      "subject": "Physics",
+      "classLevel": 12,
+      "chapterName": "Semiconductors & Logic",
+      "orderIdx": 8
+    }
+  ],
+  "cards": [
+    {
+      "id": "fc_bnd_1",
+      "deckId": "fc_chem_bonding",
+      "topic": "MOT",
+      "label": "Bond Order",
+      "formula": "BO = 1/2 (N_b - N_a)",
+      "note": "Higher bond order means stronger, shorter covalent bond.",
+      "orderIdx": 1
+    },
+    {
+      "id": "fc_bnd_2",
+      "deckId": "fc_chem_bonding",
+      "topic": "VSEPR",
+      "label": "Steric Number",
+      "formula": "SN = sigma bonds + lone pairs",
+      "note": "Determines electron geometry (2 linear, 3 trigonal, 4 tetrahedral).",
+      "orderIdx": 2
+    },
+    {
+      "id": "fc_bnd_3",
+      "deckId": "fc_chem_bonding",
+      "topic": "Polarity",
+      "label": "Dipole Moment",
+      "formula": "mu = q x d",
+      "note": "Symmetrical geometries like BF3 and CCl4 have zero net dipole.",
+      "orderIdx": 3
+    },
+    {
+      "id": "fc_bnd_4",
+      "deckId": "fc_chem_bonding",
+      "topic": "Fajans Rule",
+      "label": "Covalent Character",
+      "formula": "Small cation + large anion",
+      "note": "Greater polarization increases covalent character in ionic bonds.",
+      "orderIdx": 4
+    },
+    {
+      "id": "fc_per_1",
+      "deckId": "fc_chem_periodic",
+      "topic": "Trends",
+      "label": "Effective Nuclear Charge",
+      "formula": "Z_eff = Z - sigma",
+      "note": "Increases left to right across a period, shrinking atomic radius.",
+      "orderIdx": 1
+    },
+    {
+      "id": "fc_per_2",
+      "deckId": "fc_chem_periodic",
+      "topic": "Trends",
+      "label": "Ionization Energy",
+      "formula": "IE(N) > IE(O)",
+      "note": "Half-filled 2p^3 subshell in nitrogen gives extra stability.",
+      "orderIdx": 2
+    },
+    {
+      "id": "fc_per_3",
+      "deckId": "fc_chem_periodic",
+      "topic": "Trends",
+      "label": "Electron Affinity",
+      "formula": "EA(Cl) > EA(F)",
+      "note": "Small 2p shell in fluorine causes inter-electronic repulsion.",
+      "orderIdx": 3
+    },
+    {
+      "id": "fc_per_4",
+      "deckId": "fc_chem_periodic",
+      "topic": "Oxides",
+      "label": "Oxide Nature",
+      "formula": "Metal -> Basic, Non-metal -> Acidic",
+      "note": "Amphoteric examples: Al2O3, ZnO, SnO2, PbO2.",
+      "orderIdx": 4
+    },
+    {
+      "id": "fc_mt_1",
+      "deckId": "fc_math_matrices",
+      "topic": "Determinants",
+      "label": "Adjoint Identity",
+      "formula": "A adj(A) = |A| I",
+      "note": "Implies |adj(A)| = |A|^(n-1) for an n x n square matrix.",
+      "orderIdx": 1
+    },
+    {
+      "id": "fc_mt_2",
+      "deckId": "fc_math_matrices",
+      "topic": "Inverse",
+      "label": "Invertibility",
+      "formula": "A^-1 = adj(A) / |A|",
+      "note": "Exists if and only if det(A) != 0 (non-singular matrix).",
+      "orderIdx": 2
+    },
+    {
+      "id": "fc_mt_3",
+      "deckId": "fc_math_matrices",
+      "topic": "Transpose",
+      "label": "Reversal Law",
+      "formula": "(AB)^T = B^T A^T",
+      "note": "Same reversal rule holds for matrix inverses: (AB)^-1 = B^-1 A^-1.",
+      "orderIdx": 3
+    },
+    {
+      "id": "fc_mt_4",
+      "deckId": "fc_math_matrices",
+      "topic": "Determinants",
+      "label": "Scalar Scaling",
+      "formula": "|kA| = k^n |A|",
+      "note": "Pulls one factor of k out of each of the n rows.",
+      "orderIdx": 4
+    },
+    {
+      "id": "fc_tr_1",
+      "deckId": "fc_math_trig",
+      "topic": "Identities",
+      "label": "Pythagorean",
+      "formula": "sin^2 x + cos^2 x = 1",
+      "note": "Divide by cos^2 x or sin^2 x to get sec/tan and cosec/cot forms.",
+      "orderIdx": 1
+    },
+    {
+      "id": "fc_tr_2",
+      "deckId": "fc_math_trig",
+      "topic": "Double Angle",
+      "label": "Cosine Forms",
+      "formula": "cos 2x = 2 cos^2 x - 1 = 1 - 2 sin^2 x",
+      "note": "Core substitution for integration and range problems.",
+      "orderIdx": 2
+    },
+    {
+      "id": "fc_tr_3",
+      "deckId": "fc_math_trig",
+      "topic": "Sum to Product",
+      "label": "Sine Sum",
+      "formula": "sin C + sin D = 2 sin((C+D)/2) cos((C-D)/2)",
+      "note": "Converts trigonometric sums directly into factorizable products.",
+      "orderIdx": 3
+    },
+    {
+      "id": "fc_tr_4",
+      "deckId": "fc_math_trig",
+      "topic": "Range",
+      "label": "Linear Form",
+      "formula": "|a sin x + b cos x| <= sqrt(a^2 + b^2)",
+      "note": "Fastest way to find max/min values of harmonic expressions.",
+      "orderIdx": 4
+    },
+    {
+      "id": "fc_cur_1",
+      "deckId": "fc_phy_current",
+      "topic": "Microscopic",
+      "label": "Drift Velocity",
+      "formula": "I = n e A v_d",
+      "note": "Current is proportional to drift speed and charge-carrier density.",
+      "orderIdx": 1
+    },
+    {
+      "id": "fc_cur_2",
+      "deckId": "fc_phy_current",
+      "topic": "Resistivity",
+      "label": "Wire Stretching",
+      "formula": "R = rho L / A (R ~ L^2 if V const)",
+      "note": "Doubling length at fixed volume quadruples resistance.",
+      "orderIdx": 2
+    },
+    {
+      "id": "fc_cur_3",
+      "deckId": "fc_phy_current",
+      "topic": "Bridge",
+      "label": "Balanced Wheatstone",
+      "formula": "R1 / R2 = R3 / R4",
+      "note": "Zero current flows through the central galvanometer arm.",
+      "orderIdx": 3
+    },
+    {
+      "id": "fc_cur_4",
+      "deckId": "fc_phy_current",
+      "topic": "Power",
+      "label": "Joule Heating",
+      "formula": "P = V I = I^2 R = V^2 / R",
+      "note": "Use I^2 R in series (same I) and V^2 / R in parallel (same V).",
+      "orderIdx": 4
+    },
+    {
+      "id": "fc_el_1",
+      "deckId": "fc_phy_electrostatics",
+      "topic": "Coulomb Law",
+      "label": "Force Magnitude",
+      "formula": "F = k q1 q2 / r^2",
+      "note": "Inverse-square electrostatic force in vacuum (k ~ 9e9 N m^2/C^2).",
+      "orderIdx": 1
+    },
+    {
+      "id": "fc_el_2",
+      "deckId": "fc_phy_electrostatics",
+      "topic": "Electric Field",
+      "label": "Potential Gradient",
+      "formula": "E = -dV / dr",
+      "note": "Electric field points toward the steepest decrease in potential.",
+      "orderIdx": 2
+    },
+    {
+      "id": "fc_el_3",
+      "deckId": "fc_phy_electrostatics",
+      "topic": "Gauss Law",
+      "label": "Electric Flux",
+      "formula": "Phi = q_in / eps_0",
+      "note": "Net flux through any closed surface depends only on enclosed charge.",
+      "orderIdx": 3
+    },
+    {
+      "id": "fc_el_4",
+      "deckId": "fc_phy_electrostatics",
+      "topic": "Capacitors",
+      "label": "Stored Energy",
+      "formula": "U = 1/2 C V^2 = q^2 / (2C)",
+      "note": "Energy resides in the electric field between the capacitor plates.",
+      "orderIdx": 4
+    },
+    {
+      "id": "fc_grv_1",
+      "deckId": "fc_phy_gravitation",
+      "topic": "Field",
+      "label": "Inverse Square Law",
+      "formula": "F = G m1 m2 / r^2",
+      "note": "Always attractive and acts along the line joining centers.",
+      "orderIdx": 1
+    },
+    {
+      "id": "fc_grv_2",
+      "deckId": "fc_phy_gravitation",
+      "topic": "Gravity",
+      "label": "Height & Depth",
+      "formula": "g_h ~ g(1 - 2h/R), g_d = g(1 - d/R)",
+      "note": "Height approximation valid for h << R; depth formula exact.",
+      "orderIdx": 2
+    },
+    {
+      "id": "fc_grv_3",
+      "deckId": "fc_phy_gravitation",
+      "topic": "Orbits",
+      "label": "Orbital & Escape Speed",
+      "formula": "v_e = sqrt(2) * v_o = sqrt(2gR)",
+      "note": "Escape speed from Earth surface is about 11.2 km/s.",
+      "orderIdx": 3
+    },
+    {
+      "id": "fc_grv_4",
+      "deckId": "fc_phy_gravitation",
+      "topic": "Kepler",
+      "label": "Third Law",
+      "formula": "T^2 proportional to a^3",
+      "note": "Square of orbital period scales with cube of semi-major axis.",
+      "orderIdx": 4
+    },
+    {
+      "id": "fc_lom_1",
+      "deckId": "fc_phy_laws_motion",
+      "topic": "Newton Laws",
+      "label": "Second Law",
+      "formula": "F_net = dp/dt = ma",
+      "note": "Holds as F = ma when mass stays constant.",
+      "orderIdx": 1
+    },
+    {
+      "id": "fc_lom_2",
+      "deckId": "fc_phy_laws_motion",
+      "topic": "Friction",
+      "label": "Limiting Friction",
+      "formula": "f_max = mu_s N",
+      "note": "Static friction matches applied force up to this maximum.",
+      "orderIdx": 2
+    },
+    {
+      "id": "fc_lom_3",
+      "deckId": "fc_phy_laws_motion",
+      "topic": "Circular Dynamics",
+      "label": "Banked Road",
+      "formula": "tan theta = v^2 / (rg)",
+      "note": "Optimum speed on a frictionless banked curve.",
+      "orderIdx": 3
+    },
+    {
+      "id": "fc_lom_4",
+      "deckId": "fc_phy_laws_motion",
+      "topic": "Impulse",
+      "label": "Impulse-Momentum",
+      "formula": "J = F_avg * dt = p_f - p_i",
+      "note": "Equals the area under the force-time graph.",
+      "orderIdx": 4
+    },
+    {
+      "id": "fc_m1d_1",
+      "deckId": "fc_phy_motion_1d",
+      "topic": "Kinematics",
+      "label": "First Equation",
+      "formula": "v = u + at",
+      "note": "Valid for constant acceleration along a straight line.",
+      "orderIdx": 1
+    },
+    {
+      "id": "fc_m1d_2",
+      "deckId": "fc_phy_motion_1d",
+      "topic": "Kinematics",
+      "label": "Displacement",
+      "formula": "s = ut + 1/2 a t^2",
+      "note": "Area under the velocity-time graph gives net displacement.",
+      "orderIdx": 2
+    },
+    {
+      "id": "fc_m1d_3",
+      "deckId": "fc_phy_motion_1d",
+      "topic": "Kinematics",
+      "label": "Timeless Relation",
+      "formula": "v^2 = u^2 + 2as",
+      "note": "Connects velocities directly to displacement when time is unknown.",
+      "orderIdx": 3
+    },
+    {
+      "id": "fc_m1d_4",
+      "deckId": "fc_phy_motion_1d",
+      "topic": "Relative Motion",
+      "label": "Relative Velocity",
+      "formula": "v_AB = v_A - v_B",
+      "note": "Velocity of body A as observed from reference frame B.",
+      "orderIdx": 4
+    },
+    {
+      "id": "fc_ro_1",
+      "deckId": "fc_phy_ray_optics",
+      "topic": "Mirrors",
+      "label": "Mirror Formula",
+      "formula": "1/v + 1/u = 1/f",
+      "note": "Transverse magnification m = -v/u; follow Cartesian signs.",
+      "orderIdx": 1
+    },
+    {
+      "id": "fc_ro_2",
+      "deckId": "fc_phy_ray_optics",
+      "topic": "Lenses",
+      "label": "Lens Formula",
+      "formula": "1/v - 1/u = 1/f",
+      "note": "Lens power P = 1/f (in meters), unit dioptre (D).",
+      "orderIdx": 2
+    },
+    {
+      "id": "fc_ro_3",
+      "deckId": "fc_phy_ray_optics",
+      "topic": "Refraction",
+      "label": "Critical Angle",
+      "formula": "sin i_c = n_2 / n_1 (n_1 > n_2)",
+      "note": "Total internal reflection occurs when i > i_c.",
+      "orderIdx": 3
+    },
+    {
+      "id": "fc_ro_4",
+      "deckId": "fc_phy_ray_optics",
+      "topic": "Prism",
+      "label": "Minimum Deviation",
+      "formula": "n = sin((A + D_m)/2) / sin(A/2)",
+      "note": "At minimum deviation, i = e and r1 = r2 = A/2.",
+      "orderIdx": 4
+    },
+    {
+      "id": "fc_sc_1",
+      "deckId": "fc_phy_semiconductors",
+      "topic": "Diodes",
+      "label": "Half vs Full Rectifier",
+      "formula": "f_out = f (half) | 2f (full)",
+      "note": "Full-wave rectifier doubles ripple frequency for easier filtering.",
+      "orderIdx": 1
+    },
+    {
+      "id": "fc_sc_2",
+      "deckId": "fc_phy_semiconductors",
+      "topic": "Junction",
+      "label": "Bias Behavior",
+      "formula": "Forward: low R | Reverse: high R",
+      "note": "Forward bias narrows depletion width; reverse bias widens it.",
+      "orderIdx": 2
+    },
+    {
+      "id": "fc_sc_3",
+      "deckId": "fc_phy_semiconductors",
+      "topic": "Logic",
+      "label": "Universal Gates",
+      "formula": "NAND & NOR build any gate",
+      "note": "De Morgan: NOT(A.B) = NOT(A) + NOT(B).",
+      "orderIdx": 3
+    },
+    {
+      "id": "fc_sc_4",
+      "deckId": "fc_phy_semiconductors",
+      "topic": "Doping",
+      "label": "n-type vs p-type",
+      "formula": "Group 15 -> n | Group 13 -> p",
+      "note": "Overall semiconductor crystal remains electrically neutral.",
+      "orderIdx": 4
+    },
+    {
+      "id": "fc_wep_1",
+      "deckId": "fc_phy_wep",
+      "topic": "Work-Energy",
+      "label": "Net Work Theorem",
+      "formula": "W_net = delta K = 1/2 m(v^2 - u^2)",
+      "note": "Includes work by both conservative and non-conservative forces.",
+      "orderIdx": 1
+    },
+    {
+      "id": "fc_wep_2",
+      "deckId": "fc_phy_wep",
+      "topic": "Potential Energy",
+      "label": "Spring Energy",
+      "formula": "U_s = 1/2 k x^2",
+      "note": "Measured from the natural unstretched length of the spring.",
+      "orderIdx": 2
+    },
+    {
+      "id": "fc_wep_3",
+      "deckId": "fc_phy_wep",
+      "topic": "Power",
+      "label": "Instantaneous Power",
+      "formula": "P = F dot v = dW / dt",
+      "note": "Maximum power delivered when force aligns with velocity.",
+      "orderIdx": 3
+    },
+    {
+      "id": "fc_wep_4",
+      "deckId": "fc_phy_wep",
+      "topic": "Collisions",
+      "label": "Restitution",
+      "formula": "e = (v2 - v1) / (u1 - u2)",
+      "note": "e = 1 for elastic, e = 0 for perfectly inelastic collision.",
+      "orderIdx": 4
+    }
+  ]
+}

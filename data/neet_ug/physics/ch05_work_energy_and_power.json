@@ -1,0 +1,3162 @@
+[
+  {
+    "id": "neet_phy_ch05_q01_2019",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Done",
+    "year": 2019,
+    "shiftLabel": "2019",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A force $F = 20 + 10y$ acts on a particle in $y$ direction where $F$ is in newton and $y$ in meter. Work done by this force to move the particle from $y = 0$ to $y = 1\\text{ m}$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$30\\text{ J}$"
+      },
+      {
+        "key": "B",
+        "text": "$5\\text{ J}$"
+      },
+      {
+        "key": "C",
+        "text": "$25\\text{ J}$"
+      },
+      {
+        "key": "D",
+        "text": "$20\\text{ J}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2019 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q02_2016",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Done",
+    "year": 2016,
+    "shiftLabel": "2016 - II",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle moves from a point $(-2\\hat{i} + 5\\hat{j})$ to $(4\\hat{j} + 3\\hat{k})$ when a force of $(4\\hat{i} + 3\\hat{j})\\text{ N}$ is applied. How much work has been done by the force?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$5\\text{ J}$"
+      },
+      {
+        "key": "B",
+        "text": "$2\\text{ J}$"
+      },
+      {
+        "key": "C",
+        "text": "$8\\text{ J}$"
+      },
+      {
+        "key": "D",
+        "text": "$11\\text{ J}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2016 - II (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q03_2013",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Done",
+    "year": 2013,
+    "shiftLabel": "2013",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A uniform force of $(3\\hat{i} + \\hat{j})\\text{ newton}$ acts on a particle of mass $2\\text{ kg}$. Hence the particle is displaced from position $(2\\hat{i} + \\hat{k})\\text{ metre}$ to position $(4\\hat{i} + 3\\hat{j} - \\hat{k})\\text{ metre}$. The work done by the force on the particle is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$15\\text{ J}$"
+      },
+      {
+        "key": "B",
+        "text": "$9\\text{ J}$"
+      },
+      {
+        "key": "C",
+        "text": "$6\\text{ J}$"
+      },
+      {
+        "key": "D",
+        "text": "$13\\text{ J}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2013 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q04_2011",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Done",
+    "year": 2011,
+    "shiftLabel": "2011 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Force $F$ on a particle moving in a straight line varies with distance $d$ as shown in the figure. The work done on the particle during its displacement of $12\\text{ m}$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$18\\text{ J}$"
+      },
+      {
+        "key": "B",
+        "text": "$21\\text{ J}$"
+      },
+      {
+        "key": "C",
+        "text": "$26\\text{ J}$"
+      },
+      {
+        "key": "D",
+        "text": "$13\\text{ J}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2011 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q05_2005",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Done",
+    "year": 2005,
+    "shiftLabel": "2005",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A force $F$ acting on an object varies with distance $x$ as shown here. The force is in $\\text{N}$ and $x$ is in $\\text{m}$. The work done by the force in moving the object from $x = 0$ to $x = 6\\text{ m}$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$10.5\\text{ J}$"
+      },
+      {
+        "key": "B",
+        "text": "$13.5\\text{ J}$"
+      },
+      {
+        "key": "C",
+        "text": "$8.5\\text{ J}$"
+      },
+      {
+        "key": "D",
+        "text": "$6.5\\text{ J}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2005 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q06_1997",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Done",
+    "year": 1997,
+    "shiftLabel": "1997",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body moves a distance of $10\\text{ m}$ along a straight line under the action of a $5\\text{ N}$ force. If the work done is $25\\text{ J}$, then angle between the force and direction of motion of the body is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$60^\\circ$"
+      },
+      {
+        "key": "B",
+        "text": "$75^\\circ$"
+      },
+      {
+        "key": "C",
+        "text": "$30^\\circ$"
+      },
+      {
+        "key": "D",
+        "text": "$45^\\circ$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1997 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q07_1994",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Done",
+    "year": 1994,
+    "shiftLabel": "1994",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body, constrained to move in $y$-direction, is subjected to a force given by $\\vec{F} = (-2\\hat{i} + 15\\hat{j} + 6\\hat{k})\\text{ N}$. The work done by this force in moving the body through a distance of $10\\hat{j}\\text{ m}$ along $y$-axis, is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$150\\text{ J}$"
+      },
+      {
+        "key": "B",
+        "text": "$20\\text{ J}$"
+      },
+      {
+        "key": "C",
+        "text": "$190\\text{ J}$"
+      },
+      {
+        "key": "D",
+        "text": "$160\\text{ J}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1994 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q08_1994",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Done",
+    "year": 1994,
+    "shiftLabel": "1994, 92",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A position dependent force, $F = (7 - 2x + 3x^2)\\text{ N}$ acts on a small body of mass $2\\text{ kg}$ and displaces it from $x = 0$ to $x = 5\\text{ m}$. The work done in joule is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$135$"
+      },
+      {
+        "key": "B",
+        "text": "$270$"
+      },
+      {
+        "key": "C",
+        "text": "$35$"
+      },
+      {
+        "key": "D",
+        "text": "$70$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1994, 92 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q09_1994",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Done",
+    "year": 1994,
+    "shiftLabel": "1994",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "When a body moves with a constant speed along a circle:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "No work is done on it"
+      },
+      {
+        "key": "B",
+        "text": "No acceleration is produced in it"
+      },
+      {
+        "key": "C",
+        "text": "Its velocity remains constant"
+      },
+      {
+        "key": "D",
+        "text": "No force acts on it"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1994 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q10_2021",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 2021,
+    "shiftLabel": "2021",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A particle is released from height $S$ from the surface of the Earth. At a certain height its kinetic energy is three times its potential energy. The height from the surface of earth and the speed of the particle at that instant are respectively:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{S}{4}, \\frac{\\sqrt{3gS}}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{S}{2}, \\frac{\\sqrt{3gS}}{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{S}{4}, \\sqrt{\\frac{3gS}{2}}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{S}{4}, \\frac{3gS}{2}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2021 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q11_2014",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 2014,
+    "shiftLabel": "2014",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body of mass $(4m)$ is lying in $x$-$y$ plane at rest. It suddenly explodes into three pieces. Two pieces each of mass $(m)$ move perpendicular to each other with equal speeds $(v)$. The total kinetic energy generated due to explosion is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$mv^2$"
+      },
+      {
+        "key": "B",
+        "text": "$3/2\\,mv^2$"
+      },
+      {
+        "key": "C",
+        "text": "$2\\,mv^2$"
+      },
+      {
+        "key": "D",
+        "text": "$4\\,mv^2$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2014 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q12_2013",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 2013,
+    "shiftLabel": "2013, 2009",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "An explosion breaks a rock into three parts in a horizontal plane. Two of them go off at right angles to each other. The first part of mass $1\\text{ kg}$ moves with a speed of $12\\text{ m s}^{-1}$ and the second part of mass $2\\text{ kg}$ moves with $8\\text{ m s}^{-1}$ speed. If the third part flies off with $4\\text{ m s}^{-1}$ speed, then its mass is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$17\\text{ kg}$"
+      },
+      {
+        "key": "B",
+        "text": "$3\\text{ kg}$"
+      },
+      {
+        "key": "C",
+        "text": "$5\\text{ kg}$"
+      },
+      {
+        "key": "D",
+        "text": "$7\\text{ kg}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2013, 2009 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q13_2012",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 2012,
+    "shiftLabel": "2012 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The potential energy of particle in a force field is $U = \\frac{A}{r^2} - \\frac{B}{r}$ where $A$ and $B$ are positive constants and $r$ is the distance of particle from the centre of the field. For stable equilibrium, the distance of the particle is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$B/2A$"
+      },
+      {
+        "key": "B",
+        "text": "$2A/B$"
+      },
+      {
+        "key": "C",
+        "text": "$A/B$"
+      },
+      {
+        "key": "D",
+        "text": "$B/A$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2012 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q14_2011",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 2011,
+    "shiftLabel": "2011 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The potential energy of a system increases if work is done:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Upon the system by a nonconservative force"
+      },
+      {
+        "key": "B",
+        "text": "By the system against a conservative force"
+      },
+      {
+        "key": "C",
+        "text": "By the system against a nonconservative force"
+      },
+      {
+        "key": "D",
+        "text": "Upon the system by a conservative force"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2011 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q15_2008",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 2008,
+    "shiftLabel": "2008",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A shell of mass $200\\text{ gm}$ is ejected from a gun of mass $4\\text{ kg}$ by an explosion that generates $1.05\\text{ kJ}$ of energy. The initial velocity of the shell is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$40\\text{ m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$120\\text{ m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$100\\text{ m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$80\\text{ m/s}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2008 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q16_2005",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 2005,
+    "shiftLabel": "2005",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A bomb of mass $30\\text{ kg}$ at rest explodes into two pieces of masses $18\\text{ kg}$ and $12\\text{ kg}$. The velocity of $18\\text{ kg}$ mass is $6\\text{ m s}^{-1}$. The kinetic energy of the other mass is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$243\\text{ J}$"
+      },
+      {
+        "key": "B",
+        "text": "$486\\text{ J}$"
+      },
+      {
+        "key": "C",
+        "text": "$564\\text{ J}$"
+      },
+      {
+        "key": "D",
+        "text": "$388\\text{ J}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2005 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q17_2004",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 2004,
+    "shiftLabel": "2004",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle of mass $m_1$ is moving with a velocity $v_1$ and another particle of mass $m_2$ is moving with a velocity $v_2$. Both of them have the same momentum but their different kinetic energies are $E_1$ and $E_2$ respectively. If $m_1 > m_2$ then:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{E_1}{E_2} = \\frac{m_1}{m_2}$"
+      },
+      {
+        "key": "B",
+        "text": "$E_1 > E_2$"
+      },
+      {
+        "key": "C",
+        "text": "$E_1 = E_2$"
+      },
+      {
+        "key": "D",
+        "text": "$E_1 < E_2$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2004 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q18_2004",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 2004,
+    "shiftLabel": "2004",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A ball of mass $2\\text{ kg}$ and another of mass $4\\text{ kg}$ are dropped together from a $60\\text{ feet}$ tall building. After a fall of $30\\text{ feet}$ each towards earth, their respective kinetic energies will be in the ratio of:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1 : 4$"
+      },
+      {
+        "key": "B",
+        "text": "$1 : 2$"
+      },
+      {
+        "key": "C",
+        "text": "$1 : \\sqrt{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{2} : 1$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2004 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q19_2003",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 2003,
+    "shiftLabel": "2003",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A stationary particle explodes into two particles of masses $m_1$ and $m_2$ which move in opposite directions with velocities $v_1$ and $v_2$. The ratio of their kinetic energies $E_1/E_2$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$m_2/m_1$"
+      },
+      {
+        "key": "B",
+        "text": "$m_1/m_2$"
+      },
+      {
+        "key": "C",
+        "text": "$1$"
+      },
+      {
+        "key": "D",
+        "text": "$m_1 v_2 / m_2 v_1$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2003 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q20_2002",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 2002,
+    "shiftLabel": "2002",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If kinetic energy of a body is increased by $300\\%$ then percentage change in momentum will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$100\\%$"
+      },
+      {
+        "key": "B",
+        "text": "$150\\%$"
+      },
+      {
+        "key": "C",
+        "text": "$265\\%$"
+      },
+      {
+        "key": "D",
+        "text": "$73.2\\%$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2002 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q21_2001",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 2001,
+    "shiftLabel": "2001",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A child is sitting on a swing. Its minimum and maximum heights from the ground is $0.75\\text{ m}$ and $2\\text{ m}$ respectively, its maximum speed will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$10\\text{ m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$5\\text{ m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$1\\text{ m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$15\\text{ m/s}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2001 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q22_1999",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 1999,
+    "shiftLabel": "1999",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The K.E. of a person is just half of K.E. of a boy whose mass is just half of that person. If person increases its speed by $1\\text{ m/s}$, then its K.E. equals to that of boy then initial speed of person was:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$(\\sqrt{2} + 1)\\text{ m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$(2 + \\sqrt{2})\\text{ m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$2(\\sqrt{2} + 2)\\text{ m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "None"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1999 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q23_1998",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 1998,
+    "shiftLabel": "1998, 97, 89",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two bodies of masses $m$ and $4m$ are moving with equal kinetic energies. The ratio of their linear momenta is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1 : 2$"
+      },
+      {
+        "key": "B",
+        "text": "$1 : 4$"
+      },
+      {
+        "key": "C",
+        "text": "$4 : 1$"
+      },
+      {
+        "key": "D",
+        "text": "$1 : 1$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1998, 97, 89 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q24_1995",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 1995,
+    "shiftLabel": "1995",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The potential energy between two atoms, in a molecule, is given by $U(x) = \\frac{a}{x^{12}} - \\frac{b}{x^6}$ where $a$ and $b$ are positive constants and $x$ is the distance between the atoms. The atom is in stable equilibrium, when:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$x = \\left(\\frac{2a}{b}\\right)^{1/6}$"
+      },
+      {
+        "key": "B",
+        "text": "$x = \\left(\\frac{11a}{5b}\\right)^{1/6}$"
+      },
+      {
+        "key": "C",
+        "text": "$x = 0$"
+      },
+      {
+        "key": "D",
+        "text": "$x = \\left(\\frac{a}{2b}\\right)^{1/6}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1995 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q25_1994",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 1994,
+    "shiftLabel": "1994",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The kinetic energy acquired by a mass $m$ in travelling distance $d$, starting from rest, under the action of a constant force is directly proportional to:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$m$"
+      },
+      {
+        "key": "B",
+        "text": "$m^0$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt{m}$"
+      },
+      {
+        "key": "D",
+        "text": "$1/\\sqrt{m}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1994 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q26_1993",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 1993,
+    "shiftLabel": "1993",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two masses of $1\\text{ g}$ and $9\\text{ g}$ are moving with equal kinetic energies. The ratio of the magnitudes of their respective linear momenta is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1 : 9$"
+      },
+      {
+        "key": "B",
+        "text": "$9 : 1$"
+      },
+      {
+        "key": "C",
+        "text": "$1 : 3$"
+      },
+      {
+        "key": "D",
+        "text": "$3 : 1$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1993 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q27_1992",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Energy and Conservation of Mechanical Energy",
+    "year": 1992,
+    "shiftLabel": "1992",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle of mass $M$ is moving in a horizontal circle of radius $R$ with uniform speed $v$. When it moves from one point to a diametrically opposite point, its:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Kinetic energy change by $Mv^2/4$"
+      },
+      {
+        "key": "B",
+        "text": "Momentum does not change"
+      },
+      {
+        "key": "C",
+        "text": "Momentum change by $2Mv$"
+      },
+      {
+        "key": "D",
+        "text": "Kinetic energy changes by $Mv^2$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1992 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q28_2015",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Spring",
+    "year": 2015,
+    "shiftLabel": "2015",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two similar springs $P$ and $Q$ have spring constants $K_P$ and $K_Q$, such that $K_P > K_Q$. They stretched first by the same amount (case a), then by the same force (case b). The work done by the springs $W_P$ and $W_Q$ are related as in case (a) and case (b), respectively:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$W_P = W_Q\\,;\\; W_P = W_Q$"
+      },
+      {
+        "key": "B",
+        "text": "$W_P > W_Q\\,;\\; W_Q > W_P$"
+      },
+      {
+        "key": "C",
+        "text": "$W_P < W_Q\\,;\\; W_Q < W_P$"
+      },
+      {
+        "key": "D",
+        "text": "$W_P = W_Q\\,;\\; W_P > W_Q$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q29_2009",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Spring",
+    "year": 2009,
+    "shiftLabel": "2009",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A block of mass $M$ is attached to the lower end of a vertical spring. The spring is hung from a ceiling and has force constant value $k$. The mass is released from rest with the spring initially unstretched. The maximum extension produced in the length of the spring will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$2Mg/k$"
+      },
+      {
+        "key": "B",
+        "text": "$4Mg/k$"
+      },
+      {
+        "key": "C",
+        "text": "$Mg/2k$"
+      },
+      {
+        "key": "D",
+        "text": "$Mg/k$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2009 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q30_2007",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Spring",
+    "year": 2007,
+    "shiftLabel": "2007",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A vertical spring with force constant $k$ is fixed on a table. A ball of mass $m$ at a height $h$ above the free upper end of the spring falls vertically on the spring so that the spring is compressed by a distance $d$. The net work done in the process is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$mg(h + d) - \\frac{1}{2}kd^2$"
+      },
+      {
+        "key": "B",
+        "text": "$mg(h - d) - \\frac{1}{2}kd^2$"
+      },
+      {
+        "key": "C",
+        "text": "$mg(h - d) + \\frac{1}{2}kd^2$"
+      },
+      {
+        "key": "D",
+        "text": "$mg(h + d) + \\frac{1}{2}kd^2$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2007 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q31_2006",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Spring",
+    "year": 2006,
+    "shiftLabel": "2006",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The potential energy of a long spring when stretched by $2\\text{ cm}$ is $U$. If the spring is stretched by $8\\text{ cm}$ the potential energy stored in it is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$4U$"
+      },
+      {
+        "key": "B",
+        "text": "$U/8$"
+      },
+      {
+        "key": "C",
+        "text": "$16U$"
+      },
+      {
+        "key": "D",
+        "text": "$U/4$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2006 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q32_2004",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Spring",
+    "year": 2004,
+    "shiftLabel": "2004",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A mass of $0.5\\text{ kg}$ moving with a speed of $1.5\\text{ m/s}$ on a horizontal smooth surface, collides with a nearly weightless spring of force constant $k = 50\\text{ N/m}$. The maximum compression of the spring would be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.12\\text{ m}$"
+      },
+      {
+        "key": "B",
+        "text": "$1.5\\text{ m}$"
+      },
+      {
+        "key": "C",
+        "text": "$0.5\\text{ m}$"
+      },
+      {
+        "key": "D",
+        "text": "$0.15\\text{ m}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2004 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q33_2003",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Spring",
+    "year": 2003,
+    "shiftLabel": "2003",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "When a long spring is stretched by $2\\text{ cm}$, its potential energy is $U$. If the spring is stretched by $10\\text{ cm}$, the potential energy stored in it will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$U/5$"
+      },
+      {
+        "key": "B",
+        "text": "$5U$"
+      },
+      {
+        "key": "C",
+        "text": "$10U$"
+      },
+      {
+        "key": "D",
+        "text": "$25U$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2003 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q34_2001",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Spring",
+    "year": 2001,
+    "shiftLabel": "2001",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two springs $A$ and $B$ having spring constant $K_A$ and $K_B$ ($K_A = 2K_B$) are stretched by applying force of equal magnitude. If energy stored in spring $A$ is $E$ then energy stored in $B$ will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$2E$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{E}{4}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{E}{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$4E$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2001 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q35_1999",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Spring",
+    "year": 1999,
+    "shiftLabel": "1999",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two springs $A$ and $B$ ($K_A = 2K_B$) are stretched by same suspended weights then ratio of work done in stretching is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1 : 2$"
+      },
+      {
+        "key": "B",
+        "text": "$2 : 1$"
+      },
+      {
+        "key": "C",
+        "text": "$1 : 1$"
+      },
+      {
+        "key": "D",
+        "text": "$1 : 4$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1999 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q36_1999",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Spring",
+    "year": 1999,
+    "shiftLabel": "1999",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "When a spring is subjected to $4\\text{ N}$ force its length is $a\\text{ metre}$, and if $5\\text{ N}$ is applied length is $b\\text{ metre}$. If $9\\text{ N}$ is applied its length is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$4b - 3a$"
+      },
+      {
+        "key": "B",
+        "text": "$5b - a$"
+      },
+      {
+        "key": "C",
+        "text": "$5b - 4a$"
+      },
+      {
+        "key": "D",
+        "text": "$5b - 2a$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1999 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q37_2017",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Energy Theorem",
+    "year": 2017,
+    "shiftLabel": "2017-Delhi",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Consider a drop of rain water having mass $1\\text{ g}$ falling from a height of $1\\text{ km}$. It hits the ground with a speed of $50\\text{ m/s}$. Take '$g$' constant with a value $10\\text{ m/s}^2$. The work done by the (i) gravitational force and the (ii) resistive force of air is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "(i) $1.25\\text{ J}$, (ii) $-8.25\\text{ J}$"
+      },
+      {
+        "key": "B",
+        "text": "(i) $100\\text{ J}$, (ii) $8.75\\text{ J}$"
+      },
+      {
+        "key": "C",
+        "text": "(i) $10\\text{ J}$, (ii) $-8.75\\text{ J}$"
+      },
+      {
+        "key": "D",
+        "text": "(i) $-10\\text{ J}$, (ii) $-8.25\\text{ J}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2017-Delhi (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q38_2016",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Energy Theorem",
+    "year": 2016,
+    "shiftLabel": "2016 - II",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A bullet of mass $10\\text{ g}$ moving horizontally with a velocity of $400\\text{ m s}^{-1}$ strikes a wooden block of mass $2\\text{ kg}$ which is suspended by a light inextensible string of length $5\\text{ m}$. As a result, the center of gravity of the block is found to rise a vertical distance of $10\\text{ cm}$. The speed of the bullet after it emerges out horizontally from the block will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$120\\text{ m s}^{-1}$"
+      },
+      {
+        "key": "B",
+        "text": "$160\\text{ m s}^{-1}$"
+      },
+      {
+        "key": "C",
+        "text": "$100\\text{ m s}^{-1}$"
+      },
+      {
+        "key": "D",
+        "text": "$80\\text{ m s}^{-1}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2016 - II (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q39_2015",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Energy Theorem",
+    "year": 2015,
+    "shiftLabel": "2015",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A block of mass $10\\text{ kg}$ moving in $x$ direction with a constant speed of $10\\text{ m s}^{-1}$, is subjected to a retarding force $F = -0.1x\\text{ J/m}$ during its travel from $x = 20\\text{ m}$ to $30\\text{ m}$. Its final K.E. will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$450\\text{ J}$"
+      },
+      {
+        "key": "B",
+        "text": "$275\\text{ J}$"
+      },
+      {
+        "key": "C",
+        "text": "$250\\text{ J}$"
+      },
+      {
+        "key": "D",
+        "text": "$475\\text{ J}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q40_2009",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Energy Theorem",
+    "year": 2009,
+    "shiftLabel": "2009",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body of mass $1\\text{ kg}$ is thrown upwards with a velocity $20\\text{ m/s}$. It momentarily comes to rest after attaining a height of $18\\text{ m}$. How much energy is lost due to air friction? ($g = 10\\text{ m/s}^2$)",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$30\\text{ J}$"
+      },
+      {
+        "key": "B",
+        "text": "$40\\text{ J}$"
+      },
+      {
+        "key": "C",
+        "text": "$10\\text{ J}$"
+      },
+      {
+        "key": "D",
+        "text": "$20\\text{ J}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2009 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q41_2006",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Energy Theorem",
+    "year": 2006,
+    "shiftLabel": "2006",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "$300\\text{ J}$ of work is done in sliding a $2\\text{ kg}$ block up an inclined plane of height $10\\text{ m}$. Taking $g = 10\\text{ m/s}^2$, work done against friction is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$50\\text{ J}$"
+      },
+      {
+        "key": "B",
+        "text": "$100\\text{ J}$"
+      },
+      {
+        "key": "C",
+        "text": "Zero"
+      },
+      {
+        "key": "D",
+        "text": "$150\\text{ J}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2006 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q42_2006",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Energy Theorem",
+    "year": 2006,
+    "shiftLabel": "2006",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body of mass $3\\text{ kg}$ is under a constant force which causes a displacement $s$ in meters in it, given by the relation $s = (1/3)t^2$, where $t$ is in $\\text{s}$. Work done by the force in $2\\text{ s}$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$(17/3)\\text{ J}$"
+      },
+      {
+        "key": "B",
+        "text": "$(3/8)\\text{ J}$"
+      },
+      {
+        "key": "C",
+        "text": "$(8/3)\\text{ J}$"
+      },
+      {
+        "key": "D",
+        "text": "$(3/17)\\text{ J}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2006 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q43_1998",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Energy Theorem",
+    "year": 1998,
+    "shiftLabel": "1998",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If $x = 3 - 4t^2 + t^3$, then work done in first $4\\text{ s}$ will be (Mass of the particle is $3\\text{ gram}$):",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$384\\text{ mJ}$"
+      },
+      {
+        "key": "B",
+        "text": "$168\\text{ mJ}$"
+      },
+      {
+        "key": "C",
+        "text": "$192\\text{ mJ}$"
+      },
+      {
+        "key": "D",
+        "text": "None of these"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1998 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q44_1989",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Work Energy Theorem",
+    "year": 1989,
+    "shiftLabel": "1989",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A bullet of mass $10\\text{ g}$ leaves a rifle at an initial velocity of $1000\\text{ m/s}$ and strikes the earth at the same level with a velocity of $500\\text{ m/s}$. The work done in joule overcoming the resistance of air will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$375$"
+      },
+      {
+        "key": "B",
+        "text": "$3750$"
+      },
+      {
+        "key": "C",
+        "text": "$5000$"
+      },
+      {
+        "key": "D",
+        "text": "$500$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1989 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q45_2022",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Power",
+    "year": 2022,
+    "shiftLabel": "2022",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "An electric lift with a maximum load of $2000\\text{ kg}$ (lift + passengers) is moving up with a constant speed of $1.5\\text{ m s}^{-1}$. The frictional force opposing the motion is $3000\\text{ N}$. The minimum power delivered by the motor to the lift in watts is: ($g = 10\\text{ m s}^{-2}$)",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$23500$"
+      },
+      {
+        "key": "B",
+        "text": "$23000$"
+      },
+      {
+        "key": "C",
+        "text": "$20000$"
+      },
+      {
+        "key": "D",
+        "text": "$34500$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2022 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q46_2022",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Power",
+    "year": 2022,
+    "shiftLabel": "2022",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "The energy that will be ideally radiated by a $100\\text{ kW}$ transmitter in $1\\text{ hour}$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1 \\times 10^5\\text{ J}$"
+      },
+      {
+        "key": "B",
+        "text": "$36 \\times 10^7\\text{ J}$"
+      },
+      {
+        "key": "C",
+        "text": "$36 \\times 10^4\\text{ J}$"
+      },
+      {
+        "key": "D",
+        "text": "$36 \\times 10^5\\text{ J}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2022 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q47_2021",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Power",
+    "year": 2021,
+    "shiftLabel": "2021, 2008",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "Water falls from a height of $60\\text{ m}$ at the rate of $15\\text{ kg/s}$ to operate a turbine. The losses due to frictional force are $10\\%$ of the input energy. How much power is generated by the turbine? ($g = 10\\text{ m/s}^2$)",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$8.1\\text{ kW}$"
+      },
+      {
+        "key": "B",
+        "text": "$12.3\\text{ kW}$"
+      },
+      {
+        "key": "C",
+        "text": "$7.0\\text{ kW}$"
+      },
+      {
+        "key": "D",
+        "text": "$10.2\\text{ kW}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2021, 2008 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q48_2016",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Power",
+    "year": 2016,
+    "shiftLabel": "2016 - I",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body of mass $1\\text{ kg}$ begins to move under the action of a time dependent force $F = (2t\\hat{i} + 3t^2\\hat{j})\\text{ N}$, where $\\hat{i}$ and $\\hat{j}$ are unit vectors along $x$ and $y$ axis. What power will be developed by the force at the time $t$?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$(2t^2 + 3t^2)\\text{ W}$"
+      },
+      {
+        "key": "B",
+        "text": "$(2t^2 + 4t^4)\\text{ W}$"
+      },
+      {
+        "key": "C",
+        "text": "$(2t^3 + 4t^4)\\text{ W}$"
+      },
+      {
+        "key": "D",
+        "text": "$(2t^3 + 3t^5)\\text{ W}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2016 - I (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q49_2015",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Power",
+    "year": 2015,
+    "shiftLabel": "2015",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle of mass $m$ is driven by a machine that delivers a constant power $k\\text{ watts}$. If the particle starts from rest the force on the particle at time $t$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{mk}\\,t^{-1/2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\sqrt{2mk}\\,t^{-1/2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{2}\\sqrt{mk}\\,t^{-1/2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{\\frac{mk}{2}}\\,t^{-1/2}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q50_2015",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Power",
+    "year": 2015,
+    "shiftLabel": "2015 Re",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The heart of a man pumps $5\\text{ litres}$ of blood through the arteries per minute at a pressure of $150\\text{ mm}$ of mercury. If the density of mercury be $13.6 \\times 10^3\\text{ kg/m}^3$ and $g = 10\\text{ m/s}^2$, then the power of heart in watt is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1.50$"
+      },
+      {
+        "key": "B",
+        "text": "$1.70$"
+      },
+      {
+        "key": "C",
+        "text": "$2.35$"
+      },
+      {
+        "key": "D",
+        "text": "$3.0$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 Re (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q51_2012",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Power",
+    "year": 2012,
+    "shiftLabel": "2012 Mains",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A car of mass $m$ starts from rest and accelerates so that the instantaneous power delivered to the car has a constant magnitude $P_0$. The instantaneous velocity of this car is proportional to:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$t^2 P_0$"
+      },
+      {
+        "key": "B",
+        "text": "$t^{1/2}$"
+      },
+      {
+        "key": "C",
+        "text": "$t^{1/2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{\\sqrt{m}}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2012 Mains (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q52_2011",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Power",
+    "year": 2011,
+    "shiftLabel": "2011 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body projected vertically from the earth reaches a height equal to earth's radius before returning to the earth. The power exerted by the gravitational force is greatest:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "At the highest position of the body"
+      },
+      {
+        "key": "B",
+        "text": "At the instant just before the body hits the earth"
+      },
+      {
+        "key": "C",
+        "text": "It remains constant all through"
+      },
+      {
+        "key": "D",
+        "text": "At the instant just after the body is projected"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2011 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q53_2010",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Power",
+    "year": 2010,
+    "shiftLabel": "2010 Mains",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle of mass $M$ starting from rest undergoes uniform acceleration. If the speed acquired in time $T$ is $V$, the power delivered to the particle is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{2}\\frac{MV^2}{T^2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2}{1}\\frac{MV^2}{T^2}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{MV^2}{T^2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{2}\\frac{MV^2}{T}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2010 Mains (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q54_2010",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Power",
+    "year": 2010,
+    "shiftLabel": "2010 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "An engine pumps water through a hose pipe. Water passes through the pipe and leaves it with a velocity of $2\\text{ m/s}$. The mass per unit length of water in the pipe is $100\\text{ kg/m}$. What is the power of the engine?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$800\\text{ W}$"
+      },
+      {
+        "key": "B",
+        "text": "$400\\text{ W}$"
+      },
+      {
+        "key": "C",
+        "text": "$200\\text{ W}$"
+      },
+      {
+        "key": "D",
+        "text": "$100\\text{ W}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2010 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q55_2009",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Power",
+    "year": 2009,
+    "shiftLabel": "2009",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "An engine pumps water continuously through a hose. Water leaves the hose with a velocity $v$ and $m$ is the mass per unit length of the water jet. What is the rate at which kinetic energy is imparted to water?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$mv^3$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{2}mv^2$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{2}m^2 v^2$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{1}{2}mv^3$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2009 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q56_2001",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Power",
+    "year": 2001,
+    "shiftLabel": "2001",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "$250\\text{ N}$ force is required to raise $75\\text{ kg}$ mass from a pulley. If rope is pulled $12\\text{ m}$ then the load is lifted to $3\\text{ m}$, the efficiency of pulley system will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$25\\%$"
+      },
+      {
+        "key": "B",
+        "text": "$33.3\\%$"
+      },
+      {
+        "key": "C",
+        "text": "$75\\%$"
+      },
+      {
+        "key": "D",
+        "text": "$90\\%$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2001 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q57_2000",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Power",
+    "year": 2000,
+    "shiftLabel": "2000",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If $\\vec{F} = (60\\hat{i} + 15\\hat{j} - 3\\hat{k})\\text{ N}$ and $\\vec{V} = (2\\hat{i} - 4\\hat{j} + 5\\hat{k})\\text{ m/s}$ then instantaneous power is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$195\\text{ watt}$"
+      },
+      {
+        "key": "B",
+        "text": "$45\\text{ watt}$"
+      },
+      {
+        "key": "C",
+        "text": "$75\\text{ watt}$"
+      },
+      {
+        "key": "D",
+        "text": "$100\\text{ watt}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2000 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q58_1990",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Power",
+    "year": 1990,
+    "shiftLabel": "1990",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "How much water a pump of $2\\text{ kW}$ can raise in one minute to a height of $10\\text{ m}$? (Take $g = 10\\text{ m/s}^2$)",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1000\\text{ litres}$"
+      },
+      {
+        "key": "B",
+        "text": "$1200\\text{ litres}$"
+      },
+      {
+        "key": "C",
+        "text": "$100\\text{ litres}$"
+      },
+      {
+        "key": "D",
+        "text": "$2000\\text{ litres}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1990 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q59_2020",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vertical Circle",
+    "year": 2020,
+    "shiftLabel": "2020-Covid",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A point mass '$m$' is moved in a vertical circle of radius '$r$' with the help of a string. The velocity of the mass is $\\sqrt{7gr}$ at the lowest point. The tension in the string at the lowest point is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$7mg$"
+      },
+      {
+        "key": "B",
+        "text": "$8mg$"
+      },
+      {
+        "key": "C",
+        "text": "$1mg$"
+      },
+      {
+        "key": "D",
+        "text": "$6mg$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2020-Covid (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q60_2019",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vertical Circle",
+    "year": 2019,
+    "shiftLabel": "2019",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A mass $m$ is attached to a thin wire and whirled in a vertical circle. The wire is most likely to break when:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "The mass is at the highest point"
+      },
+      {
+        "key": "B",
+        "text": "The wire is horizontal"
+      },
+      {
+        "key": "C",
+        "text": "The mass is at the lowest point"
+      },
+      {
+        "key": "D",
+        "text": "Inclined at an angle of $60^\\circ$ from vertical"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2019 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q61_2018",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vertical Circle",
+    "year": 2018,
+    "shiftLabel": "2018",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A body initially at rest and sliding along a frictionless track from a height $h$ (as shown in the figure) just completes a vertical circle of diameter $AB = D$. The height $h$ is equal to:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{7}{5}D$"
+      },
+      {
+        "key": "B",
+        "text": "$D$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{3}{2}D$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{5}{4}D$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2018 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q62_2016",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vertical Circle",
+    "year": 2016,
+    "shiftLabel": "2016 - I",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "What is the minimum velocity with which a body of mass $m$ must enter a vertical loop of radius $R$ so that it can complete the loop?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{gR}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\sqrt{2gR}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt{3gR}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{5gR}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2016 - I (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q63_2016",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vertical Circle",
+    "year": 2016,
+    "shiftLabel": "2016 - I",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle of mass $10\\text{ g}$ moves along a circle of radius $6.4\\text{ cm}$ with a constant tangential acceleration. What is the magnitude of this acceleration if the kinetic energy of the particle becomes equal to $8 \\times 10^{-4}\\text{ J}$ by the end of the second revolution after the beginning of the motion?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.1\\text{ m/s}^2$"
+      },
+      {
+        "key": "B",
+        "text": "$0.15\\text{ m/s}^2$"
+      },
+      {
+        "key": "C",
+        "text": "$0.18\\text{ m/s}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$0.2\\text{ m/s}^2$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2016 - I (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q64_2004",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vertical Circle",
+    "year": 2004,
+    "shiftLabel": "2004",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A stone is tied to a string of length '$\\ell$' and is whirled in a vertical circle with the other end of the string at the centre. At a certain instant of time, the stone is at its lowest position and has a speed '$u$'. The magnitude of the change in velocity as it reaches a position where the string is horizontal ($g$ being acceleration due to gravity) is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{u^2 - g\\ell}$"
+      },
+      {
+        "key": "B",
+        "text": "$u - \\sqrt{u^2 - 2g\\ell}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt{2g\\ell}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{2(u^2 - g\\ell)}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2004 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q65_2000",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Vertical Circle",
+    "year": 2000,
+    "shiftLabel": "2000",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A mass is performing vertical circular motion (see figure). If the average velocity of the particle is increased, then at which point the string will break:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$A$"
+      },
+      {
+        "key": "B",
+        "text": "$B$"
+      },
+      {
+        "key": "C",
+        "text": "$C$"
+      },
+      {
+        "key": "D",
+        "text": "$D$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2000 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q66_2019",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Collision",
+    "year": 2019,
+    "shiftLabel": "2019",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "Body $A$ of mass $4m$ moving with speed $u$ collides with another body $B$ of mass $2m$, at rest. The collision is head on and elastic in nature. After the collision the fraction of energy lost by the colliding body $A$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{9}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{8}{9}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{4}{9}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{5}{9}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2019 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q67_2018",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Collision",
+    "year": 2018,
+    "shiftLabel": "2018",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A moving block having mass $m$, collides with another stationary block having mass $4m$. The lighter block comes to rest after collision. When the initial velocity of the lighter block is $v$, then the value of coefficient of restitution ($e$) will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.8$"
+      },
+      {
+        "key": "B",
+        "text": "$0.25$"
+      },
+      {
+        "key": "C",
+        "text": "$0.5$"
+      },
+      {
+        "key": "D",
+        "text": "$0.4$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2018 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q68_2016",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Collision",
+    "year": 2016,
+    "shiftLabel": "2016, 1998, 1994, 1991",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two identical balls $A$ and $B$ having velocities of $0.5\\text{ m/s}$ and $-0.3\\text{ m/s}$ respectively collide elastically in one dimension. The velocities of $B$ and $A$ after the collision respectively will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$-0.3\\text{ m/s}$ and $0.5\\text{ m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$0.3\\text{ m/s}$ and $0.5\\text{ m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$-0.5\\text{ m/s}$ and $0.3\\text{ m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$0.5\\text{ m/s}$ and $-0.3\\text{ m/s}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2016, 1998, 1994, 1991 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q69_2015",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Collision",
+    "year": 2015,
+    "shiftLabel": "2015",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two particles of masses $m_1, m_2$ move with initial velocities $u_1$ and $u_2$. On collision, one of the particles get excited to higher level, after absorbing energy $\\varepsilon$. If final velocities of particles be $v_1$ and $v_2$, then we must have:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{1}{2}m_1 u_1^2 + \\frac{1}{2}m_2 u_2^2 = \\frac{1}{2}m_1 v_1^2 + \\frac{1}{2}m_2 v_2^2 - \\varepsilon$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{2}m_1 u_1^2 + \\frac{1}{2}m_2 u_2^2 - \\varepsilon = \\frac{1}{2}m_1 v_1^2 + \\frac{1}{2}m_2 v_2^2$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{2}m_1^2 u_1^2 + \\frac{1}{2}m_2^2 u_2^2 + \\varepsilon = \\frac{1}{2}m_1^2 v_1^2 + \\frac{1}{2}m_2^2 v_2^2$"
+      },
+      {
+        "key": "D",
+        "text": "$m_1^2 u_1 + m_2^2 u_2 - \\varepsilon = m_1^2 v_1 + m_2^2 v_2$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q70_2015",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Collision",
+    "year": 2015,
+    "shiftLabel": "2015 Re",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "On a frictionless surface, a block of mass $M$ moving at speed $v$ collides elastically with another block of same mass $M$ which is initially at rest. After collision the first block moves at an angle $\\theta$ to its initial direction and has a speed $v/3$. The second block's speed after the collision is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{\\sqrt{3}}{2}v$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2\\sqrt{2}}{3}v$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{3}{4}v$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{3}{\\sqrt{2}}v$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 Re (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q71_2015",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Collision",
+    "year": 2015,
+    "shiftLabel": "2015 Re",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A ball is thrown vertically downwards from a height of $20\\text{ m}$ with an initial velocity $u_0$. It collides with the ground, loses $50\\text{ percent}$ of its energy in collision and rebounds to the same height. The initial velocity $u_0$ is: (Take $g = 10\\text{ m s}^{-2}$)",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$10\\text{ m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$14\\text{ m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$20\\text{ m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$28\\text{ m/s}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 Re (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q72_2015",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Collision",
+    "year": 2015,
+    "shiftLabel": "2015 Re",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two particles $A$ and $B$, move with constant motion in one dimensional with velocities $\\vec{v}_1$ and $\\vec{v}_2$. At the initial moment their position vectors are $\\vec{r}_1$ and $\\vec{r}_2$ respectively. The condition for particle $A$ and $B$ for their collision is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\vec{r}_1 - \\vec{r}_2 = \\vec{v}_1 - \\vec{v}_2$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{\\vec{r}_1 - \\vec{r}_2}{|\\vec{r}_1 - \\vec{r}_2|} = \\frac{\\vec{v}_2 - \\vec{v}_1}{|\\vec{v}_2 - \\vec{v}_1|}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\vec{r}_1 \\cdot \\vec{v}_1 = \\vec{r}_2 \\cdot \\vec{v}_2$"
+      },
+      {
+        "key": "D",
+        "text": "$\\vec{r}_1 \\times \\vec{v}_1 = \\vec{r}_2 \\times \\vec{v}_2$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 Re (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q73_2012",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Collision",
+    "year": 2012,
+    "shiftLabel": "2012 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two spheres $A$ and $B$ of masses $m_1$ and $m_2$ respectively collide. $A$ is at rest initially and $B$ is moving with velocity $v$ along $x$-axis. After collision $B$ has a velocity $\\frac{v}{2}$ in a direction perpendicular to the original direction. The mass $A$ moves after collision in the direction:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Same as that of $B$"
+      },
+      {
+        "key": "B",
+        "text": "Opposite of that of $B$"
+      },
+      {
+        "key": "C",
+        "text": "$\\theta = \\tan^{-1}(1/2)$ to the $x$-axis"
+      },
+      {
+        "key": "D",
+        "text": "$\\theta = \\tan^{-1}(-1/2)$ to the $x$-axis"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2012 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q74_2011",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Collision",
+    "year": 2011,
+    "shiftLabel": "2011 Mains",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A mass $m$ moving horizontally (along the $x$-axis) with velocity $v$ collides and sticks to a mass of $3m$ moving vertically upward (along the $y$-axis) with velocity $2v$. The final velocity of the combination is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{3}{2}v\\hat{i} + \\frac{1}{4}v\\hat{j}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{4}v\\hat{i} + \\frac{3}{2}v\\hat{j}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{3}v\\hat{i} + \\frac{2}{3}v\\hat{j}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{2}{3}v\\hat{i} + \\frac{1}{3}v\\hat{j}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2011 Mains (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q75_2010",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Collision",
+    "year": 2010,
+    "shiftLabel": "2010 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A ball moving with velocity $2\\text{ m/s}$ collides head on with another stationary ball of double the mass. If the coefficient of restitution is $0.5$ then their velocities (in $\\text{m/s}$) after collision will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0, 2$"
+      },
+      {
+        "key": "B",
+        "text": "$0, 1$"
+      },
+      {
+        "key": "C",
+        "text": "$1, 1$"
+      },
+      {
+        "key": "D",
+        "text": "$1, 0.5$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2010 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q76_1998",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Collision",
+    "year": 1998,
+    "shiftLabel": "1998",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A ball is dropped from a height of $5\\text{ m}$, if it rebound upto height of $1.8\\text{ m}$, then the ratio of velocities of the ball after and before rebound is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{3}{5}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2}{5}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{1}{5}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{4}{5}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1998 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q77_1997",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Collision",
+    "year": 1997,
+    "shiftLabel": "1997",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A metal ball of mass $2\\text{ kg}$ moving with speed of $36\\text{ km/h}$ has a head on collision with a stationary ball of mass $3\\text{ kg}$. If after collision, both the balls move as a single mass, then the loss in K.E. due to collision is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$100\\text{ J}$"
+      },
+      {
+        "key": "B",
+        "text": "$140\\text{ J}$"
+      },
+      {
+        "key": "C",
+        "text": "$40\\text{ J}$"
+      },
+      {
+        "key": "D",
+        "text": "$60\\text{ J}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1997 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q78_1996",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Collision",
+    "year": 1996,
+    "shiftLabel": "1996",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A moving body of mass $m$ and velocity $3\\text{ km/hour}$ collides with a rest body of mass $2m$ and sticks to it. Now the combined mass starts to move. What will be the combined velocity?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$3\\text{ km/hour}$"
+      },
+      {
+        "key": "B",
+        "text": "$4\\text{ km/hour}$"
+      },
+      {
+        "key": "C",
+        "text": "$1\\text{ km/hour}$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\text{ km/hour}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1996 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch05_q79_1988",
+    "chapterId": "neet_phy_wep",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Collision",
+    "year": 1988,
+    "shiftLabel": "1988",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The coefficient of restitution $e$ for a perfectly elastic collision is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$0$"
+      },
+      {
+        "key": "C",
+        "text": "$\\infty$"
+      },
+      {
+        "key": "D",
+        "text": "$-1$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1988 (user-supplied JSON)",
+    "isPublished": true
+  }
+]

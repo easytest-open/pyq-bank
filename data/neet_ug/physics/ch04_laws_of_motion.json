@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "neet_phy_ch04_q01_2021",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Equation of Motion and Newton's Laws of Motion",
+    "year": 2021,
+    "shiftLabel": "2021",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A small block slides down on a smooth inclined plane, starting from rest at time $t = 0$. Let $S_n$ be the distance travelled by the block in the interval $t = n - 1$ to $t = n$. Then, the ratio $\\frac{S_n}{S_{n+1}}$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{2n - 1}{2n + 1}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2n + 1}{2n - 1}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{2n}{2n - 1}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{2n - 1}{2n}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2021 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q02_2019",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Equation of Motion and Newton's Laws of Motion",
+    "year": 2019,
+    "shiftLabel": "2019",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A particle moving with velocity $\\vec{V}$ is acted by three forces shown by the vector triangle $PQR$. The velocity of the particle will:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Increase"
+      },
+      {
+        "key": "B",
+        "text": "Decrease"
+      },
+      {
+        "key": "C",
+        "text": "Remain constant"
+      },
+      {
+        "key": "D",
+        "text": "Change according to the smallest force"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2019 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q03_2014",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Equation of Motion and Newton's Laws of Motion",
+    "year": 2014,
+    "shiftLabel": "2014",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A balloon with mass $m$ is descending down with an acceleration $a$ (where $a < g$). How much mass should be removed from it so that it starts moving up with an acceleration $a$?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{2ma}{g + a}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2ma}{g - a}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{ma}{g + a}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{ma}{g - a}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2014 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q04_2009",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Equation of Motion and Newton's Laws of Motion",
+    "year": 2009,
+    "shiftLabel": "2009, 1996",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body, under the action of a force $\\vec{F} = 6\\hat{i} - 8\\hat{j} + 10\\hat{k}$ acquires an acceleration of $1\\text{ m/s}^2$. The mass of this body must be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$10\\text{ kg}$"
+      },
+      {
+        "key": "B",
+        "text": "$20\\text{ kg}$"
+      },
+      {
+        "key": "C",
+        "text": "$10\\sqrt{2}\\text{ kg}$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\sqrt{10}\\text{ kg}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2009, 1996 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q05_2008",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Equation of Motion and Newton's Laws of Motion",
+    "year": 2008,
+    "shiftLabel": "2008",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Three forces acting on a body are shown in the figure. To have the resultant force only along the $y$-direction, the magnitude of the minimum additional force needed is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{3}\\text{ N}$"
+      },
+      {
+        "key": "B",
+        "text": "$0.5\\text{ N}$"
+      },
+      {
+        "key": "C",
+        "text": "$1.5\\text{ N}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{\\sqrt{3}}{4}\\text{ N}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2008 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q06_2003",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Equation of Motion and Newton's Laws of Motion",
+    "year": 2003,
+    "shiftLabel": "2003",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A man weighs $80\\text{ kg}$. He stands on a weighing scale in a lift which is moving upwards with a uniform acceleration of $5\\text{ m/s}^2$. What would be the reading on the scale? ($g = 10\\text{ m/s}^2$):",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Zero"
+      },
+      {
+        "key": "B",
+        "text": "$400\\text{ N}$"
+      },
+      {
+        "key": "C",
+        "text": "$800\\text{ N}$"
+      },
+      {
+        "key": "D",
+        "text": "$1200\\text{ N}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2003 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q07_2002",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Equation of Motion and Newton's Laws of Motion",
+    "year": 2002,
+    "shiftLabel": "2002",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "An object of mass $3\\text{ kg}$ is at rest. Now a force of $\\vec{F} = 6t^2\\hat{i} + 4t\\hat{j}$ is applied on the object then velocity of object at $t = 3\\text{ second}$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$18\\hat{i} + 3\\hat{j}$"
+      },
+      {
+        "key": "B",
+        "text": "$18\\hat{i} + 6\\hat{j}$"
+      },
+      {
+        "key": "C",
+        "text": "$3\\hat{i} + 18\\hat{j}$"
+      },
+      {
+        "key": "D",
+        "text": "$18\\hat{i} + 4\\hat{j}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2002 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q08_2001",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Equation of Motion and Newton's Laws of Motion",
+    "year": 2001,
+    "shiftLabel": "2001",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A cricketer catches a ball of mass $150\\text{ gm}$ in $0.1\\text{ second}$ moving with speed $20\\text{ m s}^{-1}$, then he experiences force of:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$300\\text{ N}$"
+      },
+      {
+        "key": "B",
+        "text": "$30\\text{ N}$"
+      },
+      {
+        "key": "C",
+        "text": "$3\\text{ N}$"
+      },
+      {
+        "key": "D",
+        "text": "$0.3\\text{ N}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2001 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q09_1997",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Equation of Motion and Newton's Laws of Motion",
+    "year": 1997,
+    "shiftLabel": "1997",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A force of $6\\text{ N}$ acts on a body at rest and of mass $1\\text{ kg}$. During this time, the body attains a velocity of $30\\text{ m/s}$. The time for which the force acts on the body is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$7\\text{ seconds}$"
+      },
+      {
+        "key": "B",
+        "text": "$5\\text{ seconds}$"
+      },
+      {
+        "key": "C",
+        "text": "$10\\text{ seconds}$"
+      },
+      {
+        "key": "D",
+        "text": "$8\\text{ seconds}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1997 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q10_1996",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Equation of Motion and Newton's Laws of Motion",
+    "year": 1996,
+    "shiftLabel": "1996",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A $10\\text{ N}$ force is applied on a body produce in it an acceleration of $1\\text{ m/s}^2$. The mass of the body is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$15\\text{ kg}$"
+      },
+      {
+        "key": "B",
+        "text": "$20\\text{ kg}$"
+      },
+      {
+        "key": "C",
+        "text": "$10\\text{ kg}$"
+      },
+      {
+        "key": "D",
+        "text": "$5\\text{ kg}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1996 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q11_1993",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Equation of Motion and Newton's Laws of Motion",
+    "year": 1993,
+    "shiftLabel": "1993",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A block has been placed on an inclined plane with the slope angle $\\theta$, block slides down the plane at constant speed. The coefficient of kinetic friction is equal to:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sin\\theta$"
+      },
+      {
+        "key": "B",
+        "text": "$\\cos\\theta$"
+      },
+      {
+        "key": "C",
+        "text": "$g$"
+      },
+      {
+        "key": "D",
+        "text": "$\\tan\\theta$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1993 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q12_1991",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Equation of Motion and Newton's Laws of Motion",
+    "year": 1991,
+    "shiftLabel": "1991",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Physical independence of force is a consequence of:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Third law of motion"
+      },
+      {
+        "key": "B",
+        "text": "Second law of motion"
+      },
+      {
+        "key": "C",
+        "text": "First law of motion"
+      },
+      {
+        "key": "D",
+        "text": "All of these laws"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1991 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q13_1990",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Equation of Motion and Newton's Laws of Motion",
+    "year": 1990,
+    "shiftLabel": "1990",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle of mass $m$ is moving with a uniform velocity $v_1$. It is given an impulse such that its velocity becomes $v_2$. The impulse is equal to:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$m[|v_2| - |v_1|]$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{1}{2}m[v_2^2 - v_1^2]$"
+      },
+      {
+        "key": "C",
+        "text": "$m[v_1 + v_2]$"
+      },
+      {
+        "key": "D",
+        "text": "$m[v_2 - v_1]$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1990 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q14_1990",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Equation of Motion and Newton's Laws of Motion",
+    "year": 1990,
+    "shiftLabel": "1990",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A $600\\text{ kg}$ rocket is set for a vertical firing. If the exhaust speed is $1000\\text{ m s}^{-1}$, the mass of the gas ejected per second to supply the thrust needed to overcome the weight of rocket is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$117.6\\text{ kg s}^{-1}$"
+      },
+      {
+        "key": "B",
+        "text": "$58.6\\text{ kg s}^{-1}$"
+      },
+      {
+        "key": "C",
+        "text": "$6\\text{ kg s}^{-1}$"
+      },
+      {
+        "key": "D",
+        "text": "$76.4\\text{ kg s}^{-1}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1990 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q15_2020",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion of Connected Bodies",
+    "year": 2020,
+    "shiftLabel": "2020",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "Two bodies of mass $4\\text{ kg}$ and $6\\text{ kg}$ are tied to the ends of a massless string. The string passes over a pulley which is frictionless (see figure). The acceleration of the system in terms of acceleration due to gravity ($g$) is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$g/2$"
+      },
+      {
+        "key": "B",
+        "text": "$g/5$"
+      },
+      {
+        "key": "C",
+        "text": "$g/10$"
+      },
+      {
+        "key": "D",
+        "text": "$g$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2020 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q16_2018",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion of Connected Bodies",
+    "year": 2018,
+    "shiftLabel": "2018",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A block of mass $m$ is placed on a smooth inclined wedge $ABC$ of inclination $\\theta$ as shown in the figure. The wedge is given an acceleration '$a$' towards the right. The relation between $a$ and $\\theta$ for the block to remain stationary on the wedge is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$a = g\\cos\\theta$"
+      },
+      {
+        "key": "B",
+        "text": "$a = \\frac{g}{\\sin\\theta}$"
+      },
+      {
+        "key": "C",
+        "text": "$a = \\frac{g}{\\operatorname{cosec}\\theta}$"
+      },
+      {
+        "key": "D",
+        "text": "$a = g\\tan\\theta$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2018 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q17_2017",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion of Connected Bodies",
+    "year": 2017,
+    "shiftLabel": "2017-Delhi",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two blocks $A$ and $B$ of masses $3m$ and $m$ respectively are connected by a massless and inextensible string. The whole system is suspended by a massless spring as shown in figure. The magnitudes of acceleration of $A$ and $B$ immediately after the string is cut, are respectively:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$g, \\frac{g}{3}$"
+      },
+      {
+        "key": "B",
+        "text": "$g, g$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{g}{3}, \\frac{g}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{g}{3}, g$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2017-Delhi (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q18_2015",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion of Connected Bodies",
+    "year": 2015,
+    "shiftLabel": "2015",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Three blocks $A$, $B$ and $C$ of masses $4\\text{ kg}$, $2\\text{ kg}$ and $1\\text{ kg}$ respectively, are in contact on a friction less surface, as shown. If a force of $14\\text{ N}$ is applied on the $4\\text{ kg}$ block, then the contact force between $A$ and $B$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$6\\text{ N}$"
+      },
+      {
+        "key": "B",
+        "text": "$8\\text{ N}$"
+      },
+      {
+        "key": "C",
+        "text": "$18\\text{ N}$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\text{ N}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q19_2014",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion of Connected Bodies",
+    "year": 2014,
+    "shiftLabel": "2014",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A system consists of three masses $m_1$, $m_2$ and $m_3$ is connected by a string passing over a pulley $P$. The mass $m_1$ hangs freely and $m_2$ and $m_3$ are on a rough horizontal table (the coefficient of friction $= \\mu$). The pulley is frictionless and of negligible mass. The downward acceleration of mass $m_1$ is: (Assume $m_1 = m_2 = m_3 = m$)",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{g(1 - g\\mu)}{9}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{2g\\mu}{g}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{g(1 - 2\\mu)}{3}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{g(1 - 2\\mu)}{2}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2014 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q20_2013",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion of Connected Bodies",
+    "year": 2013,
+    "shiftLabel": "2013",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Three blocks with masses $m$, $2m$ and $3m$ are connected by strings, as shown in the figure. After an upward force $F$ is applied on block $m$, the masses move upward at constant speed $v$. What is the net force on the block of mass $2m$? ($g$ is the acceleration due to gravity)",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$6mg$"
+      },
+      {
+        "key": "B",
+        "text": "Zero"
+      },
+      {
+        "key": "C",
+        "text": "$2mg$"
+      },
+      {
+        "key": "D",
+        "text": "$3mg$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2013 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q21_2011",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion of Connected Bodies",
+    "year": 2011,
+    "shiftLabel": "2011 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A person of mass $60\\text{ kg}$ is inside a lift of mass $940\\text{ kg}$ and presses the button on control panel. The lift starts moving upwards with an acceleration $1.0\\text{ m/s}^2$. If $g = 10\\text{ m s}^{-2}$, the tension in the supporting cable is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$8600\\text{ N}$"
+      },
+      {
+        "key": "B",
+        "text": "$9680\\text{ N}$"
+      },
+      {
+        "key": "C",
+        "text": "$11000\\text{ N}$"
+      },
+      {
+        "key": "D",
+        "text": "$1200\\text{ N}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2011 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q22_2009",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion of Connected Bodies",
+    "year": 2009,
+    "shiftLabel": "2009",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The mass of a lift is $2000\\text{ kg}$. When the tension in the supporting cable is $28000\\text{ N}$, then its acceleration is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$4\\text{ m s}^{-2}$ upwards"
+      },
+      {
+        "key": "B",
+        "text": "$4\\text{ m s}^{-2}$ downwards"
+      },
+      {
+        "key": "C",
+        "text": "$14\\text{ m s}^{-2}$ upwards"
+      },
+      {
+        "key": "D",
+        "text": "$30\\text{ m s}^{-2}$ downwards"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2009 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q23_2004",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion of Connected Bodies",
+    "year": 2004,
+    "shiftLabel": "2004",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A block of mass $m$ is placed on a smooth wedge of inclination $\\theta$. The whole system is accelerated horizontally so that the block does not slip on the wedge. The force exerted by the wedge on the block ($g$ is acceleration due to gravity) will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$mg\\sin\\theta$"
+      },
+      {
+        "key": "B",
+        "text": "$mg$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{mg}{\\cos\\theta}$"
+      },
+      {
+        "key": "D",
+        "text": "$mg\\cos\\theta$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2004 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q24_2003",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion of Connected Bodies",
+    "year": 2003,
+    "shiftLabel": "2003",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A monkey of mass $20\\text{ kg}$ is holding a vertical rope. The rope will not break when a mass of $25\\text{ kg}$ is suspended from it but will break if the mass exceeds $25\\text{ kg}$. What is the maximum acceleration with which the monkey can climb up along the rope? ($g = 10\\text{ m/s}^2$)",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$5\\text{ m/s}^2$"
+      },
+      {
+        "key": "B",
+        "text": "$10\\text{ m/s}^2$"
+      },
+      {
+        "key": "C",
+        "text": "$25\\text{ m/s}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$2.5\\text{ m/s}^2$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2003 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q25_2002",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion of Connected Bodies",
+    "year": 2002,
+    "shiftLabel": "2002",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A lift of mass $1000\\text{ kg}$ which is moving with acceleration of $1\\text{ m/s}^2$ in upward direction, then the tension developed in string which is connected to lift is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$9800\\text{ N}$"
+      },
+      {
+        "key": "B",
+        "text": "$10,800\\text{ N}$"
+      },
+      {
+        "key": "C",
+        "text": "$11000\\text{ N}$"
+      },
+      {
+        "key": "D",
+        "text": "$10,000\\text{ N}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2002 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q26_2000",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion of Connected Bodies",
+    "year": 2000,
+    "shiftLabel": "2000",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A man is slipping on a frictionless inclined plane and a bag falls down from the same height. Then the speed of both is related as:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$v_B > v_m$"
+      },
+      {
+        "key": "B",
+        "text": "$v_B < v_m$"
+      },
+      {
+        "key": "C",
+        "text": "$v_B = v_m$"
+      },
+      {
+        "key": "D",
+        "text": "$v_B$ and $v_m$ can't be related"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2000 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q27_2000",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion of Connected Bodies",
+    "year": 2000,
+    "shiftLabel": "2000",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two masses as shown are suspended from a 'massless pulley'. Calculate the acceleration of the system when masses are left free:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$2g/3$"
+      },
+      {
+        "key": "B",
+        "text": "$g/3$"
+      },
+      {
+        "key": "C",
+        "text": "$g/9$"
+      },
+      {
+        "key": "D",
+        "text": "$g/7$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2000 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q28_1998",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion of Connected Bodies",
+    "year": 1998,
+    "shiftLabel": "1998",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A small ball is suspended from a thread. It is lifted up with an acceleration $4.9\\text{ m s}^{-2}$ and lowered with an acceleration $4.9\\text{ m s}^{-2}$ then the ratio of tensions in the thread in both cases will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1 : 3$"
+      },
+      {
+        "key": "B",
+        "text": "$3 : 1$"
+      },
+      {
+        "key": "C",
+        "text": "$1 : 1$"
+      },
+      {
+        "key": "D",
+        "text": "$1 : \\sqrt{5}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1998 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q29_1993",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Motion of Connected Bodies",
+    "year": 1993,
+    "shiftLabel": "1993",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A monkey is descending from branch of a tree with constant acceleration. If the breaking strength is $75\\%$ of the weight of the monkey, the minimum acceleration with which monkey can slide down without breaking branch is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$g$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{3g}{4}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{g}{4}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{g}{2}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1993 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q30_2022",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 2022,
+    "shiftLabel": "2022",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A shell of mass $m$ is at rest initially. It explodes into three fragments having mass in the ratio $2 : 2 : 1$. If the fragments having equal mass fly off along mutually perpendicular directions with speed $v$, the speed of the third (lighter) fragment is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$3\\sqrt{2}\\,v$"
+      },
+      {
+        "key": "B",
+        "text": "$v$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt{2}\\,v$"
+      },
+      {
+        "key": "D",
+        "text": "$2\\sqrt{2}\\,v$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2022 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q31_2021",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 2021,
+    "shiftLabel": "2021",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A ball of mass $0.15\\text{ kg}$ is dropped from a height $10\\text{ m}$, strikes the ground and rebounds to the same height. The magnitude of impulse imparted to the ball is ($g = 10\\text{ m/s}^2$) nearly:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$4.2\\text{ kg m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$2.1\\text{ kg m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$1.4\\text{ kg m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$0\\text{ kg m/s}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2021 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q32_2016",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 2016,
+    "shiftLabel": "2016 - II",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A rigid ball of mass $m$ strikes a rigid wall at $60^\\circ$ and gets reflected without loss of speed as shown in the figure below. The value of impulse imparted by the wall on the ball will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{mv}{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{mv}{3}$"
+      },
+      {
+        "key": "C",
+        "text": "$mv$"
+      },
+      {
+        "key": "D",
+        "text": "$2mv$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2016 - II (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q33_2014",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 2014,
+    "shiftLabel": "2014",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The force $F$ acting on a particle of mass $m$ is indicated by the force-time graph shown. The change in momentum of the particle over the time interval from zero to $8\\text{ s}$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$24\\text{ N s}$"
+      },
+      {
+        "key": "B",
+        "text": "$20\\text{ N s}$"
+      },
+      {
+        "key": "C",
+        "text": "$12\\text{ N s}$"
+      },
+      {
+        "key": "D",
+        "text": "$6\\text{ N s}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2014 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q34_2012",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 2012,
+    "shiftLabel": "2012 Mains",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A stone is dropped from a height $h$. It hits the ground with a certain momentum $P$. If the same stone is dropped from a height $100\\%$ more than the previous height, the momentum when it hits the ground will change by:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$68\\%$"
+      },
+      {
+        "key": "B",
+        "text": "$41\\%$"
+      },
+      {
+        "key": "C",
+        "text": "$200\\%$"
+      },
+      {
+        "key": "D",
+        "text": "$100\\%$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2012 Mains (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q35_2011",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 2011,
+    "shiftLabel": "2011 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body of mass $m$ hits normally a rigid wall with velocity $v$ and bounces back with the same velocity. The impulse experienced by the body is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$mv$"
+      },
+      {
+        "key": "B",
+        "text": "$1.5\\,mv$"
+      },
+      {
+        "key": "C",
+        "text": "$2\\,mv$"
+      },
+      {
+        "key": "D",
+        "text": "Zero"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2011 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q36_2009",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 2009,
+    "shiftLabel": "2009",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "An explosion blows a rock into three parts. Two parts go off at right angles to each other. These two are, $1\\text{ kg}$ first part moving with a velocity of $12\\text{ m s}^{-1}$ and $2\\text{ kg}$ second part moving with a velocity of $8\\text{ m s}^{-1}$. If the third part flies off with a velocity of $4\\text{ m s}^{-1}$, its mass would be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$7\\text{ kg}$"
+      },
+      {
+        "key": "B",
+        "text": "$17\\text{ kg}$"
+      },
+      {
+        "key": "C",
+        "text": "$3\\text{ kg}$"
+      },
+      {
+        "key": "D",
+        "text": "$5\\text{ kg}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2009 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q37_2008",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 2008,
+    "shiftLabel": "2008",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle of mass $m$ is projected with velocity $v$ making an angle of $45^\\circ$ with the horizontal. When the particle lands on the level ground the magnitude of the change in its momentum will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Zero"
+      },
+      {
+        "key": "B",
+        "text": "$2\\,mv$"
+      },
+      {
+        "key": "C",
+        "text": "$6\\,mv$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{2}\\,mv$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2008 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q38_2006",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 2006,
+    "shiftLabel": "2006",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A $0.5\\text{ kg}$ ball moving with a speed of $12\\text{ m/s}$ strikes a hard wall at an angle of $30^\\circ$ with the wall. It is reflected with the same speed at the same angle. If the ball is in contact with the wall for $0.25\\text{ seconds}$, the average force acting on the wall is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$96\\text{ N}$"
+      },
+      {
+        "key": "B",
+        "text": "$48\\text{ N}$"
+      },
+      {
+        "key": "C",
+        "text": "$24\\text{ N}$"
+      },
+      {
+        "key": "D",
+        "text": "$12\\text{ N}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2006 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q39_2001",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 2001,
+    "shiftLabel": "2001",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A $1\\text{ kg}$ stationary bomb is exploded in three parts having mass $1 : 1 : 3$ respectively. Parts having same mass move in perpendicular direction with velocity $30\\text{ m s}^{-1}$, then the velocity of bigger part will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$10\\sqrt{2}\\text{ m s}^{-1}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{10}{\\sqrt{2}}\\text{ m s}^{-1}$"
+      },
+      {
+        "key": "C",
+        "text": "$15\\sqrt{2}\\text{ m s}^{-1}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{15}{\\sqrt{2}}\\text{ m s}^{-1}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2001 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q40_2000",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 2000,
+    "shiftLabel": "2000",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body of mass $3\\text{ kg}$ hits a wall at an angle of $60^\\circ$ and returns at the same angle. The impact time was $0.2\\text{ s}$. Calculate the force exerted on the wall:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$150\\sqrt{3}\\text{ N}$"
+      },
+      {
+        "key": "B",
+        "text": "$50\\sqrt{3}\\text{ N}$"
+      },
+      {
+        "key": "C",
+        "text": "$100\\text{ N}$"
+      },
+      {
+        "key": "D",
+        "text": "$75\\sqrt{3}\\text{ N}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2000 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q41_2000",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 2000,
+    "shiftLabel": "2000",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A mass of $1\\text{ kg}$ is thrown up with a velocity of $100\\text{ m/s}$. After $5\\text{ seconds}$, it explodes into two parts. One part of mass $400\\text{ g}$ comes down with a velocity $25\\text{ m/s}$. Calculate the velocity of other part:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$40\\text{ m/s}$ upward"
+      },
+      {
+        "key": "B",
+        "text": "$40\\text{ m/s}$ downward"
+      },
+      {
+        "key": "C",
+        "text": "$100\\text{ m/s}$ upward"
+      },
+      {
+        "key": "D",
+        "text": "$60\\text{ m/s}$ downward"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2000 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q42_1999",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 1999,
+    "shiftLabel": "1999",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle is projected with velocity '$u$' makes an angle $\\theta$ w.r.t. horizontal. Now it breaks in two identical parts at highest point of trajectory. If one part retraces its path, then velocity of other part is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$3u\\cos\\theta$"
+      },
+      {
+        "key": "B",
+        "text": "$2u\\cos\\theta$"
+      },
+      {
+        "key": "C",
+        "text": "$u\\cos\\theta$"
+      },
+      {
+        "key": "D",
+        "text": "$u$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1999 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q43_1998",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 1998,
+    "shiftLabel": "1998",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "For a rocket propulsion velocity of exhaust gases relative to rocket is $2\\text{ km/s}$. If mass of rocket system is $1000\\text{ kg}$, then the rate of fuel consumption for a rocket to rise up with acceleration $4.9\\text{ m/s}^2$ will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$12.25\\text{ kg/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$17.5\\text{ kg/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$7.35\\text{ kg/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$5.2\\text{ kg/s}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1998 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q44_1998",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 1998,
+    "shiftLabel": "1998",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If force $F = 500 - 100t$, then function of impulse with time will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$500t - 50t^2$"
+      },
+      {
+        "key": "B",
+        "text": "$50t - 10$"
+      },
+      {
+        "key": "C",
+        "text": "$50 - t^2$"
+      },
+      {
+        "key": "D",
+        "text": "$100t^2$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1998 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q45_1996",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 1996,
+    "shiftLabel": "1996",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A man fires a bullet of mass $200\\text{ gm}$ at a speed of $5\\text{ m/s}$. The gun is of one $\\text{kg}$ mass. By what velocity the gun rebounds backward?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1\\text{ m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$0.01\\text{ m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$0.1\\text{ m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$10\\text{ m/s}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1996 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q46_1995",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 1995,
+    "shiftLabel": "1995",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A satellite in force free space sweeps stationary interplanetary dust at a rate of $dM/dt = \\alpha v$, where $M$ is mass and $v$ is the speed of satellite and $\\alpha$ is a constant. The acceleration of satellite is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{-\\alpha v^2}{2M}$"
+      },
+      {
+        "key": "B",
+        "text": "$-\\alpha v^2$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{-2\\alpha v^2}{M}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{-\\alpha v^2}{M}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1995 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q47_1994",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 1994,
+    "shiftLabel": "1994",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "In a rocket, fuel burns at the rate of $1\\text{ kg/s}$. This fuel is ejected from the rocket with a velocity of $60\\text{ km/s}$. This exerts a force on the rocket equal to:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$6000\\text{ N}$"
+      },
+      {
+        "key": "B",
+        "text": "$60000\\text{ N}$"
+      },
+      {
+        "key": "C",
+        "text": "$60\\text{ N}$"
+      },
+      {
+        "key": "D",
+        "text": "$600\\text{ N}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1994 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q48_1989",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Conservation of Momentum and Impulse Momentum Theory",
+    "year": 1989,
+    "shiftLabel": "1989",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A body of mass $5\\text{ kg}$ explodes at rest into three fragments with masses in the ratio $1 : 1 : 3$. The fragments with equal masses fly in mutually perpendicular directions with speeds of $21\\text{ m/s}$. The velocity of heaviest fragment in $\\text{m/s}$ will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$7\\sqrt{2}$"
+      },
+      {
+        "key": "B",
+        "text": "$5\\sqrt{2}$"
+      },
+      {
+        "key": "C",
+        "text": "$3\\sqrt{2}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{2}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1989 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q49_2020",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Friction",
+    "year": 2020,
+    "shiftLabel": "2020-Covid",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "Calculate the acceleration of the block and trolly system shown in the figure. The coefficient of kinetic friction between the trolly and the surface is $0.05$. ($g = 10\\text{ m/s}^2$, mass of the string is negligible and no other friction exists).",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1.50\\text{ m/s}^2$"
+      },
+      {
+        "key": "B",
+        "text": "$1.66\\text{ m/s}^2$"
+      },
+      {
+        "key": "C",
+        "text": "$1.00\\text{ m/s}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$1.25\\text{ m/s}^2$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2020-Covid (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q50_2018",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Friction",
+    "year": 2018,
+    "shiftLabel": "2018",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "Which one of the following statements is incorrect?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Frictionless force opposes the relative motion."
+      },
+      {
+        "key": "B",
+        "text": "Limiting value of static friction is directly proportional to normal reaction."
+      },
+      {
+        "key": "C",
+        "text": "Rolling friction is smaller than sliding friction."
+      },
+      {
+        "key": "D",
+        "text": "Coefficient of sliding friction has dimensions of length."
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2018 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q51_2015",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Friction",
+    "year": 2015,
+    "shiftLabel": "2015",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A block $A$ of mass $m_1$ rests on a horizontal table. A light string connected to it passes over a frictionless pulley at the edge of table and from its other end another block $B$ of mass $m_2$ is suspended. The coefficient of kinetic friction between the block and table is $\\mu_k$. When the block $A$ is sliding on the table, the tension in the string is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\frac{(m_2 - \\mu_k m_1)g}{(m_1 + m_2)}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{m_1 m_2(1 + \\mu_k)g}{(m_1 + m_2)}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\frac{m_1 m_2(1 - \\mu_k)g}{(m_1 + m_2)}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\frac{(m_2 + \\mu_k m_1)g}{(m_1 + m_2)}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q52_2015",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Friction",
+    "year": 2015,
+    "shiftLabel": "2015 - Re",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A plank with a box on it at one end is gradually raised about the other end. As the angle of inclination with the horizontal reaches $30^\\circ$, the box starts to slip and slides $4.0\\text{ m}$ down the plank in $4.0\\text{ s}$. The coefficients of static and kinetic friction between the box and the plank will be, respectively:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.4$ and $0.3$"
+      },
+      {
+        "key": "B",
+        "text": "$0.6$ and $0.6$"
+      },
+      {
+        "key": "C",
+        "text": "$0.6$ and $0.5$"
+      },
+      {
+        "key": "D",
+        "text": "$0.5$ and $0.6$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 - Re (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q53_2013",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Friction",
+    "year": 2013,
+    "shiftLabel": "2013",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The upper half of an inclined plane of inclination $\\theta$ is perfectly smooth while lower half is rough. A block starting from rest at the top of the plane will again come to rest at the bottom, if the coefficient of friction between the block and lower half of the plane is given by:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\mu = 2\\tan\\theta$"
+      },
+      {
+        "key": "B",
+        "text": "$\\mu = \\tan\\theta$"
+      },
+      {
+        "key": "C",
+        "text": "$\\mu = \\frac{1}{\\tan\\theta}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\mu = \\frac{2}{\\tan\\theta}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2013 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q54_2011",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Friction",
+    "year": 2011,
+    "shiftLabel": "2011 Mains",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A conveyor belt is moving at a constant speed of $2\\text{ m/s}$. A box is gently dropped on it. The coefficient of friction between them is $\\mu = 0.5$. The distance that the box will move relative to belt before coming to rest on it, taking $g = 10\\text{ m s}^{-2}$:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1.2\\text{ m}$"
+      },
+      {
+        "key": "B",
+        "text": "$0.6\\text{ m}$"
+      },
+      {
+        "key": "C",
+        "text": "Zero"
+      },
+      {
+        "key": "D",
+        "text": "$0.4\\text{ m}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2011 Mains (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q55_2010",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Friction",
+    "year": 2010,
+    "shiftLabel": "2010 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A gramophone record is revolving with an angular velocity $\\omega$. A coin is placed at a distance $r$ from the center of the record. The static coefficient of friction is $\\mu$. The coin will revolve with the record if:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$r \\ge \\frac{\\mu g}{\\omega^2}$"
+      },
+      {
+        "key": "B",
+        "text": "$r = \\mu g\\omega^2$"
+      },
+      {
+        "key": "C",
+        "text": "$r < \\frac{\\omega^2}{\\mu g}$"
+      },
+      {
+        "key": "D",
+        "text": "$r \\le \\frac{\\mu g}{\\omega^2}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2010 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q56_2010",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Friction",
+    "year": 2010,
+    "shiftLabel": "2010 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A block of mass $m$ is in contact with the cart $C$ as shown in the figure. The coefficient of static friction between the block and the cart is $\\mu$. The acceleration $\\alpha$ of the cart that will prevent the block from falling satisfies:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\alpha < \\frac{g}{\\mu}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\alpha > \\frac{g}{\\mu}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\alpha > \\frac{g}{\\mu m}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\alpha \\ge \\frac{g}{\\mu}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2010 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q57_2007",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Friction",
+    "year": 2007,
+    "shiftLabel": "2007",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A block $B$ is pushed momentarily along a horizontal surface with an initial velocity $V$. If $\\mu$ is the coefficient of sliding friction between $B$ and the surface, block $B$ will come to rest after a time:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$g\\mu/V$"
+      },
+      {
+        "key": "B",
+        "text": "$g/V$"
+      },
+      {
+        "key": "C",
+        "text": "$V/g$"
+      },
+      {
+        "key": "D",
+        "text": "$V/\\mu g$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2007 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q58_2004",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Friction",
+    "year": 2004,
+    "shiftLabel": "2004",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "The coefficient of static friction, $\\mu_s$, between block $A$ of mass $2\\text{ kg}$ and the table as shown in the figure is $0.2$. What would be the maximum mass value of block $B$ so that the two blocks do not move? The string and the pulley are assumed to be smooth and massless, ($g = 10\\text{ m/s}^2$):",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$4.0\\text{ kg}$"
+      },
+      {
+        "key": "B",
+        "text": "$0.2\\text{ kg}$"
+      },
+      {
+        "key": "C",
+        "text": "$0.4\\text{ kg}$"
+      },
+      {
+        "key": "D",
+        "text": "$2.0\\text{ kg}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2004 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q59_2002",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Friction",
+    "year": 2002,
+    "shiftLabel": "2002",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A block of mass $10\\text{ kg}$ placed on rough horizontal surface having coefficient of friction $\\mu = 0.5$, if a horizontal force of $100\\text{ N}$ acting on it then acceleration of the block will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$10\\text{ m/s}^2$"
+      },
+      {
+        "key": "B",
+        "text": "$5\\text{ m/s}^2$"
+      },
+      {
+        "key": "C",
+        "text": "$15\\text{ m/s}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$0.5\\text{ m/s}^2$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2002 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q60_2001",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Friction",
+    "year": 2001,
+    "shiftLabel": "2001",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "On the horizontal surface of a truck a block of mass $1\\text{ kg}$ is placed ($\\mu = 0.6$) and truck is moving with acceleration $5\\text{ m/s}^2$ then the frictional force on block will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$5\\text{ N}$"
+      },
+      {
+        "key": "B",
+        "text": "$6\\text{ N}$"
+      },
+      {
+        "key": "C",
+        "text": "$5.88\\text{ N}$"
+      },
+      {
+        "key": "D",
+        "text": "$8\\text{ N}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2001 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q61_1999",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Friction",
+    "year": 1999,
+    "shiftLabel": "1999",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "If $100\\text{ N}$ force is applied to $10\\text{ kg}$ block as shown in diagram, then acceleration produced for slab:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1.65\\text{ m/s}^2$"
+      },
+      {
+        "key": "B",
+        "text": "$0.98\\text{ m/s}^2$"
+      },
+      {
+        "key": "C",
+        "text": "$1.2\\text{ m/s}^2$"
+      },
+      {
+        "key": "D",
+        "text": "$0.25\\text{ m/s}^2$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1999 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q62_1992",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Friction",
+    "year": 1992,
+    "shiftLabel": "1992",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Consider a car moving along a straight horizontal road with a speed of $72\\text{ km/h}$. If the coefficient of static friction between the tyres and the road is $0.5$, the shortest distance, in which the car can be stopped is (taking $g = 10\\text{ m/s}^2$):",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$30\\text{ m}$"
+      },
+      {
+        "key": "B",
+        "text": "$40\\text{ m}$"
+      },
+      {
+        "key": "C",
+        "text": "$72\\text{ m}$"
+      },
+      {
+        "key": "D",
+        "text": "$20\\text{ m}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1992 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q63_1991",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Friction",
+    "year": 1991,
+    "shiftLabel": "1991",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A heavy uniform chain lies on horizontal table top. If the coefficient of friction between the chain and the table surface is $0.25$, then the maximum fraction of the length of the chain that can hang over one edge of the table is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$20\\%$"
+      },
+      {
+        "key": "B",
+        "text": "$25\\%$"
+      },
+      {
+        "key": "C",
+        "text": "$35\\%$"
+      },
+      {
+        "key": "D",
+        "text": "$15\\%$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1991 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q64_1988",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Friction",
+    "year": 1988,
+    "shiftLabel": "1988",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Starting from rest, a body slides down a $45^\\circ$ inclined plane in twice the time it takes to slide down the same distance in the absence of friction. The coefficient of friction between the body and the inclined plane is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$0.80$"
+      },
+      {
+        "key": "B",
+        "text": "$0.75$"
+      },
+      {
+        "key": "C",
+        "text": "$0.25$"
+      },
+      {
+        "key": "D",
+        "text": "$0.33$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1988 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q65_2019",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Circular Motion, Banking of Road",
+    "year": 2019,
+    "shiftLabel": "2019",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": true,
+    "prompt": "A block of mass $10\\text{ kg}$ is in contact against the inner wall of a hollow cylindrical drum of radius $1\\text{ m}$. The coefficient of friction between the block and the inner wall of the cylinder is $0.1$. The minimum angular velocity needed for the cylinder to keep the block stationary when the cylinder is vertical and rotating about its axis, will be: ($g = 10\\text{ m/s}^2$)",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{10}\\text{ rad/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\frac{10}{2\\pi}\\text{ rad/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$10\\text{ rad/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$10\\pi\\text{ rad/s}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2019 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q66_2017",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Circular Motion, Banking of Road",
+    "year": 2017,
+    "shiftLabel": "2017-Delhi",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "One end of string of length $l$ is connected to a particle of mass '$m$' and the other end is connected to a small peg on a smooth horizontal table. If the particle moves in circle with speed '$v$', the net force on the particle (directed towards center) will be: ($T$ represents the tension in the string)",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$T + \\frac{mv^2}{l}$"
+      },
+      {
+        "key": "B",
+        "text": "$T - \\frac{mv^2}{l}$"
+      },
+      {
+        "key": "C",
+        "text": "Zero"
+      },
+      {
+        "key": "D",
+        "text": "$T$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2017-Delhi (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q67_2016",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Circular Motion, Banking of Road",
+    "year": 2016,
+    "shiftLabel": "2016 - I",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A car is negotiating a curved road of radius $R$. The road is banked at an angle $\\theta$. The coefficient of friction between the tyres of the car and the road is $\\mu_s$. The maximum safe velocity on this road is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{gR^2 \\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s \\tan\\theta}}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\sqrt{gR \\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s \\tan\\theta}}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt{\\frac{g}{R} \\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s \\tan\\theta}}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{\\frac{g}{R^2} \\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s \\tan\\theta}}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2016 - I (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q68_2015",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Circular Motion, Banking of Road",
+    "year": 2015,
+    "shiftLabel": "2015 Re",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "Two stones of masses $m$ and $2m$ are whirled in horizontal circles, the heavier one in a radius $r/2$ and the lighter one in radius $r$. The tangential speed of lighter stone is $n$ times that of the value of heavier stone when they experience same centripetal forces. The value of $n$ is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$1$"
+      },
+      {
+        "key": "B",
+        "text": "$2$"
+      },
+      {
+        "key": "C",
+        "text": "$3$"
+      },
+      {
+        "key": "D",
+        "text": "$4$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2015 Re (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q69_2012",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Circular Motion, Banking of Road",
+    "year": 2012,
+    "shiftLabel": "2012 Mains",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A car of mass $m$ is moving on a level circular track of radius $R$. If $\\mu_s$ represents the static friction between the road and tyres of the car, the maximum speed of the car in circular motion is given by:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{\\mu_s mRg}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\sqrt{\\frac{Rg}{\\mu_s}}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt{mRg/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{\\mu_s Rg}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2012 Mains (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q70_2012",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Circular Motion, Banking of Road",
+    "year": 2012,
+    "shiftLabel": "2012 Pre",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A car of mass $1000\\text{ kg}$ negotiates a banked curve of radius $90\\text{ m}$ on a frictionless road. If the banking angle is $45^\\circ$, the speed of the car is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$20\\text{ m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$30\\text{ m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$5\\text{ m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$10\\text{ m/s}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2012 Pre (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q71_2008",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Circular Motion, Banking of Road",
+    "year": 2008,
+    "shiftLabel": "2008",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A roller coaster is designed such that riders experience \"weightlessness\" as they go round the top of a hill whose radius of curvature is $20\\text{ m}$. The speed of the car at the top of the hill is between:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$13\\text{ m/s}$ and $14\\text{ m/s}$"
+      },
+      {
+        "key": "B",
+        "text": "$14\\text{ m/s}$ and $15\\text{ m/s}$"
+      },
+      {
+        "key": "C",
+        "text": "$15\\text{ m/s}$ and $16\\text{ m/s}$"
+      },
+      {
+        "key": "D",
+        "text": "$16\\text{ m/s}$ and $17\\text{ m/s}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2008 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q72_2006",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Circular Motion, Banking of Road",
+    "year": 2006,
+    "shiftLabel": "2006",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A tube of length $L$ is filled completely with an incompressible liquid of mass $M$ and closed at both the ends. The tube is then rotated in a horizontal plane about one of its ends with a uniform angular velocity $\\omega$. The force exerted by the liquid at the other end is:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$(ML\\omega^2)/(2)$"
+      },
+      {
+        "key": "B",
+        "text": "$(ML^2\\omega)/(2)$"
+      },
+      {
+        "key": "C",
+        "text": "$2ML\\omega^2$"
+      },
+      {
+        "key": "D",
+        "text": "$(ML^2\\omega^2)/(2)$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2006 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q73_2005",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Circular Motion, Banking of Road",
+    "year": 2005,
+    "shiftLabel": "2005",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A stone tied to the end of a string of $1\\text{ m}$ long is whirled in a horizontal circle with a constant speed. If the stone makes $22$ revolutions in $44\\text{ seconds}$, what is the magnitude and direction of acceleration of the stone?",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\pi^2\\text{ m s}^{-2}$ and direction along the radius towards the centre"
+      },
+      {
+        "key": "B",
+        "text": "$\\pi^2\\text{ m s}^{-2}$ and direction along the radius away from the centre"
+      },
+      {
+        "key": "C",
+        "text": "$\\pi^2\\text{ m s}^{-2}$ and direction along the tangent to the circle"
+      },
+      {
+        "key": "D",
+        "text": "$\\pi^2\\text{ m s}^{-2}$ and direction along the radius towards the centre"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 2005 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q74_1998",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Circular Motion, Banking of Road",
+    "year": 1998,
+    "shiftLabel": "1998",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "A particle of mass $m$ is tied to a string of length $L$ and whirled into a horizontal plane. If tension in the string is $T$ then the speed of the particle will be:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "$\\sqrt{\\frac{T\\ell}{m}}$"
+      },
+      {
+        "key": "B",
+        "text": "$\\sqrt{\\frac{2T\\ell}{m}}$"
+      },
+      {
+        "key": "C",
+        "text": "$\\sqrt{\\frac{3T\\ell}{m}}$"
+      },
+      {
+        "key": "D",
+        "text": "$\\sqrt{\\frac{T}{\\ell m}}$"
+      }
+    ],
+    "correctAnswer": "A",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1998 (user-supplied JSON)",
+    "isPublished": true
+  },
+  {
+    "id": "neet_phy_ch04_q75_1991",
+    "chapterId": "neet_phy_laws_motion",
+    "examId": "neet_ug",
+    "subject": "Physics",
+    "topic": "Circular Motion, Banking of Road",
+    "year": 1991,
+    "shiftLabel": "1991",
+    "questionType": "SINGLE_MCQ",
+    "difficulty": "MODERATE",
+    "isMustDo": false,
+    "isRecommended": false,
+    "prompt": "When milk is churned, cream gets separated due to:",
+    "imageUrl": "",
+    "diagramSvg": "",
+    "matchTable": null,
+    "options": [
+      {
+        "key": "A",
+        "text": "Centripetal force"
+      },
+      {
+        "key": "B",
+        "text": "Centrifugal force"
+      },
+      {
+        "key": "C",
+        "text": "Frictional force"
+      },
+      {
+        "key": "D",
+        "text": "Gravitational force"
+      }
+    ],
+    "correctAnswer": "B",
+    "hint": "",
+    "solution": "",
+    "sourceRef": "NEET/AIPMT 1991 (user-supplied JSON)",
+    "isPublished": true
+  }
+]

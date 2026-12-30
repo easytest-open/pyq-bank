@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EasyTest Open PYQ Chapter",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "chapterId",
+      "examId",
+      "subject",
+      "topic",
+      "year",
+      "questionType",
+      "difficulty",
+      "prompt",
+      "options",
+      "correctAnswer"
+    ],
+    "properties": {
+      "id": { "type": "string", "minLength": 4, "maxLength": 120 },
+      "chapterId": { "type": "string", "minLength": 3, "maxLength": 120 },
+      "examId": { "enum": ["neet_ug", "jee_main", "kcet", "comedk", "mht_cet"] },
+      "subject": { "enum": ["Physics", "Chemistry", "Mathematics", "Biology"] },
+      "topic": { "type": "string", "minLength": 1 },
+      "year": { "type": "integer", "minimum": 1988, "maximum": 2035 },
+      "shiftLabel": { "type": "string" },
+      "questionType": { "enum": ["SINGLE_MCQ", "NUMERICAL", "MATCH_FOLLOWING"] },
+      "difficulty": { "enum": ["EASY", "MODERATE", "TOUGH"] },
+      "isMustDo": { "type": "boolean" },
+      "isRecommended": { "type": "boolean" },
+      "prompt": { "type": "string", "minLength": 1 },
+      "imageUrl": { "type": "string" },
+      "diagramSvg": { "type": "string" },
+      "matchTable": {
+        "type": ["object", "null"],
+        "properties": {
+          "leftTitle": { "type": "string" },
+          "rightTitle": { "type": "string" },
+          "rows": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["leftKey", "leftText", "rightKey", "rightText"],
+              "properties": {
+                "leftKey": { "type": "string" },
+                "leftText": { "type": "string" },
+                "rightKey": { "type": "string" },
+                "rightText": { "type": "string" }
+              }
+            }
+          }
+        }
+      },
+      "options": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["key", "text"],
+          "properties": {
+            "key": { "type": "string", "minLength": 1 },
+            "text": { "type": "string" },
+            "imageUrl": { "type": "string" },
+            "diagramSvg": { "type": "string" }
+          }
+        }
+      },
+      "correctAnswer": { "type": "string", "minLength": 1 },
+      "hint": { "type": "string" },
+      "solution": { "type": "string" },
+      "sourceRef": { "type": "string" },
+      "isPublished": { "type": "boolean" }
+    }
+  }
+}
